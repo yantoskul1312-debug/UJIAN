@@ -1,0 +1,3 @@
+Folder name changed from img to media.
+HTML now uses media/<filename>.
+Added: quiz.png, unknown.png, profile.png, home.png, header-logo.png.
