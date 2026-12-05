@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SMK Informatika Utama - ASAT_PKN_X_2526</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Open Sans",Arial,sans-serif;font-size:14px;line-height:1.42857143;color:#333;background:#fff}
+#cm-header{background:#fff}
+#cm-header .container{width:1170px;max-width:calc(100% - 30px);margin:auto;padding:0 15px}
+#cm-header>.container{min-height:108px;padding-top:9px}
+#header-logo{max-height:92px;max-width:100%}
+.navbar{min-height:50px;background:#337ab7;margin:0;border:0}
+.navbar .container{display:flex;justify-content:space-between;align-items:center}
+.navbar ul{list-style:none;margin:0;padding:0;display:flex}
+.navbar a{display:block;color:#fff;text-decoration:none;padding:15px;line-height:20px}
+.navbar .active a,.navbar a:hover{background:#2c5b8e}
+.avatar-user img{width:36px;height:36px;border-radius:50%;background:#fff;vertical-align:middle}
+.page-wrap{width:calc(100% - 212px);max-width:1140px;margin:0 auto;padding:20px 0 58px}
+.breadcrumb{padding:8px 15px;margin:0 0 21px;list-style:none;background:#f5f5f5;border-radius:4px;min-height:36px;line-height:20px;color:#777}
+.breadcrumb li{display:inline-block}
+.breadcrumb li+li:before{content:"/\00a0";padding:0 5px;color:#ccc}
+.breadcrumb a{color:#337ab7;text-decoration:none}
+.breadcrumb img{width:16px;height:16px;vertical-align:text-bottom;margin-right:3px}
+#ppp-static-clock{display:block;width:100%;margin:0 0 12px 0;padding:7px 10px 8px;border:1px solid #ddd;border-radius:4px;background:#fff;color:#337ab7;text-align:center;font-size:21px;line-height:1.25;font-weight:700}
+#exercise_clock_warning,#ppp-floating-clock-time{display:inline-block;color:#337ab7;font-weight:700}
+.ppp-clock-icon-wrap{display:inline-flex;align-items:center;justify-content:center;margin:0 4px;vertical-align:-3px;width:21px;height:21px}
+.ppp-clock-svg{display:block;width:21px;height:21px}
+#ppp-floating-clock{position:fixed;top:8px;left:50%;transform:translateX(-50%);z-index:999999;display:none;color:#337ab7;font-size:21px;line-height:1.1;font-weight:700;pointer-events:none;text-shadow:0 1px 0 rgba(255,255,255,.85)}
+#ppp-floating-clock.is-visible{display:inline-flex}
+#ppp-floating-clock .ppp-floating-label{display:none}
+.main-question{background:#fff;border:1px solid #ddd;border-radius:4px;margin:0 0 36px 0;padding:24px 20px 35px;box-shadow:0 1px 1px rgba(0,0,0,.025)}
+.question_title,.question_title strong{margin:0 0 15px;color:#555;font-size:21px;line-height:1.28;font-weight:700}
+.question_description{margin:0 0 20px;color:#4f6170;font-size:14px;line-height:1.45;font-weight:400}
+.question-image{display:block;max-width:100%;height:auto;margin:10px 0}
+.question_options{margin:26px 0 0;color:#2f3a43;font-size:14px}
+.question_options>input[type="hidden"]{display:none}
+label.radio{display:block;position:relative;min-height:20px;margin:0 0 14px 40px;padding:0 0 0 25px;color:#26333f;font-size:14px;line-height:1.43;font-weight:400;cursor:default}
+label.radio input[type="radio"]{position:absolute;left:0;top:2px;margin:0;width:13px;height:13px;cursor:default}
+label.radio,label.radio *{pointer-events:none!important}
+label.radio p{margin:0;padding:0;color:#26333f;line-height:1.43;font-weight:400}
+.form-actions{margin:20px 0 0;padding:10px 0 0;border-top:1px solid #ddd}
+.exercise_save_now_button{display:block;margin-left:25px;margin-top:8px}
+.btn{display:inline-block;margin-bottom:0;font-weight:normal;text-align:center;vertical-align:middle;cursor:pointer;background-image:none;border:1px solid transparent;white-space:nowrap;padding:8px 12px;font-size:14px;line-height:1.42857143;border-radius:4px;text-decoration:none}
+.btn-info{color:#fff;background-color:#5bc0de;border-color:#46b8da}
+.checkbox{font-weight:700}
+@media(max-width:900px){.page-wrap{width:calc(100% - 32px);padding-top:14px}.question_title,.question_title strong{font-size:19px}label.radio{margin-left:26px}}
+</style>
+<link href="media/favicon.png" rel="icon" type="image/png"/><link href="media/favicon.png" rel="shortcut icon" type="image/png"/><style>
+/* Locked answer display: selected answers stay visible but cannot be changed from the page UI. */
+label.radio,
+label.radio * {
+  pointer-events: none !important;
+  cursor: default !important;
+}
+label.radio input[type="radio"] {
+  cursor: default !important;
+}
+</style><style>
+/* Answer key applied from Kumpulan_Soal_ASAS_PPKN_Kelas_XI.docx; radios are locked visually and by events. */
+label.radio,
+label.radio * {
+  pointer-events: none !important;
+  cursor: default !important;
+}
+label.radio input[type="radio"] {
+  cursor: default !important;
+}
+</style></head>
+<body class="page_origin_">
+<header id="cm-header">
+<div class="container">
+<div class="logo"><a href="#"><img alt="SMK Informatika Utama" id="header-logo" src="media/header-logo.png" title="Edukasi"/></a></div>
+</div>
+<nav class="navbar navbar-default">
+<div class="container">
+<ul class="nav navbar-nav">
+<li class="homepage"><a href="#">Homepage</a></li>
+<li class="my-course active"><a href="#">Daftar Mata Kuliah Ku</a></li>
+</ul>
+<ul class="nav navbar-nav navbar-right">
+<li class="dropdown avatar-user"><a href="#"><img alt="User" class="img-circle" src="media/unknown.png"/></a></li>
+</ul>
+</div>
+</nav>
+</header>
+<div class="page-wrap">
+<ul class="breadcrumb"><li class="active"><a href="#"><img alt="ASATPKNX2526" src="media/home.png"/> ASATPKNX2526</a></li><li class="active"><a href="#">Latihan</a></li><li class="active">ASAT_PKN_X_2526</li></ul>
+<div aria-live="polite" class="count_down ppp-exercise-clock" id="ppp-static-clock">
+<span class="ppp-static-label">Remaining time to finish exercise</span>
+<span class="ppp-clock-icon-wrap"><svg aria-hidden="true" class="ppp-clock-svg" focusable="false" viewbox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" fill="#337ab7" r="30"></circle><circle cx="32" cy="32" fill="#ffffff" r="22"></circle><path d="M32 18v18H19" fill="none" stroke="#337ab7" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"></path></svg></span>
+<span id="exercise_clock_warning">01:00:00</span>
+</div>
+<div aria-hidden="true" aria-live="polite" id="ppp-floating-clock"><span class="ppp-floating-label">Remaining time to finish exercise</span><span id="ppp-floating-clock-time">01:00:00</span></div>
+<form action="#" autocomplete="off" id="exercise_form" method="post" name="frm_exercise">
+<input name="formSent" type="hidden" value="1"/>
+<input name="exerciseId" type="hidden" value="local"/>
+<input id="num_current_id" name="num" type="hidden" value="1"/>
+<input name="question_list" type="hidden" value="pkn001,pkn002,pkn003,pkn004,pkn005,pkn006,pkn007,pkn008,pkn009,pkn010,pkn011,pkn012,pkn013,pkn014,pkn015,pkn016,pkn017,pkn018,pkn019,pkn020,pkn021,pkn022,pkn023,pkn024,pkn025,pkn026,pkn027,pkn028,pkn029,pkn030,pkn031,pkn032,pkn033,pkn034,pkn035,pkn036,pkn037,pkn038,pkn039,pkn040,pkn041,pkn042,pkn043,pkn044,pkn045,pkn046,pkn047,pkn048,pkn049,pkn050"/>
+<div class="main-question" id="question_div_pkn001">
+<div class="question_title"><strong class="question-heading">1. </strong></div>
+<div class="question_options">
+<input name="choice2[pkn001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn001-1" name="choice[pkn001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0011"/><p>Terpisah satu sama lain sesuai situasi</p></label>
+<input name="choice2[pkn001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn001-2" name="choice[pkn001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0012"/><p>Saling menjiwai dan tidak dapat dipisahkan secara hierarkis-piramidal</p></label>
+<input name="choice2[pkn001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn001-3" name="choice[pkn001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0013"/><p>Mengutamakan kepentingan kelompok mayoritas</p></label>
+<input name="choice2[pkn001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn001-4" name="choice[pkn001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0014"/><p>Menempatkan kepentingan ekonomi di atas kepentingan social</p></label>
+<input name="choice2[pkn001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn001-5" name="choice[pkn001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0015"/><p>Rukun Tetangga</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn001" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn001"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn001]"><input id="remind_list[pkn001]" name="remind_list[pkn001]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn002">
+<div class="question_title"><strong class="question-heading">2. Berdasarkan naskah tersebut, bentuk pengamalan nilai Pancasila sebagai leitstar dinamis (bintang penuntun) dalam kehidupan bermasyarakat terlihat pada ....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn002-1" name="choice[pkn002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0021"/><p>Pemaksaan satu jadwal yang sama kepada seluruh warga</p></label>
+<input name="choice2[pkn002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn002-2" name="choice[pkn002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0022"/><p>Penolakan terhadap usulan warga yang berbeda pendapat</p></label>
+<input name="choice2[pkn002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn002-3" name="choice[pkn002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0023"/><p>Penyelesaian perbedaan melalui musyawarah yang menghargai kebebasan beribadah dan kepentingan bersama</p></label>
+<input name="choice2[pkn002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn002-4" name="choice[pkn002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0024"/><p>Penyerahan seluruh pekerjaan kebersihan kepada petugas kebersihan lingkungan</p></label>
+<input name="choice2[pkn002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn002-5" name="choice[pkn002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0025"/><p>Kebebasan berpendapat</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn002" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn002"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn002]"><input id="remind_list[pkn002]" name="remind_list[pkn002]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn003">
+<div class="question_title"><strong class="question-heading">3. Berdasarkan naskah literasi di atas, apa alasan utama dilakukannya perubahan terhadap pasal-pasal UUD NRI Tahun 1945 setelah reformasi 1998?...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn003-1" name="choice[pkn003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0031"/><p>Menghapus Pembukaan UUD NRI Tahun 1945 agar sesuai tuntutan zaman</p></label>
+<input name="choice2[pkn003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn003-2" name="choice[pkn003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0032"/><p>Memusatkan seluruh kekuasaan pemerintahan pada lembaga kepresidenan</p></label>
+<input name="choice2[pkn003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn003-3" name="choice[pkn003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0033"/><p>Memperkuat demokrasi, HAM, serta mekanisme checks and balances antarlembaga Negara</p></label>
+<input name="choice2[pkn003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn003-4" name="choice[pkn003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0034"/><p>Mengganti sistem pemerintahan presidensial menjadi parlementer</p></label>
+<input name="choice2[pkn003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn003-5" name="choice[pkn003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0035"/><p>Memakzulkan presiden</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn003" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn003"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn003]"><input id="remind_list[pkn003]" name="remind_list[pkn003]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn004">
+<div class="question_title"><strong class="question-heading">4. Manakah pernyataan yang sesuai dengan isi naskah literasi terkait kedudukan Pembukaan UUD NRI Tahun 1945 dan perubahan pasal?...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn004-1" name="choice[pkn004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0041"/><p>Pembukaan UUD NRI Tahun 1945 diubah empat kali bersama pasal-pasalnya</p></label>
+<input name="choice2[pkn004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn004-2" name="choice[pkn004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0042"/><p>Pembukaan UUD NRI Tahun 1945 tidak diubah, sedangkan perubahan dilakukan pada pasal-pasal</p></label>
+<input name="choice2[pkn004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn004-3" name="choice[pkn004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0043"/><p>Pembentukan Mahkamah Konstitusi dilakukan untuk mengubah Pembukaan UUD NRI Tahun 1945</p></label>
+<input name="choice2[pkn004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn004-4" name="choice[pkn004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0044"/><p>Kewenangan membentuk undang-undang sepenuhnya diserahkan kepada Mahkamah Konstitusi</p></label>
+<input name="choice2[pkn004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn004-5" name="choice[pkn004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0045"/><p>Pembukaan uud 1945</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn004" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn004"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn004]"><input id="remind_list[pkn004]" name="remind_list[pkn004]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn005">
+<div class="question_title"><strong class="question-heading">5. Pergeseran kewenangan pembentukan undang-undang dari presiden ke DPR dengan persetujuan bersama presiden dalam naskah menunjukkan penerapan prinsip...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn005-1" name="choice[pkn005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0051"/><p>Sentralisasi kekuasaan</p></label>
+<input name="choice2[pkn005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn005-2" name="choice[pkn005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0052"/><p>Penghapusan lembaga legislative</p></label>
+<input name="choice2[pkn005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn005-3" name="choice[pkn005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0053"/><p>Supremasi eksekutif tanpa pengawasan</p></label>
+<input name="choice2[pkn005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn005-4" name="choice[pkn005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0054"/><p>Checks and balances antarlembaga negara</p></label>
+<input name="choice2[pkn005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn005-5" name="choice[pkn005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0055"/><p>Super semar</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn005" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn005"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn005]"><input id="remind_list[pkn005]" name="remind_list[pkn005]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn006">
+<div class="question_title"><strong class="question-heading">6. Sikap yang ditunjukkan oleh panitia dan warga Desa Harapan Jaya pada naskah tersebut mencerminkan penerapan prinsip Bhinneka Tunggal Ika, yaitu...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn006-1" name="choice[pkn006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0061"/><p>Menyeragamkan seluruh kegiatan adat dan agama agar lebih mudah diatur</p></label>
+<input name="choice2[pkn006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn006-2" name="choice[pkn006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0062"/><p>Mengutamakan kepentingan kelompok mayoritas demi kelancaran acara</p></label>
+<input name="choice2[pkn006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn006-3" name="choice[pkn006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0063"/><p>Mengelola perbedaan secara damai melalui musyawarah untuk menjaga persatuan</p></label>
+<input name="choice2[pkn006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn006-4" name="choice[pkn006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0064"/><p>Memisahkan tempat tinggal warga berdasarkan latar belakang suku dan agama</p></label>
+<input name="choice2[pkn006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn006-5" name="choice[pkn006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0065"/><p>Menunda seluruh kegiatan kemasyarakatan hingga perbedaan pendapat hilang</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn006" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn006"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn006]"><input id="remind_list[pkn006]" name="remind_list[pkn006]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn007">
+<div class="question_title"><strong class="question-heading">7. Keputusan memajukan jadwal festival panen raya agar tidak mengganggu waktu ibadah warga menunjukkan adanya...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn007-1" name="choice[pkn007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0071"/><p>Sikap eksklusivisme dalam kehidupan bermasyarakat</p></label>
+<input name="choice2[pkn007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn007-2" name="choice[pkn007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0072"/><p>Toleransi dan penghargaan terhadap kebebasan beribadah</p></label>
+<input name="choice2[pkn007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn007-3" name="choice[pkn007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0073"/><p>Asimilasi budaya yang menghapus tradisi lokal</p></label>
+<input name="choice2[pkn007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn007-4" name="choice[pkn007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0074"/><p>Dominasi aturan adat di atas aturan negara</p></label>
+<input name="choice2[pkn007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn007-5" name="choice[pkn007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0075"/><p>Sikap apatis terhadap kegiatan keagamaan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn007" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn007"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn007]"><input id="remind_list[pkn007]" name="remind_list[pkn007]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn008">
+<div class="question_title"><strong class="question-heading">8. Keterlibatan pemuda lintas agama dalam menjaga keamanan perayaan hari besar keagamaan berkontribusi langsung dalam mencegah ancaman...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn008-1" name="choice[pkn008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0081"/><p>Intoleransi dan perpecahan sosial di tingkat lokal</p></label>
+<input name="choice2[pkn008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn008-2" name="choice[pkn008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0082"/><p>Perubahan iklim dan gagal panen di desa</p></label>
+<input name="choice2[pkn008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn008-3" name="choice[pkn008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0083"/><p>Monopoli perdagangan hasil pertanian warga</p></label>
+<input name="choice2[pkn008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn008-4" name="choice[pkn008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0084"/><p>Hilangnya bahasa daerah akibat globalisasi</p></label>
+<input name="choice2[pkn008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn008-5" name="choice[pkn008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0085"/><p>Pelanggaran batas wilayah administratif desa</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn008" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn008"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn008]"><input id="remind_list[pkn008]" name="remind_list[pkn008]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn009">
+<div class="question_title"><strong class="question-heading">9. Menampilkan seni budaya dari berbagai daerah dalam festival panen raya sejalan dengan nilai Pancasila, khususnya Sila Ketiga, karena...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn009-1" name="choice[pkn009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0091"/><p>Menjadikan satu budaya daerah sebagai budaya nasional tunggal</p></label>
+<input name="choice2[pkn009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn009-2" name="choice[pkn009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0092"/><p>Membatasi warga agar hanya mempelajari budaya asalnya sendiri</p></label>
+<input name="choice2[pkn009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn009-3" name="choice[pkn009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0093"/><p>Menumbuhkan rasa bangga dan saling menghargai dalam keberagaman bangsa</p></label>
+<input name="choice2[pkn009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn009-4" name="choice[pkn009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0094"/><p>Mengganti nilai-nilai kearifan lokal dengan budaya populer luar negeri</p></label>
+<input name="choice2[pkn009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn009-5" name="choice[pkn009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0095"/><p>Menghindari interaksi antarwarga yang berbeda latar belakang</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn009" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn009"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn009]"><input id="remind_list[pkn009]" name="remind_list[pkn009]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn010">
+<div class="question_title"><strong class="question-heading">10. Jika di kemudian hari muncul kembali perbedaan pendapat terkait penggunaan fasilitas umum di Desa Harapan Jaya, langkah paling tepat sesuai semangat Bhinneka Tunggal Ika adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn010-1" name="choice[pkn010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0101"/><p>Menyebarkan isu di media sosial untuk mencari dukungan sepihak</p></label>
+<input name="choice2[pkn010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn010-2" name="choice[pkn010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0102"/><p>Memboikot kegiatan warga yang berbeda pandangan</p></label>
+<input name="choice2[pkn010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn010-3" name="choice[pkn010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0103"/><p>Membawa masalah ke forum musyawarah terbuka untuk mencari mufakat</p></label>
+<input name="choice2[pkn010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn010-4" name="choice[pkn010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0104"/><p>Menyerahkan seluruh keputusan kepada satu orang tokoh saja</p></label>
+<input name="choice2[pkn010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn010-5" name="choice[pkn010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0105"/><p>Memaksakan kehendak kelompok yang memiliki jumlah anggota terbanyak</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn010" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn010"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn010]"><input id="remind_list[pkn010]" name="remind_list[pkn010]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn011">
+<div class="question_title"><strong class="question-heading">11. Berdasarkan naskah di atas, makna penting Deklarasi Djuanda bagi keutuhan NKRI adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn011-1" name="choice[pkn011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0111"/><p>Membatasi wilayah laut Indonesia hanya sejauh tiga mil dari garis pantai</p></label>
+<input name="choice2[pkn011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn011-2" name="choice[pkn011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0112"/><p>Menjadikan laut antarpulau sebagai pemisah antarwilayah provinsi</p></label>
+<input name="choice2[pkn011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn011-3" name="choice[pkn011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0113"/><p>Menghapus kewenangan pemerintah daerah atas wilayah pesisir</p></label>
+<input name="choice2[pkn011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn011-4" name="choice[pkn011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0114"/><p>Menyerahkan pengelolaan zona ekonomi eksklusif kepada lembaga internasional</p></label>
+<input name="choice2[pkn011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn011-5" name="choice[pkn011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0115"/><p>Menegaskan laut antarpulau sebagai satu kesatuan wilayah NKRI</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn011" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn011"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn011]"><input id="remind_list[pkn011]" name="remind_list[pkn011]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn012">
+<div class="question_title"><strong class="question-heading">12. Contoh ancaman nonfisik atau hibrida terhadap persatuan bangsa yang sesuai dengan konteks naskah adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn012-1" name="choice[pkn012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0121"/><p>Pelanggaran batas wilayah udara oleh pesawat asing</p></label>
+<input name="choice2[pkn012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn012-2" name="choice[pkn012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0122"/><p>Penyebaran hoaks dan provokasi SARA di media sosial</p></label>
+<input name="choice2[pkn012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn012-3" name="choice[pkn012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0123"/><p>Penyelundupan senjata ilegal melalui jalur perbatasan</p></label>
+<input name="choice2[pkn012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn012-4" name="choice[pkn012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0124"/><p>Serangan siber terhadap infrastruktur militer negara</p></label>
+<input name="choice2[pkn012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn012-5" name="choice[pkn012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0125"/><p>Sengketa batas darat antarnegara tetangga</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn012" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn012"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn012]"><input id="remind_list[pkn012]" name="remind_list[pkn012]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn013">
+<div class="question_title"><strong class="question-heading">13. Wawasan nusantara adalah cara pandang bangsa Indonesia mengenai diri dan tanah airnya sebagai negara kepulauan dengan semua aspek kehidupan yang beragam. Hakekat Wawasan Nusantara adalah….</strong></div>
+<div class="question_options">
+<input name="choice2[pkn013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn013-1" name="choice[pkn013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0131"/><p>Cara pandang suatu daerah di Indonesia.</p></label>
+<input name="choice2[pkn013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn013-2" name="choice[pkn013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0132"/><p>Tingkah laku bangsa Indonesia.</p></label>
+<input name="choice2[pkn013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn013-3" name="choice[pkn013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0133"/><p>Tingkah laku semua warga negara Indonesia.</p></label>
+<input name="choice2[pkn013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn013-4" name="choice[pkn013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0134"/><p>Keutuhan dan kesatuan wilayah nasional.</p></label>
+<input name="choice2[pkn013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn013-5" name="choice[pkn013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0135"/><p>Peraturan yang di taati oleh semua rakyat.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn013" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn013"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn013]"><input id="remind_list[pkn013]" name="remind_list[pkn013]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn014">
+<div class="question_title"><strong class="question-heading">14. Indonesia adalah negara kepulauan. Faktor yang didasarkan pada wilayah Indonesia yang terdiri dari kepulauan adalah faktor....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn014-1" name="choice[pkn014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0141"/><p>Geografi</p></label>
+<input name="choice2[pkn014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn014-2" name="choice[pkn014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0142"/><p>Geografis.</p></label>
+<input name="choice2[pkn014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn014-3" name="choice[pkn014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0143"/><p>Geostrateg.i</p></label>
+<input name="choice2[pkn014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn014-4" name="choice[pkn014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0144"/><p>Geopolitk.</p></label>
+<input name="choice2[pkn014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn014-5" name="choice[pkn014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0145"/><p>Geonasoinal.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn014" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn014"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn014]"><input id="remind_list[pkn014]" name="remind_list[pkn014]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn015">
+<div class="question_title"><strong class="question-heading">15. Wawasan nusantara adalah cara pandang bangsa Indonesia mengenai diri dan lingkungannya,  implementasi dari wawasan nusantara adalah geostategi ketahanan nasional. Yang bertugas mejalankan geostrategi pada informasi diatas adalah....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn015-1" name="choice[pkn015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0151"/><p>Satpol PP.</p></label>
+<input name="choice2[pkn015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn015-2" name="choice[pkn015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0152"/><p>TNI.</p></label>
+<input name="choice2[pkn015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn015-3" name="choice[pkn015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0153"/><p>Kepolisian RI.</p></label>
+<input name="choice2[pkn015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn015-4" name="choice[pkn015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0154"/><p>Pemerintah Daerah.</p></label>
+<input name="choice2[pkn015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn015-5" name="choice[pkn015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0155"/><p>Seluruh rakyat Indonesia.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn015" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn015"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn015]"><input id="remind_list[pkn015]" name="remind_list[pkn015]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn016">
+<div class="question_title"><strong class="question-heading">16. NKRI yang berbentuk republik ditegaskan dalam UUD 1945 pasal 1 ayat 1. NKRI harga mati yaitu negara kesatuan RI harus tetap dipertahankan. Sesuai dengan informasi diatas NKRI harus tetap dipertahankan tercantum di dalam UUD 1945 Pasal....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn016-1" name="choice[pkn016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0161"/><p>37 ayat 1.</p></label>
+<input name="choice2[pkn016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn016-2" name="choice[pkn016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0162"/><p>37 ayat 2.</p></label>
+<input name="choice2[pkn016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn016-3" name="choice[pkn016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0163"/><p>37 ayat 3.</p></label>
+<input name="choice2[pkn016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn016-4" name="choice[pkn016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0164"/><p>37 ayat 4.</p></label>
+<input name="choice2[pkn016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn016-5" name="choice[pkn016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0165"/><p>37 ayat 5.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn016" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn016"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn016]"><input id="remind_list[pkn016]" name="remind_list[pkn016]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn017">
+<div class="question_title"><strong class="question-heading">17. Pada tanggal 27 Desember 1949 Negara Indonesia berbentuk negara serikat. Pembentukan RIS bertentangan dengan cita cita bangsa Indonesia karena ....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn017-1" name="choice[pkn017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0171"/><p>Tidak sesuai dengan cita cita bangsa Indonesia.</p></label>
+<input name="choice2[pkn017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn017-2" name="choice[pkn017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0172"/><p>Tidak sesuai dengan UUD RIS di Indonesia.</p></label>
+<input name="choice2[pkn017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn017-3" name="choice[pkn017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0173"/><p>Tidak sesuai dengan Proklamasi Kemerdekaan Indonesia.</p></label>
+<input name="choice2[pkn017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn017-4" name="choice[pkn017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0174"/><p>Tidak sesuai dengan tujuan wawasan nusantara</p></label>
+<input name="choice2[pkn017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn017-5" name="choice[pkn017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0175"/><p>Mengadu domba bangsa Indonesia dengan pemerintah Belanda.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn017" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn017"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn017]"><input id="remind_list[pkn017]" name="remind_list[pkn017]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn018">
+<div class="question_title"><strong class="question-heading">18. Budaya politik adalah pandangan politik ynag mempengaruhi sikap, orientasi dan pilihan politik seseorang. Pada realitanya kehidupan politik di Indonesia di bagi menjadi tiga tipe tipe budaya politik antara lain....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn018-1" name="choice[pkn018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0181"/><p>Budaya politik :  prokial, subjek, partisipasi.</p></label>
+<input name="choice2[pkn018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn018-2" name="choice[pkn018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0182"/><p>Budaya politik :  prokial, Kaula/subjek, partisipan</p></label>
+<input name="choice2[pkn018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn018-3" name="choice[pkn018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0183"/><p>Budaya politik :  promodial ,Kaula ,partisipan</p></label>
+<input name="choice2[pkn018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn018-4" name="choice[pkn018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0184"/><p>Budaya politik :  prokial, Objek, partisipan</p></label>
+<input name="choice2[pkn018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn018-5" name="choice[pkn018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0185"/><p>Budaya politik :  prokial, Kaula/subjek, paradima.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn018" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn018"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn018]"><input id="remind_list[pkn018]" name="remind_list[pkn018]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn019">
+<div class="question_title"><strong class="question-heading">19. Salah satu tujuan partisipasi politik masyarakat dalam kehidupan bernegara adalah....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn019-1" name="choice[pkn019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0191"/><p>Melakukan pengawasan terhadap pemerintah.</p></label>
+<input name="choice2[pkn019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn019-2" name="choice[pkn019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0192"/><p>Mempengaruhi pemilihan pejabat pemerintah.</p></label>
+<input name="choice2[pkn019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn019-3" name="choice[pkn019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0193"/><p>Mengawasi an mengontrol peraturan yang ada.</p></label>
+<input name="choice2[pkn019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn019-4" name="choice[pkn019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0194"/><p>Melaksanakan kewajiban yang bertanggung jawab</p></label>
+<input name="choice2[pkn019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn019-5" name="choice[pkn019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0195"/><p>Melassanakan sistem politik melalui  lembaga perwakilan rakyat.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn019" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn019"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn019]"><input id="remind_list[pkn019]" name="remind_list[pkn019]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn020">
+<div class="question_title"><strong class="question-heading">20. Prinsip Negara hukum yang diterapkan di Indonesia adalah....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn020-1" name="choice[pkn020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0201"/><p>Setiap manusia mempunyai hak yang bebas</p></label>
+<input name="choice2[pkn020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn020-2" name="choice[pkn020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0202"/><p>Kekuasaan kepala Negara tidak tak terbatas</p></label>
+<input name="choice2[pkn020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn020-3" name="choice[pkn020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0203"/><p>Para menteri bertanggung jawab kepada pereiden</p></label>
+<input name="choice2[pkn020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn020-4" name="choice[pkn020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0204"/><p>Adanya lembaga peradilan yang bebas tidak memihak</p></label>
+<input name="choice2[pkn020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn020-5" name="choice[pkn020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0205"/><p>Para hakim dan jaksa bebas berpendapat</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn020" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn020"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn020]"><input id="remind_list[pkn020]" name="remind_list[pkn020]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn021">
+<div class="question_title"><strong class="question-heading">21. Negara Indonesia adalah Negara hukum, hal ini tercantum dalam UUD 1945 pasal....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn021-1" name="choice[pkn021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0211"/><p>Pasal 24 ayat 1</p></label>
+<input name="choice2[pkn021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn021-2" name="choice[pkn021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0212"/><p>Pasal 24 ayat 2</p></label>
+<input name="choice2[pkn021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn021-3" name="choice[pkn021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0213"/><p>Pasal 1 ayat 1</p></label>
+<input name="choice2[pkn021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn021-4" name="choice[pkn021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0214"/><p>Pasal 1 ayat 2</p></label>
+<input name="choice2[pkn021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn021-5" name="choice[pkn021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0215"/><p>Pasal 1 ayat 3</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn021" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn021"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn021]"><input id="remind_list[pkn021]" name="remind_list[pkn021]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn022">
+<div class="question_title"><strong class="question-heading">22. Mahkamah Konstitusi merupakan lembaga negara dan sekaligus lembaga peradilan yang baru dalam sistem ketatanegaraan Republik Indonesia. Keberadaan MK diatur dalam....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn022-1" name="choice[pkn022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0221"/><p>UUD NRI Tahun 1945 pasal 24 dan UU No. 24 Tahun 2004</p></label>
+<input name="choice2[pkn022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn022-2" name="choice[pkn022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0222"/><p>UUD NRI Tahun 1945 pasal 24 A dan UU No. 24 Tahun 2004</p></label>
+<input name="choice2[pkn022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn022-3" name="choice[pkn022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0223"/><p>UUD NRI Tahun 1945 pasal 24 B dan UU No. 24 Tahun 2004</p></label>
+<input name="choice2[pkn022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn022-4" name="choice[pkn022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0224"/><p>UUD NRI Tahun 1945 pasal 24 C dan UU No. 24 Tahun 2004</p></label>
+<input name="choice2[pkn022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn022-5" name="choice[pkn022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0225"/><p>UUD NRI Tahun 1945 pasal 24 C ayat (1) dan UU No. 24 Tahun 2004</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn022" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn022"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn022]"><input id="remind_list[pkn022]" name="remind_list[pkn022]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn023">
+<div class="question_title"><strong class="question-heading">23. Undang-undang Nomor 39 Tahun 1999 adalah mengatur tentang....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn023-1" name="choice[pkn023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0231"/><p>Komnas HAM</p></label>
+<input name="choice2[pkn023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn023-2" name="choice[pkn023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0232"/><p>Pemberantasan korupsi</p></label>
+<input name="choice2[pkn023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn023-3" name="choice[pkn023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0233"/><p>Pengadilan HAM</p></label>
+<input name="choice2[pkn023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn023-4" name="choice[pkn023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0234"/><p>Hak asasi manusia</p></label>
+<input name="choice2[pkn023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn023-5" name="choice[pkn023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0235"/><p>Pidana pencucian uang</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn023" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn023"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn023]"><input id="remind_list[pkn023]" name="remind_list[pkn023]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn024">
+<div class="question_title"><strong class="question-heading">24. Komisi      Nasional      Hak      Asasi      Manusia      di      Indonesia mempunyai tugas pokok, antara lain....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn024-1" name="choice[pkn024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0241"/><p>Membentuk perundang undangan tentang HAM</p></label>
+<input name="choice2[pkn024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn024-2" name="choice[pkn024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0242"/><p>Menyelesaikan kasus pelanggaran HAM</p></label>
+<input name="choice2[pkn024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn024-3" name="choice[pkn024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0243"/><p>Melindungi anak anak dari kekerasan</p></label>
+<input name="choice2[pkn024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn024-4" name="choice[pkn024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0244"/><p>Mengatasi masalah masalah keluarga</p></label>
+<input name="choice2[pkn024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn024-5" name="choice[pkn024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0245"/><p>Memantau pelaksanaan HAM di Indonesia</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn024" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn024"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn024]"><input id="remind_list[pkn024]" name="remind_list[pkn024]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn025">
+<div class="question_title"><strong class="question-heading">25. Hak mendapat perlakuan yang adil dan wajar dalam penangkapan, penahanan, penggeledahan, peradilan, ataupun pembelaan hukum adalah HAM dalam bidang....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn025-1" name="choice[pkn025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0251"/><p>Property rights</p></label>
+<input name="choice2[pkn025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn025-2" name="choice[pkn025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0252"/><p>Procedural rights</p></label>
+<input name="choice2[pkn025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn025-3" name="choice[pkn025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0253"/><p>Rights and legal equality</p></label>
+<input name="choice2[pkn025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn025-4" name="choice[pkn025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0254"/><p>Political rights</p></label>
+<input name="choice2[pkn025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn025-5" name="choice[pkn025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0255"/><p>Social and culture rights</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn025" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn025"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn025]"><input id="remind_list[pkn025]" name="remind_list[pkn025]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn026">
+<div class="question_title"><strong class="question-heading">26. Demokrasi yang menjunjung tinggi persamaan dalam bidang politik, tanpa disertai upaya untuk mengurangi atau menghilangkan kesenjangan dalam bidang ekonomi disebut demokrasi....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn026-1" name="choice[pkn026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0261"/><p>Langsung</p></label>
+<input name="choice2[pkn026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn026-2" name="choice[pkn026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0262"/><p>Konstitusional</p></label>
+<input name="choice2[pkn026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn026-3" name="choice[pkn026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0263"/><p>Material</p></label>
+<input name="choice2[pkn026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn026-4" name="choice[pkn026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0264"/><p>Proletar</p></label>
+<input name="choice2[pkn026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn026-5" name="choice[pkn026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0265"/><p>Formal</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn026" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn026"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn026]"><input id="remind_list[pkn026]" name="remind_list[pkn026]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn027">
+<div class="question_title"><strong class="question-heading">27. Indonesia adalah negara demokrasi, sebagaimana tercantum dalam UUD NRI Tahun 1945 yang menyatakan “Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang- Undang Dasar”. Hal tersebut tercantum dalam....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn027-1" name="choice[pkn027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0271"/><p>Pasal 2 ayat (1)</p></label>
+<input name="choice2[pkn027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn027-2" name="choice[pkn027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0272"/><p>Pasal 1 ayat (1)</p></label>
+<input name="choice2[pkn027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn027-3" name="choice[pkn027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0273"/><p>Pasal 2 ayat (2)</p></label>
+<input name="choice2[pkn027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn027-4" name="choice[pkn027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0274"/><p>Pasal 1 ayat (2)</p></label>
+<input name="choice2[pkn027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn027-5" name="choice[pkn027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0275"/><p>Pasal 2 ayat (3)</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn027" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn027"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn027]"><input id="remind_list[pkn027]" name="remind_list[pkn027]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn028">
+<div class="question_title"><strong class="question-heading">28. Demokrasi Pancasila bersumber pada....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn028-1" name="choice[pkn028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0281"/><p>Warisan para penjajah indonesia</p></label>
+<input name="choice2[pkn028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn028-2" name="choice[pkn028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0282"/><p>Kepribadian bangsa indonesia</p></label>
+<input name="choice2[pkn028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn028-3" name="choice[pkn028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0283"/><p>Demokrasi negara-negara lain</p></label>
+<input name="choice2[pkn028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn028-4" name="choice[pkn028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0284"/><p>Perpaduan demokrasi dari berbagai Negara</p></label>
+<input name="choice2[pkn028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn028-5" name="choice[pkn028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0285"/><p>Ketuhanan yang maha esa</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn028" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn028"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn028]"><input id="remind_list[pkn028]" name="remind_list[pkn028]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn029">
+<div class="question_title"><strong class="question-heading">29. Pengalaman pada zaman dahulu kala Pada saat ini sering mendengar atau melihat berita tentang perselisihan antar kampung yang disebabkan masalah sepele. Kejadian tersebut mengakibatkan jatuhnya kurban jiwa. Kasus tersebut bisa dihindari apabila anggota masyarakat melakukan sikap yang sesuai dengan hukum yang berlaku,diantaranya adalah....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn029-1" name="choice[pkn029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0291"/><p>Saling menghargai dan menghormati warga yang berada si sekitar kita.</p></label>
+<input name="choice2[pkn029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn029-2" name="choice[pkn029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0292"/><p>Berperan aktif dalam kegiatan pengamanan lingkungan disekitar tempat tinggal kita.</p></label>
+<input name="choice2[pkn029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn029-3" name="choice[pkn029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0293"/><p>Bersikap terbuka terhadap perubahan dan pemikiran orang lain yang berbeda.</p></label>
+<input name="choice2[pkn029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn029-4" name="choice[pkn029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0294"/><p>Menghargai perbedan pendapat dengan orang lain ketika bermusyaawarah.</p></label>
+<input name="choice2[pkn029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn029-5" name="choice[pkn029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0295"/><p>Saling menghormati dan bersikap toleran terhadap perbedaan yang terjadi.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn029" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn029"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn029]"><input id="remind_list[pkn029]" name="remind_list[pkn029]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn030">
+<div class="question_title"><strong class="question-heading">30. Salah satu contoh HAM bagi bangsa Indonesia yang bersifat pribadi, adalah....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn030-1" name="choice[pkn030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0301"/><p>Memeluk agama dan beribadah sesuai dengan keyakinan.</p></label>
+<input name="choice2[pkn030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn030-2" name="choice[pkn030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0302"/><p>Mendirikan suatu perusahaan dan mengelolanya</p></label>
+<input name="choice2[pkn030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn030-3" name="choice[pkn030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0303"/><p>Menjadi kandidat dalam suatu pemilihan ketua</p></label>
+<input name="choice2[pkn030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn030-4" name="choice[pkn030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0304"/><p>Tampil istimewa mengekspreikan hasil karya seni</p></label>
+<input name="choice2[pkn030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn030-5" name="choice[pkn030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0305"/><p>Menciptakan suatu model yang akan diikiti orang lain</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn030" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn030"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn030]"><input id="remind_list[pkn030]" name="remind_list[pkn030]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn031">
+<div class="question_title"><strong class="question-heading">31. Pernyataan sedunia tentang Hak Asasi Manusia yang lahir pada tanggal 10 Desember 1948 dan menjadi piagam HAM dunia adalah....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn031-1" name="choice[pkn031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0311"/><p>Declaration of Independence</p></label>
+<input name="choice2[pkn031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn031-2" name="choice[pkn031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0312"/><p>Universal Declaration of Human Rights</p></label>
+<input name="choice2[pkn031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn031-3" name="choice[pkn031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0313"/><p>Magna Charta</p></label>
+<input name="choice2[pkn031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn031-4" name="choice[pkn031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0314"/><p>Rights of Determination</p></label>
+<input name="choice2[pkn031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn031-5" name="choice[pkn031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0315"/><p>Bill of Rights</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn031" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn031"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn031]"><input id="remind_list[pkn031]" name="remind_list[pkn031]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn032">
+<div class="question_title"><strong class="question-heading">32. Faktor factor penghambat dalam rangka upaya penegakan Hak Asasi Manusia di Indonesia, adalah....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn032-1" name="choice[pkn032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0321"/><p>Kurangnya aparat penegak hukum yang bertugas</p></label>
+<input name="choice2[pkn032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn032-2" name="choice[pkn032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0322"/><p>Pengetahuan masyarakat tentang hukum rendah</p></label>
+<input name="choice2[pkn032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn032-3" name="choice[pkn032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0323"/><p>Kesadaran hukum sebagian masyarakat masih rendah</p></label>
+<input name="choice2[pkn032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn032-4" name="choice[pkn032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0324"/><p>Masih berlakunya sebagian hukum adat daerah</p></label>
+<input name="choice2[pkn032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn032-5" name="choice[pkn032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0325"/><p>Hukum penjajahan dianggap masih berlaku</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn032" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn032"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn032]"><input id="remind_list[pkn032]" name="remind_list[pkn032]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn033">
+<div class="question_title"><strong class="question-heading">33. Nilai dasar yang relatif tetap (tidak berubah) dan menjadi pedoman hidup serta kepribadian bangsa Indonesia yang terdapat dalam sila-sila Pancasila disebut landasan....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn033-1" name="choice[pkn033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0331"/><p>Ideal</p></label>
+<input name="choice2[pkn033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn033-2" name="choice[pkn033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0332"/><p>Konstitusional</p></label>
+<input name="choice2[pkn033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn033-3" name="choice[pkn033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0333"/><p>Konvensional</p></label>
+<input name="choice2[pkn033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn033-4" name="choice[pkn033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0334"/><p>Struktural</p></label>
+<input name="choice2[pkn033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn033-5" name="choice[pkn033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0335"/><p>Operasional</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn033" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn033"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn033]"><input id="remind_list[pkn033]" name="remind_list[pkn033]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn034">
+<div class="question_title"><strong class="question-heading">34. Konsep HAM yang bersumber pada sila kemanusiaan yang adil dan beradab seperti berikut....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn034-1" name="choice[pkn034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0341"/><p>Jaminan kepada setiap manusia untuk melaksanakan ibadah (agama) sesuai dengan keyakinannya</p></label>
+<input name="choice2[pkn034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn034-2" name="choice[pkn034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0342"/><p>Mengakui dan memperlakukan manusia sesuai dengan harkat dan martabatnya sebagai makhluk ciptaan Tuhan Yang Maha Esa</p></label>
+<input name="choice2[pkn034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn034-3" name="choice[pkn034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0343"/><p>Kesadaran berbangsa yang punya martabat ingin sederajat dengan bangsa lain di dunia dan terbebas dari belenggu penjajahan</p></label>
+<input name="choice2[pkn034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn034-4" name="choice[pkn034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0344"/><p>Terlaksananya kedaulatan rakyat yang demokratis yang menjamin hak-hak sipil dan politik untuk mencapai tegaknya HAM</p></label>
+<input name="choice2[pkn034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn034-5" name="choice[pkn034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0345"/><p>Kesempatan yang sama untuk berperan dan menikmati hasil pembangunan secara adil sesuai dengan nilai kemanusiaan dan dharma baktinya</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn034" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn034"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn034]"><input id="remind_list[pkn034]" name="remind_list[pkn034]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn035">
+<div class="question_title"><strong class="question-heading">35. Sikap dan prilaku yang sesuai dengan nilai-nilai Pancasila Sila Persatuan Indonesia adalah....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn035-1" name="choice[pkn035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0351"/><p>Mengakui persamaan derajad, harkat, martabat manusia</p></label>
+<input name="choice2[pkn035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn035-2" name="choice[pkn035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0352"/><p>Mendahulukan kepentingan bangsa dan negrara</p></label>
+<input name="choice2[pkn035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn035-3" name="choice[pkn035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0353"/><p>Percaya dan takwa terhadap Tuhan Yang Maha Esa</p></label>
+<input name="choice2[pkn035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn035-4" name="choice[pkn035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0354"/><p>Tidak memaksakan agama kepada orang lain</p></label>
+<input name="choice2[pkn035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn035-5" name="choice[pkn035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0355"/><p>Musyawarah mufakat dalam segala urusan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn035" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn035"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn035]"><input id="remind_list[pkn035]" name="remind_list[pkn035]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn036">
+<div class="question_title"><strong class="question-heading">36. Hak asasi manusia berlaku untuk semua orang tanpa memandang status, suku bangsa, gender, atau perbedaan lainnya adalah....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn036-1" name="choice[pkn036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0361"/><p>Tidak dapat dicabut</p></label>
+<input name="choice2[pkn036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn036-2" name="choice[pkn036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0362"/><p>Tidak dapat dibagi</p></label>
+<input name="choice2[pkn036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn036-3" name="choice[pkn036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0363"/><p>Hakiki</p></label>
+<input name="choice2[pkn036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn036-4" name="choice[pkn036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0364"/><p>Universal</p></label>
+<input name="choice2[pkn036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn036-5" name="choice[pkn036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0365"/><p>Internasional</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn036" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn036"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn036]"><input id="remind_list[pkn036]" name="remind_list[pkn036]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn037">
+<div class="question_title"><strong class="question-heading">37. Kejahatan genosida adalah suatu perbuatan yang dilakukan untuk memusnahkan seluruh/sebagian kelompok bangsa, ras, etnis, dan agama. Cara yang digunakan seperti berikut, kecuali....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn037-1" name="choice[pkn037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0371"/><p>Perpindahan penduduk dari suatu tempat ke tempat lainnya sebagian maupun seluruhnya</p></label>
+<input name="choice2[pkn037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn037-2" name="choice[pkn037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0372"/><p>Berbuat yang mengakibatkan penderitaan fisik atau mental yang berat</p></label>
+<input name="choice2[pkn037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn037-3" name="choice[pkn037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0373"/><p>Menciptakan kondisi kehidupan kelompok yang akan mengakibatkan pemusnahan secara fisik, baik seluruh atau pun sebagian</p></label>
+<input name="choice2[pkn037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn037-4" name="choice[pkn037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0374"/><p>Memaksakan tindakan-tindakan yang bertujuan mencegah kelahiran di dalam kelompok</p></label>
+<input name="choice2[pkn037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn037-5" name="choice[pkn037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0375"/><p>Memindahkan secara paksa anak-anak dari kelompok tertentu ke kelompok lain</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn037" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn037"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn037]"><input id="remind_list[pkn037]" name="remind_list[pkn037]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn038">
+<div class="question_title"><strong class="question-heading">38. Proses peradilan HAM berat dimulai sejak dilakukan penyelidikan adanya dugaan kuat terjadinya pelanggaran HAM berat. Penyelidikan dilakukan oleh....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn038-1" name="choice[pkn038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0381"/><p>Jaksa Agung Republik Indonesia</p></label>
+<input name="choice2[pkn038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn038-2" name="choice[pkn038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0382"/><p>Komisi Nasional Hak Asasi Manusia</p></label>
+<input name="choice2[pkn038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn038-3" name="choice[pkn038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0383"/><p>Komisi Nasional Perlindungan Anak dan Perempuan</p></label>
+<input name="choice2[pkn038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn038-4" name="choice[pkn038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0384"/><p>Kepolisian Republik Indonesia</p></label>
+<input name="choice2[pkn038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn038-5" name="choice[pkn038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0385"/><p>Mahkamah Agung Republik Indonesia</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn038" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn038"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn038]"><input id="remind_list[pkn038]" name="remind_list[pkn038]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn039">
+<div class="question_title"><strong class="question-heading">39. Perkara pelanggaran HAM berat diperiksa dan diputus oleh Pengadilan HAM dilakukan oleh majelis hakim pengadilan HAM yang berjumlah....</strong></div>
+<div class="question_options">
+<input name="choice2[pkn039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn039-1" name="choice[pkn039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0391"/><p>3 orang hakim</p></label>
+<input name="choice2[pkn039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn039-2" name="choice[pkn039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0392"/><p>4 orang hakim</p></label>
+<input name="choice2[pkn039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn039-3" name="choice[pkn039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0393"/><p>5 orang hakim</p></label>
+<input name="choice2[pkn039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn039-4" name="choice[pkn039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0394"/><p>7 orang hakim</p></label>
+<input name="choice2[pkn039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn039-5" name="choice[pkn039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0395"/><p>9 orang hakim</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn039" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn039"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn039]"><input id="remind_list[pkn039]" name="remind_list[pkn039]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn040">
+<div class="question_title"><strong class="question-heading">40. Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 (UUD NRI Tahun 1945) disahkan oleh PPKI pada tanggal...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn040-1" name="choice[pkn040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0401"/><p>1 Juni 1945</p></label>
+<input name="choice2[pkn040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn040-2" name="choice[pkn040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0402"/><p>22 Juni 1945</p></label>
+<input name="choice2[pkn040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn040-3" name="choice[pkn040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0403"/><p>17 Agustus 1945</p></label>
+<input name="choice2[pkn040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn040-4" name="choice[pkn040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0404"/><p>18 Agustus 1945</p></label>
+<input name="choice2[pkn040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn040-5" name="choice[pkn040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0405"/><p>20 Agustus 1945</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn040" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn040"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn040]"><input id="remind_list[pkn040]" name="remind_list[pkn040]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn041">
+<div class="question_title"><strong class="question-heading">41. UUD 1945 merupakan bagian dari hukum dasar tertulis. Hukum dasar yang tidak tertulis dan tumbuh dalam praktik penyelenggaraan negara disebut...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn041]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn041-1" name="choice[pkn041]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0411"/><p>Traktat</p></label>
+<input name="choice2[pkn041]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn041-2" name="choice[pkn041]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0412"/><p>Konvensi</p></label>
+<input name="choice2[pkn041]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn041-3" name="choice[pkn041]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0413"/><p>Yurisprudensi</p></label>
+<input name="choice2[pkn041]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn041-4" name="choice[pkn041]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0414"/><p>Dekret</p></label>
+<input name="choice2[pkn041]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn041-5" name="choice[pkn041]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0415"/><p>Perppu</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn041" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn041"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn041]"><input id="remind_list[pkn041]" name="remind_list[pkn041]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn042">
+<div class="question_title"><strong class="question-heading">42. Pembukaan UUD NRI Tahun 1945 memuat empat pokok pikiran. Pokok pikiran pertama adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn042]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn042-1" name="choice[pkn042]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0421"/><p>Ketuhanan Yang Maha Esa menurut dasar kemanusiaan yang adil dan beradab</p></label>
+<input name="choice2[pkn042]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn042-2" name="choice[pkn042]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0422"/><p>Keadilan sosial bagi seluruh rakyat Indonesia</p></label>
+<input name="choice2[pkn042]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn042-3" name="choice[pkn042]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0423"/><p>Kedaulatan rakyat, berdasarkan atas kerakyatan dan permusyawaratan/perwakilan</p></label>
+<input name="choice2[pkn042]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn042-4" name="choice[pkn042]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0424"/><p>Persatuan, yaitu negara melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia</p></label>
+<input name="choice2[pkn042]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn042-5" name="choice[pkn042]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0425"/><p>Kemanusiaan yang adil dan beradab berdasarkan persatuan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn042" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn042"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn042]"><input id="remind_list[pkn042]" name="remind_list[pkn042]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn043">
+<div class="question_title"><strong class="question-heading">43. Amandemen UUD NRI Tahun 1945 dilakukan oleh MPR sebanyak empat kali pada periode tahun...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn043]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn043-1" name="choice[pkn043]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0431"/><p>1998–2001</p></label>
+<input name="choice2[pkn043]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn043-2" name="choice[pkn043]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0432"/><p>1999–2002</p></label>
+<input name="choice2[pkn043]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn043-3" name="choice[pkn043]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0433"/><p>2000–2003</p></label>
+<input name="choice2[pkn043]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn043-4" name="choice[pkn043]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0434"/><p>2001–2004</p></label>
+<input name="choice2[pkn043]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn043-5" name="choice[pkn043]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0435"/><p>2002–2005</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn043" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn043"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn043]"><input id="remind_list[pkn043]" name="remind_list[pkn043]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn044">
+<div class="question_title"><strong class="question-heading">44. Salah satu tujuan utama dilakukannya perubahan (amandemen) UUD NRI Tahun 1945 adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn044]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn044-1" name="choice[pkn044]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0441"/><p>Memperkuat kekuasaan absolut presiden</p></label>
+<input name="choice2[pkn044]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn044-2" name="choice[pkn044]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0442"/><p>Menghapus sistem pembagian kekuasaan</p></label>
+<input name="choice2[pkn044]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn044-3" name="choice[pkn044]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0443"/><p>Menyempurnakan aturan dasar mengenai jaminan dan perlindungan hak asasi manusia</p></label>
+<input name="choice2[pkn044]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn044-4" name="choice[pkn044]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0444"/><p>Membatasi hak pilih warga negara dalam pemilu</p></label>
+<input name="choice2[pkn044]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn044-5" name="choice[pkn044]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0445"/><p>Menjadikan Pembukaan UUD 1945 dapat diubah sewaktu-waktu</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn044" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn044"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn044]"><input id="remind_list[pkn044]" name="remind_list[pkn044]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn045">
+<div class="question_title"><strong class="question-heading">45. Bagian dari UUD NRI Tahun 1945 yang tidak dapat diubah oleh MPR berdasarkan kesepakatan dan ketentuan konstitusi adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn045]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn045-1" name="choice[pkn045]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0451"/><p>Pasal-pasal batang tubuh</p></label>
+<input name="choice2[pkn045]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn045-2" name="choice[pkn045]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0452"/><p>Aturan Peralihan</p></label>
+<input name="choice2[pkn045]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn045-3" name="choice[pkn045]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0453"/><p>Aturan Tambahan</p></label>
+<input name="choice2[pkn045]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn045-4" name="choice[pkn045]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0454"/><p>Pembukaan UUD NRI Tahun 1945</p></label>
+<input name="choice2[pkn045]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn045-5" name="choice[pkn045]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0455"/><p>Penjelasan UUD NRI Tahun 1945</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn045" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn045"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn045]"><input id="remind_list[pkn045]" name="remind_list[pkn045]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn046">
+<div class="question_title"><strong class="question-heading">46. Lembaga negara yang berwenang mengubah dan menetapkan Undang-Undang Dasar berdasarkan Pasal 37 UUD NRI Tahun 1945 adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn046]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn046-1" name="choice[pkn046]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0461"/><p>Presiden</p></label>
+<input name="choice2[pkn046]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn046-2" name="choice[pkn046]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0462"/><p>DPR</p></label>
+<input name="choice2[pkn046]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn046-3" name="choice[pkn046]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0463"/><p>DPD</p></label>
+<input name="choice2[pkn046]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn046-4" name="choice[pkn046]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0464"/><p>MPR</p></label>
+<input name="choice2[pkn046]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn046-5" name="choice[pkn046]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0465"/><p>Mahkamah Konstitusi</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn046" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn046"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn046]"><input id="remind_list[pkn046]" name="remind_list[pkn046]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn047">
+<div class="question_title"><strong class="question-heading">47. Sistem saling mengawasi dan mengimbangi antarlembaga negara agar tidak ada satu lembaga yang terlalu dominan disebut...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn047]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn047-1" name="choice[pkn047]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0471"/><p>Check and balances</p></label>
+<input name="choice2[pkn047]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn047-2" name="choice[pkn047]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0472"/><p>Rule of law</p></label>
+<input name="choice2[pkn047]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn047-3" name="choice[pkn047]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0473"/><p>Trias politica murni</p></label>
+<input name="choice2[pkn047]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn047-4" name="choice[pkn047]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0474"/><p>Judicial review</p></label>
+<input name="choice2[pkn047]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn047-5" name="choice[pkn047]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0475"/><p>Desentralisasi fiscal</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn047" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn047"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn047]"><input id="remind_list[pkn047]" name="remind_list[pkn047]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn048">
+<div class="question_title"><strong class="question-heading">48. Bunyi Pasal 1 ayat (2) UUD NRI Tahun 1945 setelah perubahan ketiga adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn048]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn048-1" name="choice[pkn048]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0481"/><p>Negara Indonesia adalah negara kesatuan yang berbentuk republic</p></label>
+<input name="choice2[pkn048]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn048-2" name="choice[pkn048]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0482"/><p>Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar</p></label>
+<input name="choice2[pkn048]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn048-3" name="choice[pkn048]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0483"/><p>Presiden memegang kekuasaan pemerintahan menurut Undang-Undang Dasar</p></label>
+<input name="choice2[pkn048]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn048-4" name="choice[pkn048]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0484"/><p>Kekuasaan kehakiman merupakan kekuasaan yang merdeka</p></label>
+<input name="choice2[pkn048]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn048-5" name="choice[pkn048]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0485"/><p>Segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn048" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn048"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn048]"><input id="remind_list[pkn048]" name="remind_list[pkn048]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn049">
+<div class="question_title"><strong class="question-heading">49. Lembaga negara yang berwenang menguji undang-undang terhadap UUD NRI Tahun 1945 adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn049]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn049-1" name="choice[pkn049]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0491"/><p>Mahkamah Agung</p></label>
+<input name="choice2[pkn049]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn049-2" name="choice[pkn049]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0492"/><p>Komisi Yudisial</p></label>
+<input name="choice2[pkn049]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn049-3" name="choice[pkn049]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0493"/><p>Mahkamah Konstitusi</p></label>
+<input name="choice2[pkn049]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn049-4" name="choice[pkn049]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0494"/><p>Badan Pemeriksa Keuangan</p></label>
+<input name="choice2[pkn049]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn049-5" name="choice[pkn049]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0495"/><p>Dewan Perwakilan Rakyat</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn049" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn049"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn049]"><input id="remind_list[pkn049]" name="remind_list[pkn049]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkn050">
+<div class="question_title"><strong class="question-heading">50. Ketentuan mengenai hak dan kewajiban warga negara untuk ikut serta dalam usaha pertahanan dan keamanan negara diatur dalam...</strong></div>
+<div class="question_options">
+<input name="choice2[pkn050]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkn050-1" name="choice[pkn050]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0501"/><p>Pasal 27 ayat (3) UUD NRI Tahun 1945</p></label>
+<input name="choice2[pkn050]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn050-2" name="choice[pkn050]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0502"/><p>Pasal 28A UUD NRI Tahun 1945</p></label>
+<input name="choice2[pkn050]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn050-3" name="choice[pkn050]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0503"/><p>Pasal 31 ayat (1) UUD NRI Tahun 1945</p></label>
+<input name="choice2[pkn050]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn050-4" name="choice[pkn050]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0504"/><p>Pasal 33 ayat (1) UUD NRI Tahun 1945</p></label>
+<input name="choice2[pkn050]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkn050-5" name="choice[pkn050]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkn0505"/><p>Pasal 34 ayat (1) UUD NRI Tahun 1945</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkn050" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkn050"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkn050]"><input id="remind_list[pkn050]" name="remind_list[pkn050]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+</form>
+</div>
+<script>
+(function(){
+  var TIMER_SECONDS = 3600;
+  function pad(n){return String(n).padStart(2,"0");}
+  function format(s){s=Math.max(0,Math.floor(s));return pad(Math.floor(s/3600))+":"+pad(Math.floor((s%3600)/60))+":"+pad(s%60);}
+  function update(){var t=format(TIMER_SECONDS);document.getElementById("exercise_clock_warning").textContent=t;document.getElementById("ppp-floating-clock-time").textContent=t;}
+  update(); setInterval(function(){ if(TIMER_SECONDS>0){TIMER_SECONDS--; update();} },1000);
+  var staticClock=document.getElementById("ppp-static-clock"), floating=document.getElementById("ppp-floating-clock");
+  function onScroll(){var r=staticClock.getBoundingClientRect(); if(r.bottom<0||r.top>window.innerHeight) floating.classList.add("is-visible"); else floating.classList.remove("is-visible");}
+  window.addEventListener("scroll",onScroll); window.addEventListener("resize",onScroll); onScroll();
+})();
+</script>
+<script>
+(function(){
+  function lockRadios(){
+    var radios = document.querySelectorAll('input[type="radio"]');
+    radios.forEach(function(radio){
+      var initial = radio.checked;
+      radio.setAttribute('data-locked-choice', 'true');
+      radio.setAttribute('aria-readonly', 'true');
+      radio.setAttribute('tabindex', '-1');
+      radio.addEventListener('click', function(ev){ ev.preventDefault(); radio.checked = initial; return false; }, true);
+      radio.addEventListener('change', function(){ radio.checked = initial; }, true);
+      radio.addEventListener('keydown', function(ev){ ev.preventDefault(); return false; }, true);
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', lockRadios);
+  } else {
+    lockRadios();
+  }
+})();
+</script><script>
+(function(){
+  function lockRadios(){
+    var radios = document.querySelectorAll('input[type="radio"]');
+    radios.forEach(function(radio){
+      var initial = radio.checked;
+      radio.defaultChecked = initial;
+      radio.setAttribute('data-locked-choice', 'true');
+      radio.setAttribute('aria-readonly', 'true');
+      radio.setAttribute('tabindex', '-1');
+      radio.onclick = function(){ return false; };
+      radio.onkeydown = function(){ return false; };
+      radio.addEventListener('click', function(ev){ ev.preventDefault(); radio.checked = initial; return false; }, true);
+      radio.addEventListener('change', function(){ radio.checked = initial; }, true);
+      radio.addEventListener('keydown', function(ev){ ev.preventDefault(); return false; }, true);
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', lockRadios);
+  } else {
+    lockRadios();
+  }
+})();
+</script></body>
+</html>

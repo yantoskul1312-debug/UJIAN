@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SMK Informatika Utama - ASAS_BIND_XI_2526</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Open Sans",Arial,sans-serif;font-size:14px;line-height:1.42857143;color:#333;background:#fff}
+#cm-header{background:#fff}
+#cm-header .container{width:1170px;max-width:calc(100% - 30px);margin:auto;padding:0 15px}
+#cm-header>.container{min-height:108px;padding-top:9px}
+#header-logo{max-height:92px;max-width:100%}
+.navbar{min-height:50px;background:#337ab7;margin:0;border:0}
+.navbar .container{display:flex;justify-content:space-between;align-items:center}
+.navbar ul{list-style:none;margin:0;padding:0;display:flex}
+.navbar a{display:block;color:#fff;text-decoration:none;padding:15px;line-height:20px}
+.navbar .active a,.navbar a:hover{background:#2c5b8e}
+.avatar-user img{width:36px;height:36px;border-radius:50%;background:#fff;vertical-align:middle}
+.page-wrap{width:calc(100% - 212px);max-width:1140px;margin:0 auto;padding:20px 0 58px}
+.breadcrumb{padding:8px 15px;margin:0 0 21px;list-style:none;background:#f5f5f5;border-radius:4px;min-height:36px;line-height:20px;color:#777}
+.breadcrumb li{display:inline-block}
+.breadcrumb li+li:before{content:"/\00a0";padding:0 5px;color:#ccc}
+.breadcrumb a{color:#337ab7;text-decoration:none}
+.breadcrumb img{width:16px;height:16px;vertical-align:text-bottom;margin-right:3px}
+#ppp-static-clock{display:block;width:100%;margin:0 0 12px 0;padding:7px 10px 8px;border:1px solid #ddd;border-radius:4px;background:#fff;color:#337ab7;text-align:center;font-size:21px;line-height:1.25;font-weight:700}
+#exercise_clock_warning,#ppp-floating-clock-time{display:inline-block;color:#337ab7;font-weight:700}
+.ppp-clock-icon-wrap{display:inline-flex;align-items:center;justify-content:center;margin:0 4px;vertical-align:-3px;width:21px;height:21px}
+.ppp-clock-svg{display:block;width:21px;height:21px}
+#ppp-floating-clock{position:fixed;top:8px;left:50%;transform:translateX(-50%);z-index:999999;display:none;color:#337ab7;font-size:21px;line-height:1.1;font-weight:700;pointer-events:none;text-shadow:0 1px 0 rgba(255,255,255,.85)}
+#ppp-floating-clock.is-visible{display:inline-flex}
+#ppp-floating-clock .ppp-floating-label{display:none}
+.main-question{background:#fff;border:1px solid #ddd;border-radius:4px;margin:0 0 36px 0;padding:24px 20px 35px;box-shadow:0 1px 1px rgba(0,0,0,.025)}
+.question_title,.question_title strong{margin:0 0 15px;color:#555;font-size:21px;line-height:1.28;font-weight:700}
+.question_description{margin:0 0 20px;color:#4f6170;font-size:14px;line-height:1.45;font-weight:400}
+.question-image{display:block;max-width:100%;height:auto;margin:10px 0}
+.question_options{margin:26px 0 0;color:#2f3a43;font-size:14px}
+.question_options>input[type="hidden"]{display:none}
+label.radio{display:block;position:relative;min-height:20px;margin:0 0 14px 40px;padding:0 0 0 25px;color:#26333f;font-size:14px;line-height:1.43;font-weight:400;cursor:default}
+label.radio input[type="radio"]{position:absolute;left:0;top:2px;margin:0;width:13px;height:13px;cursor:default}
+label.radio,label.radio *{pointer-events:none!important}
+label.radio p{margin:0;padding:0;color:#26333f;line-height:1.43;font-weight:400}
+.form-actions{margin:20px 0 0;padding:10px 0 0;border-top:1px solid #ddd}
+.exercise_save_now_button{display:block;margin-left:25px;margin-top:8px}
+.btn{display:inline-block;margin-bottom:0;font-weight:normal;text-align:center;vertical-align:middle;cursor:pointer;background-image:none;border:1px solid transparent;white-space:nowrap;padding:8px 12px;font-size:14px;line-height:1.42857143;border-radius:4px;text-decoration:none}
+.btn-info{color:#fff;background-color:#5bc0de;border-color:#46b8da}
+.checkbox{font-weight:700}
+@media(max-width:900px){.page-wrap{width:calc(100% - 32px);padding-top:14px}.question_title,.question_title strong{font-size:19px}label.radio{margin-left:26px}}
+</style>
+<link href="media/favicon.png" rel="icon" type="image/png"/><link href="media/favicon.png" rel="shortcut icon" type="image/png"/><style>
+/* Locked answer display: selected answers stay visible but cannot be changed from the page UI. */
+label.radio,
+label.radio * {
+  pointer-events: none !important;
+  cursor: default !important;
+}
+label.radio input[type="radio"] {
+  cursor: default !important;
+}
+</style><style>
+/* Answer key applied from Kumpulan_Soal_ASAS_Bahasa_Indonesia_XI.docx; radios are locked visually and by events. */
+label.radio,
+label.radio * {
+  pointer-events: none !important;
+  cursor: default !important;
+}
+label.radio input[type="radio"] {
+  cursor: default !important;
+}
+</style></head>
+<body class="page_origin_">
+<header id="cm-header">
+<div class="container">
+<div class="logo"><a href="#"><img alt="SMK Informatika Utama" id="header-logo" src="media/header-logo.png" title="Edukasi"/></a></div>
+</div>
+<nav class="navbar navbar-default">
+<div class="container">
+<ul class="nav navbar-nav">
+<li class="homepage"><a href="#">Homepage</a></li>
+<li class="my-course active"><a href="#">Daftar Mata Kuliah Ku</a></li>
+</ul>
+<ul class="nav navbar-nav navbar-right">
+<li class="dropdown avatar-user"><a href="#"><img alt="User" class="img-circle" src="media/unknown.png"/></a></li>
+</ul>
+</div>
+</nav>
+</header>
+<div class="page-wrap">
+<ul class="breadcrumb"><li class="active"><a href="#"><img alt="ASASBINDXI2526" src="media/home.png"/> ASASBINDXI2526</a></li><li class="active"><a href="#">Latihan</a></li><li class="active">ASAS_BIND_XI_2526</li></ul>
+<div aria-live="polite" class="count_down ppp-exercise-clock" id="ppp-static-clock">
+<span class="ppp-static-label">Remaining time to finish exercise</span>
+<span class="ppp-clock-icon-wrap"><svg aria-hidden="true" class="ppp-clock-svg" focusable="false" viewbox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" fill="#337ab7" r="30"></circle><circle cx="32" cy="32" fill="#ffffff" r="22"></circle><path d="M32 18v18H19" fill="none" stroke="#337ab7" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"></path></svg></span>
+<span id="exercise_clock_warning">01:00:00</span>
+</div>
+<div aria-hidden="true" aria-live="polite" id="ppp-floating-clock"><span class="ppp-floating-label">Remaining time to finish exercise</span><span id="ppp-floating-clock-time">01:00:00</span></div>
+<form action="#" autocomplete="off" id="exercise_form" method="post" name="frm_exercise">
+<input name="formSent" type="hidden" value="1"/>
+<input name="exerciseId" type="hidden" value="local"/>
+<input id="num_current_id" name="num" type="hidden" value="1"/>
+<input name="question_list" type="hidden" value="bind001,bind002,bind003,bind004,bind005,bind006,bind007,bind008,bind009,bind010,bind011,bind012,bind013,bind014,bind015,bind016,bind017,bind018,bind019,bind020,bind021,bind022,bind023,bind024,bind025,bind026,bind027,bind028,bind029,bind030,bind031,bind032,bind033,bind034,bind035,bind036,bind037,bind038,bind039,bind040,bind041,bind042,bind043,bind044,bind045,bind046,bind047,bind048,bind049,bind050"/>
+<div class="main-question" id="question_div_bind001">
+<div class="question_title"><strong class="question-heading">1. Unsur- unsur atau sistematika yang terdapat dalam teks resensi adalah….</strong></div>
+<div class="question_options">
+<input name="choice2[bind001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind001-1" name="choice[bind001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0011"/><p>identitas buku yang diresensi, pendahuluan (memperkenalkan pengarang, tujuan pengarang buku, dan lain-lain), inti/isi resensi, keunggulan buku, kekurangan buku, dan penutup.</p></label>
+<input name="choice2[bind001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind001-2" name="choice[bind001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0012"/><p>judul resensi, identitas buku yang diresensi, pendahuluan (memperkenalkan pengarang, tujuan pengarang buku, dan lain-lain), inti/isi resensi, keunggulan buku, kekurangan buku, dan penutup.</p></label>
+<input name="choice2[bind001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind001-3" name="choice[bind001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0013"/><p>judul resensi, identitas buku yang diresensi, pendahuluan (memperkenalkan pengarang, tujuan pengarang buku, dan lain-lain), inti/isi resensi, keunggulan buku, dan kekurangan buku.</p></label>
+<input name="choice2[bind001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind001-4" name="choice[bind001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0014"/><p>judul resensi, identitas buku yang diresensi, inti/isi resensi, keunggulan buku, kekurangan buku, dan penutup.</p></label>
+<input name="choice2[bind001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind001-5" name="choice[bind001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0015"/><p>judul resensi, identitas buku yang diresensi, pendahuluan (memperkenalkan pengarang, tujuan pengarang buku, dan lain-lain), keunggulan buku, kekurangan buku, dan penutup.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind001" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind001"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind001]"><input id="remind_list[bind001]" name="remind_list[bind001]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind002">
+<div class="question_title"><strong class="question-heading">2. Buku Seratus Buku Sastra Indonesia yang Patut Dibaca Sebelum Dikuburkan yang ditulis oleh An. Ismanto membingkai buku-buku sastra dalam jenis yang sama. Buku-buku tersebut dibingkai baik yang pada masa lalu dipuja-puja maupun buku-buku yang pada masa lalu dilecehkan. Buku-buku tersebut memiliki nlai nilai mulia yang patut untuk dikaji dan memiliki pengaruh terhadap cara kita dalam meneropong karya sastra bangsa ini ke depan.
+Sumber: http://cawanaksara.blogspot.com/2009/07/antologi-resensi-buku sastra-judul-buku.htm
+
+Kutipan resensi tersebut menginformasikan . . .</strong></div>
+<div class="question_options">
+<input name="choice2[bind002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind002-1" name="choice[bind002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0021"/><p>Pembuka resensi</p></label>
+<input name="choice2[bind002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind002-2" name="choice[bind002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0022"/><p>Kelemahan buku</p></label>
+<input name="choice2[bind002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind002-3" name="choice[bind002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0023"/><p>Kelebihan buku</p></label>
+<input name="choice2[bind002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind002-4" name="choice[bind002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0024"/><p>Isi buku</p></label>
+<input name="choice2[bind002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind002-5" name="choice[bind002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0025"/><p>Sisi baik pengarang</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind002" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind002"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind002]"><input id="remind_list[bind002]" name="remind_list[bind002]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind003">
+<div class="question_title"><strong class="question-heading">3. Ending novel Sang Pemimpi karya Andrea Hirata sangat mengesankan. Alur cerita novel tersebut bagus dan menarik. Tema cerita sederhana, tetapi terbungkus kalimat-kalimat yang penuh makna. Tapi sayangnya ini kurang ada sinergi dengan buku pertama. Yang namanya tetralogi seharusnya empat buku, harus berkesinambungan satu dengan yang lain. Memang, Laskar Pelangi masih sedikit disebut-sebut, tetapi belum mewakili kesinambungan yang bagus. Berhubung sudah terebuai sosok Arai, Ikal dan Jimbron, pembaca menikmati novel tersebut tanpa mempertimbangkan kesinambungan itu.
+Dikutip dari: http.//blog.its.ac.id/ruktin/tulismenulis/sang-pemimpi
+Resensi yang menyatakan keunggulan novel terdapat dalam paragraf . . .</strong></div>
+<div class="question_options">
+<input name="choice2[bind003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind003-1" name="choice[bind003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0031"/><p>Andrea Hirata dapat menghipnotis pembaca. Andrea menghipnotis dengan karakter tokoh-tokoh cerita, seperti Ikal, Arai, dan Jimbron. Tokoh-tokoh cerita itu memiliki karakter yang kuat.</p></label>
+<input name="choice2[bind003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind003-2" name="choice[bind003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0032"/><p>Andrea Hirata merupakan penulis muda berbakat. Salah atau karyanya adalah novel Sang Pemimpi. Novel tersebut menggunakan alur yang sangat menarik.</p></label>
+<input name="choice2[bind003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind003-3" name="choice[bind003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0033"/><p>Andrea Hirata menggambarkan dunia pendidikan Indonesia yang masih di bawah standar, Cerita tersebut saling berkesinambungan antara keempat buku karya Andrea.</p></label>
+<input name="choice2[bind003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind003-4" name="choice[bind003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0034"/><p>Andrea Hirata menggunakan ending cerita dan alur yang menarik. Tema cerita yang digunakan Andrea sederhana. Tema sederhana, tetapi disampaikan dengan kata-kata yang penuh makna.</p></label>
+<input name="choice2[bind003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind003-5" name="choice[bind003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0035"/><p>Andrea Hirata sebagai penulis yang berpengalaman dapat menghidupkan cerita. Andrea dapat membangun suasana haru dalam cerita. Hal tersebut membuat pembaca tertarik membaca karya Andrea.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind003" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind003"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind003]"><input id="remind_list[bind003]" name="remind_list[bind003]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind004">
+<div class="question_title"><strong class="question-heading">4. Bacalah teks berikut!
+Cerpen Hamsad Rangkuti, Ketupat Bat Paku dan Nyak Bedah, yang terdapat dalam buku kumpulan cerpen Bibir dalam Pispot banyak menggunakan bahasa daerah yang tidak dimengerti oleh pembaca. Alur campuran banyak digunakan alam cerpen-cerpen Hamsa Rangkuti.
+
+Kalimat resensi yang mengungkapkan kelemahan cerpen sesuai dengan ilustrasi terebut adalah . . .</strong></div>
+<div class="question_options">
+<input name="choice2[bind004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind004-1" name="choice[bind004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0041"/><p>Alur campuran dalam cerpen tersebut membuat para pembaca sulit untuk mengikuti cara berpikir Hamsad Rangkuti.</p></label>
+<input name="choice2[bind004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind004-2" name="choice[bind004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0042"/><p>Alur campuran dalam cerpen Ketupat Bat Paku dan Nyak Bedah membosankan bagi pembaca karya sastra.</p></label>
+<input name="choice2[bind004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind004-3" name="choice[bind004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0043"/><p>Buku kumpulan cerpen Bibir alam Pispot banyak menggunakan bahasa daerah dan alur campuran yang sulit.</p></label>
+<input name="choice2[bind004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind004-4" name="choice[bind004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0044"/><p>Para pembaca mengalami kesulitan membaca cerpen-cerpen dalam buku kumpulan cerpen Bibir dalam Pispot.</p></label>
+<input name="choice2[bind004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind004-5" name="choice[bind004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0045"/><p>Penggunaan bahasa daerah dalam cerpen Bat Paku dan Nyak Bedah membuat pembaca sulit memahami isinya.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind004" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind004"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind004]"><input id="remind_list[bind004]" name="remind_list[bind004]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind005">
+<div class="question_title"><strong class="question-heading">5. Berikut kalimat yang mengungkapkan kekurangan buku adalah . . .</strong></div>
+<div class="question_options">
+<input name="choice2[bind005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind005-1" name="choice[bind005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0051"/><p>Sayangnya, banyak sekali kata-kata yang sulit sehingga para pembaca sulit mengartikannya.</p></label>
+<input name="choice2[bind005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind005-2" name="choice[bind005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0052"/><p>Buku ini sangat menarik, banyak sekali gambar-gambar yang menarik. Cerita yang disampaikan mudah untuk dimengerti.</p></label>
+<input name="choice2[bind005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind005-3" name="choice[bind005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0053"/><p>Penulis sangat menikmati menggunakan kata-kata dalam membuat novel sehingga memberi kesan tidak menggurui.</p></label>
+<input name="choice2[bind005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind005-4" name="choice[bind005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0054"/><p>Kemunculan buku ini telah memperkaya pengetahuan bisnis, khususnya untuk para pebisnis.</p></label>
+<input name="choice2[bind005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind005-5" name="choice[bind005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0055"/><p>Kekuatan novel ini tidak hanya ari cover-nya saja yang menarik, tetapi juga isi perlembar dari novel ini pun menarik sehingga orang yang membacanya tidak mudah bosan.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind005" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind005"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind005]"><input id="remind_list[bind005]" name="remind_list[bind005]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind006">
+<div class="question_title"><strong class="question-heading">6. Penggalan kalimat resensi buku nonfiksi terdapat dalam pernyataan . . .</strong></div>
+<div class="question_options">
+<input name="choice2[bind006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind006-1" name="choice[bind006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0061"/><p>Gaya Mochtar Lubis sangat kha, majas perbandingan banyak digunakan di dalamnya.</p></label>
+<input name="choice2[bind006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind006-2" name="choice[bind006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0062"/><p>Semua unsur yang harus dimiliki dalam sebuah buku fiksi terpenuhi dalam buku ini.</p></label>
+<input name="choice2[bind006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind006-3" name="choice[bind006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0063"/><p>Buku ini secara keseluruhan memberikan perlindungan terhadap anak-anak Indonesia pada masa depan dalam lingkungan yang baik.</p></label>
+<input name="choice2[bind006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind006-4" name="choice[bind006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0064"/><p>Buku ini mengisahkan seorang guru yang bernama Isa yang hidup pada masa Revolusi.</p></label>
+<input name="choice2[bind006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind006-5" name="choice[bind006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0065"/><p>Dalam novel Burung-Burung Manyar, pengarang menghubungkan kejaian yang dialami tokoh utamanya, Sutadewa alias Teto yang ber-aku.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind006" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind006"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind006]"><input id="remind_list[bind006]" name="remind_list[bind006]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind007">
+<div class="question_title"><strong class="question-heading">7. Perhatikan teks berikut!
+Sebelum mengupas pemikiran-pemikiran mendasar yang muncul dalam filsafat seni, penulis mengangkat pemikiran tentang ilmu seni yang selama ini lebih banyak dilupakan orang. Ilmu seni harus dibedakan dengan seni. Seni itu tentang penghayatan, sedangkan ilmu seni adalah tentang pemahaman. Seni untuk dinikmati, sedangkan ilmu seni untuk dipahami.
+
+Masalah yang disorot dalam resensi di atas adalah . . .</strong></div>
+<div class="question_options">
+<input name="choice2[bind007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind007-1" name="choice[bind007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0071"/><p>Pemikiran penulis tentang ilmu seni</p></label>
+<input name="choice2[bind007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind007-2" name="choice[bind007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0072"/><p>Seni ditujukan untuk dinikmati orang</p></label>
+<input name="choice2[bind007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind007-3" name="choice[bind007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0073"/><p>Masalah yang dipahami para seniman</p></label>
+<input name="choice2[bind007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind007-4" name="choice[bind007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0074"/><p>Nilai filsafat yang terkandung dalam karya-karya seni</p></label>
+<input name="choice2[bind007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind007-5" name="choice[bind007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0075"/><p>Filsafat, seni dan ilmu memiliki perbedaan yang sangat jauh</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind007" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind007"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind007]"><input id="remind_list[bind007]" name="remind_list[bind007]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind008">
+<div class="question_title"><strong class="question-heading">8. Perhatikan penggalan teks berikut!
+Sebelum mengupas pemikiran-pemikiran mendasar yang muncul dalam filsavat seni, penulis mengangkat pemikiran tentang ilmu seni yang selama ini lebih banyak dilupakan orang. Ilmu seni harus dibedakan dengan seni. Seni itu tentang penghayatan, sedangkan ilmu seni adalah tentang pemahaman. Seni untuk dinikmati, sedangkan ilmu seni untuk dipahami.
+
+Perbaikan untuk kata &quot;filsavat&quot; adalah….</strong></div>
+<div class="question_options">
+<input name="choice2[bind008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind008-1" name="choice[bind008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0081"/><p>Filsapat</p></label>
+<input name="choice2[bind008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind008-2" name="choice[bind008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0082"/><p>Filsat</p></label>
+<input name="choice2[bind008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind008-3" name="choice[bind008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0083"/><p>Filasat</p></label>
+<input name="choice2[bind008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind008-4" name="choice[bind008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0084"/><p>FIlasat</p></label>
+<input name="choice2[bind008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind008-5" name="choice[bind008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0085"/><p>Filsafat</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind008" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind008"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind008]"><input id="remind_list[bind008]" name="remind_list[bind008]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind009">
+<div class="question_title"><strong class="question-heading">9. Perhatikan teks berikut!
+Novel Berkisar Merah dengan tokoh Sasi mengisahkan kehidupan penduduk Karangsoga yang miskin. Pemaparan alam perdesaan sangat kuat. Tokoh cerita digambarkan melalui suara batinnya. Penulisannya sangat akrab dengan situasi perdesaan dan kemiskinan.
+
+Kalimat resensi yang menyatakan kelebihan novel tersebut adalah . . .</strong></div>
+<div class="question_options">
+<input name="choice2[bind009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind009-1" name="choice[bind009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0091"/><p>Penulis yang akrab dengan alam perdesaan mampu mengangkat desa miskin, Karangsoga, melalui batin pelakunya alam sebuah novel.</p></label>
+<input name="choice2[bind009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind009-2" name="choice[bind009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0092"/><p>Penduduk Karangsoga yang miskin diangkat oleh penulis Berkisar Merah agar kita lebih paham memaknai kemiskinan.</p></label>
+<input name="choice2[bind009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind009-3" name="choice[bind009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0093"/><p>Novel ini mengisahkan tokoh-tokoh yang hidup di Karangsoga, termasuk Sasi, yang hidup dalam kemiskinan.</p></label>
+<input name="choice2[bind009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind009-4" name="choice[bind009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0094"/><p>Novel ini menggambarkan batin tokoh-tokoh miskin yang tinggal di Karangsoga, tempat tinggal penulis.</p></label>
+<input name="choice2[bind009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind009-5" name="choice[bind009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0095"/><p>Berkisar Merah perlu dibaca orang yang ingin mengentaskan kemiskinan karena batin orang miskin bisa dirasakan.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind009" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind009"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind009]"><input id="remind_list[bind009]" name="remind_list[bind009]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind010">
+<div class="question_title"><strong class="question-heading">10. Perhatikan teks berikut!
+Cerita ini baik dan mudah dimengerti. Pengarang menyajikan masalah yang aktual dan sering kita jumpai sehari-hari. Semuanya dapat diterima akal sehat serta tidak membosankan. Pengarang menguraikan panjang lebar karakter tokoh-tokohnya. Jadi, cerita tidak kabur. Sayang, pengarang sering mngulang ulang kata. Dalam satu buku, mungkin lebih dari empat kisah.
+
+Kalimat reseni yang mengungkapkan kelebihan buku adalah . . .</strong></div>
+<div class="question_options">
+<input name="choice2[bind010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind010-1" name="choice[bind010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0101"/><p>Karakter tidak tergambar dengan cepat dan harus membaca berulang-ulang</p></label>
+<input name="choice2[bind010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind010-2" name="choice[bind010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0102"/><p>Pengarang menghidupkan cerita dengan cerita dan menghalangi</p></label>
+<input name="choice2[bind010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind010-3" name="choice[bind010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0103"/><p>Cerita diungkapkan seperti lazimnya cerita yang lain</p></label>
+<input name="choice2[bind010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind010-4" name="choice[bind010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0104"/><p>Cerita dapat diterima akal sehat dan tidak membosankan</p></label>
+<input name="choice2[bind010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind010-5" name="choice[bind010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0105"/><p>Kebosanan dapat diatasi oleh pembaca buku ini</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind010" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind010"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind010]"><input id="remind_list[bind010]" name="remind_list[bind010]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind011">
+<div class="question_title"><strong class="question-heading">11. Tujuan meresensi buku adalah . . .</strong></div>
+<div class="question_options">
+<input name="choice2[bind011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind011-1" name="choice[bind011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0111"/><p>Memberi informasi kepada khalayak akan kehadiran suatu buku</p></label>
+<input name="choice2[bind011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind011-2" name="choice[bind011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0112"/><p>Memotivasi khalayak agar membaca buku-buku yang lain</p></label>
+<input name="choice2[bind011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind011-3" name="choice[bind011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0113"/><p>Memberi tahu khalayak akan manfaat dari membaca buku</p></label>
+<input name="choice2[bind011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind011-4" name="choice[bind011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0114"/><p>Menyebarkan kekurangan dari suatu buku</p></label>
+<input name="choice2[bind011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind011-5" name="choice[bind011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0115"/><p>Memaksa khalayak untuk membaca sebuah buku</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind011" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind011"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind011]"><input id="remind_list[bind011]" name="remind_list[bind011]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind012">
+<div class="question_title"><strong class="question-heading">12. Berikut ini yang tidak termasuk idenditas buku . . .</strong></div>
+<div class="question_options">
+<input name="choice2[bind012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind012-1" name="choice[bind012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0121"/><p>Judul buku</p></label>
+<input name="choice2[bind012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind012-2" name="choice[bind012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0122"/><p>Harga buku</p></label>
+<input name="choice2[bind012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind012-3" name="choice[bind012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0123"/><p>Jumlah halaman</p></label>
+<input name="choice2[bind012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind012-4" name="choice[bind012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0124"/><p>Editor buku</p></label>
+<input name="choice2[bind012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind012-5" name="choice[bind012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0125"/><p>Penerbit</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind012" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind012"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind012]"><input id="remind_list[bind012]" name="remind_list[bind012]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind013">
+<div class="question_title"><strong class="question-heading">13. Berikut yang bukan merupakan langkah-langkah menulis resensi adalah . . .</strong></div>
+<div class="question_options">
+<input name="choice2[bind013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind013-1" name="choice[bind013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0131"/><p>Menentukan jenis bukuyang ingin diresensi</p></label>
+<input name="choice2[bind013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind013-2" name="choice[bind013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0132"/><p>Menentukan bagian paling menarik dari buku</p></label>
+<input name="choice2[bind013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind013-3" name="choice[bind013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0133"/><p>Menyusun ikhtisar dari buku tersebut</p></label>
+<input name="choice2[bind013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind013-4" name="choice[bind013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0134"/><p>Menaksir harga buku yang diresensi</p></label>
+<input name="choice2[bind013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind013-5" name="choice[bind013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0135"/><p>Membaca buku hingga halaman terakhir</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind013" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind013"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind013]"><input id="remind_list[bind013]" name="remind_list[bind013]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind014">
+<div class="question_title"><strong class="question-heading">14. Bacalah kutipan teks berikut.
+Ahmad Tohari memang pandai membawa pembacanya ke alam imajinasi. Hal itu tidak terlepas dari pilihan kata yang digunakan. Kata-kata yang digunakan tidak berat untuk dipahami pembaca. Masalah yang disoroti peresensi diatas adalah bagian dari . . .</strong></div>
+<div class="question_options">
+<input name="choice2[bind014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind014-1" name="choice[bind014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0141"/><p>Sinopsis buku</p></label>
+<input name="choice2[bind014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind014-2" name="choice[bind014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0142"/><p>Kelemahan buku</p></label>
+<input name="choice2[bind014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind014-3" name="choice[bind014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0143"/><p>Keunggulan buku</p></label>
+<input name="choice2[bind014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind014-4" name="choice[bind014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0144"/><p>Pemaparan tokoh</p></label>
+<input name="choice2[bind014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind014-5" name="choice[bind014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0145"/><p>Keuntungan membaca buku</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind014" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind014"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind014]"><input id="remind_list[bind014]" name="remind_list[bind014]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind015">
+<div class="question_title"><strong class="question-heading">15. Bacalah kutipan teks berikut!
+Betapa bagusnya Mangunwijaya menelusuri latar belakang keturunan tokoh Atik. Ayahnya, Pak Ansana, adalah pecinta alam. Karena itu, tidak mengherankan ketika anaknya,Atik, menjadi ahli biologi di kemudian hari. Atik senang membaca buku. Ia tidak bias dipisahkan dengan buku. Ia juga membuat kariernya dengan buku. Keistimewaan Mangunwijaya lainnya adalah ia menampilkan penutur-penutur sesuai dengan tingkat social dan lingkungannya.
+
+Masalah yang disoroti dalam penggalan resensi novel di atas adalah ….</strong></div>
+<div class="question_options">
+<input name="choice2[bind015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind015-1" name="choice[bind015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0151"/><p>Kelebihan pengarang dalam menggambarkan latar.</p></label>
+<input name="choice2[bind015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind015-2" name="choice[bind015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0152"/><p>Cara pengarang bercerita di dalam novel</p></label>
+<input name="choice2[bind015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind015-3" name="choice[bind015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0153"/><p>Latar belakang kehidupan tokoh</p></label>
+<input name="choice2[bind015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind015-4" name="choice[bind015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0154"/><p>Kepiawaian pengarang dalam menulis cerita</p></label>
+<input name="choice2[bind015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind015-5" name="choice[bind015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0155"/><p>Pemaparan keturunan tokoh Atik</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind015" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind015"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind015]"><input id="remind_list[bind015]" name="remind_list[bind015]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind016">
+<div class="question_title"><strong class="question-heading">16. Pernyataan yang tepat untuk bagian penutup resensi adalah seharusnya ….</strong></div>
+<div class="question_options">
+<input name="choice2[bind016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind016-1" name="choice[bind016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0161"/><p>Menjelaskan informasi-informasi penting yang berkaitan dengan identitas dari bukutersebut</p></label>
+<input name="choice2[bind016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind016-2" name="choice[bind016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0162"/><p>Mampu mengajak pembaca untuk membaca buku karena memiliki nilai yang sangat bermanfaat</p></label>
+<input name="choice2[bind016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind016-3" name="choice[bind016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0163"/><p>Mengajak pembaca untuk memikirkan, merenungkan, dan mendiskusikan lebih jauh masalah dalam buku</p></label>
+<input name="choice2[bind016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind016-4" name="choice[bind016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0164"/><p>Memberikan informasi atau pemahaman yang komperhensif tentang hal yang tampak dan terungkap dalam buku</p></label>
+<input name="choice2[bind016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind016-5" name="choice[bind016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0165"/><p>Berisi uraian tentang buku itu penting atau tidak, sasaran pembaca, dan alasan harus membaca buku tersebut.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind016" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind016"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind016]"><input id="remind_list[bind016]" name="remind_list[bind016]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind017">
+<div class="question_title"><strong class="question-heading">17. Kalimat resensi yang mengungkapkan keunggulan buku adalah . . .</strong></div>
+<div class="question_options">
+<input name="choice2[bind017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind017-1" name="choice[bind017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0171"/><p>Karakter tokoh tidak tergambar dengan cepat dan perlu membacanya berulang ulang</p></label>
+<input name="choice2[bind017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind017-2" name="choice[bind017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0172"/><p>Alur cerita dalam buku tersebut biasa-biasa saja, tidak ada yang baru atau unik</p></label>
+<input name="choice2[bind017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind017-3" name="choice[bind017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0173"/><p>Pengarang menambahkan informasi-informasi yang tidak berhubungn dengan cerita</p></label>
+<input name="choice2[bind017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind017-4" name="choice[bind017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0174"/><p>Cerita diungkapkan seperti lazimnya cerita yang lain sehingga terkesan biasa saja</p></label>
+<input name="choice2[bind017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind017-5" name="choice[bind017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0175"/><p>Cerita cukup menarik, dapat diterima akal sehat, dan tidak membosankan untuk dibaca</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind017" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind017"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind017]"><input id="remind_list[bind017]" name="remind_list[bind017]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind018">
+<div class="question_title"><strong class="question-heading">18. Bacalah kutipan teks berikut!
+Novel Layar Terkembang membuka nuanas baru pada zamannya. Pengarang novel ini, Sutan Takdir alisyahbana, membawa pembaharuan dibidang masalah yang diungkapkan. Wanita pada zaman sebelumnya cenderung sebagai pengabdi dalam keluarga yang berkutat hanya pada tiga tempat, yaitu kasur, sumur, dan dapur. Namun, Sutan Takdir Alisyahbana menampilkan keudukan wanita setara dngan pria, yaitu bekerja, aktif diluar rumah, dan memajukan kaumnya, yang diwakilkan dengan tokoh Tuti dalam cerita. Tokoh inilah yang mampu membawa perubahan dan sebagai telaadan para wanita pada masa sekarang.
+
+Kalimat resensi tentang keunggulan novel dengan didasarkan pada kutipan teks tersebut adalah....</strong></div>
+<div class="question_options">
+<input name="choice2[bind018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind018-1" name="choice[bind018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0181"/><p>Wajar apabila novel Layar Terkembang dijadikan bacaan wajib bagi siswa disetiap jenjang sekolah</p></label>
+<input name="choice2[bind018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind018-2" name="choice[bind018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0182"/><p>Memang sepantasnya novel Layar Terkembang mendapatkan penghargaan dari dunia pendidikan</p></label>
+<input name="choice2[bind018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind018-3" name="choice[bind018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0183"/><p>Perjuangan emansipasi wanitalah yang membawa novel ini wajib dikenal didunia pendidikan</p></label>
+<input name="choice2[bind018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind018-4" name="choice[bind018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0184"/><p>Sutan Takdir Alisyahbana adalah seorang yang ahli mengemukakan permasalahan di dunia pendidikan</p></label>
+<input name="choice2[bind018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind018-5" name="choice[bind018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0185"/><p>Pada zaman itu, memang masih jarang novel yang dibahas emansipasi dan perjuangan kaum wanita</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind018" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind018"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind018]"><input id="remind_list[bind018]" name="remind_list[bind018]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind019">
+<div class="question_title"><strong class="question-heading">19. Bacalah informasi berikut!
+Judul buku : Ayat-Ayat Cinta
+Nama pengarang : Habiburrahman El Shirazy
+Tempat dan penerbit : Jakarta, Republika
+Tahun penerbitan : 2004
+Tebal buku : 20,5 x 13,5 cm
+Keungguan : Novel Ayat-Ayat Cinta mengajak kita untuk lebih jernih dan lebih cerdas dalam memahami cakrawala keislaman, kehidupan, dan cinta.
+Kelemahan : Terlalu banyak menggunakan kata dalam bahasa arab yang tidak mudah dipahami
+
+Paragraph yang tepat untuk menggambarkan kelebihan dan kelemahan buku berdasarkan data di atas adalah....</strong></div>
+<div class="question_options">
+<input name="choice2[bind019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind019-1" name="choice[bind019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0191"/><p>Novel Ayat-Ayat Cinta yang ditulis Habiburrahman El Shirazy diterbitkan oleh Penerbit Republika di Jakarta. Novel ini disajikan dengan menggunakan bahasa campuran. Bahasa tersebut adalah bahasa Indonesia dan bahasa Arab</p></label>
+<input name="choice2[bind019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind019-2" name="choice[bind019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0192"/><p>Novel yang ditulis Habiburrahman El Shirazy adalah novel terlaris di Indonesia. Novel ini tampak memiliki banyak kelebihan, dimulai dari isi, tampilan, dan alur cerita yang disajikan. Kelemahan dalam novel ini nyaris tidak ditemukan</p></label>
+<input name="choice2[bind019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind019-3" name="choice[bind019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0193"/><p>Novel terbitan tahun 2004 ini adalah novel yang mengajak pembaca untuk lebih jernih dan cerdas dalam memahami cakrawala keislaman. Buku setebal 20,5 x 13,5 cm ini sangat laris dipasaran sehingga harus segera dibeli dan dibaca.</p></label>
+<input name="choice2[bind019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind019-4" name="choice[bind019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0194"/><p>Novel Ayat-Ayat Cinta terbitan tahun 2004 yang ditulis oleh Habiburrahman El Shirazy adalah novel yang mengajak kita untuklebih jernih dan cerdas dalam memahami cakrawala keislaman, kehidupan, dan cinta. Sayangnya, novel ini terlalu banyak menggunakan kata berbahas arab yang sulit dipahami.</p></label>
+<input name="choice2[bind019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind019-5" name="choice[bind019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0195"/><p>Novel Ayat-Ayat Cinta yang ditulis Habiburrahman El Shirazy adalah novel roman yang membahas soal cinta dengan nuansa keislaman. Novel tersebut sangat mudah dicerna dan dipahami karena menggunakan bahasa Indonesia yang sederhana dan di beberapa bagian menggunakan bahsa Arab.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind019" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind019"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind019]"><input id="remind_list[bind019]" name="remind_list[bind019]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind020">
+<div class="question_title"><strong class="question-heading">20. Bacalah kutipn teks berikut!
+Sulit sekali menemukan kekurangan pada buku ini. Semua unsur yang seharusnya dimiliki dalam sebuah karya fiksi terpenuhi di dalamnya. Siswa yang tidak senang membaca karya sastra memang akan timbul ketidaktertarikan dalam buku ini sebab novel ini menyajikan tema yang seriusdan tidak cukup menghibur.
+
+Masalah yang dinilai dalam penggalan resensi di atas adalah . . .</strong></div>
+<div class="question_options">
+<input name="choice2[bind020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind020-1" name="choice[bind020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0201"/><p>Kekurangan/kelemahan novel</p></label>
+<input name="choice2[bind020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind020-2" name="choice[bind020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0202"/><p>Keunggulan/kelebihan novel</p></label>
+<input name="choice2[bind020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind020-3" name="choice[bind020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0203"/><p>Latar belakang pengarang novel</p></label>
+<input name="choice2[bind020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind020-4" name="choice[bind020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0204"/><p>Kelebihan dan kekurangan novel</p></label>
+<input name="choice2[bind020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind020-5" name="choice[bind020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0205"/><p>Synopsis atau ringkasan novel</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind020" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind020"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind020]"><input id="remind_list[bind020]" name="remind_list[bind020]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind021">
+<div class="question_title"><strong class="question-heading">21. Cermati langkah-langkah berikut!
+(1) Berkunjung ke Perpustakaan dan mengisi daftar hadir pengunjung.
+(2) Melihat daftar buku untuk memilih buku yang diperlukan.
+(3) Mengambil buku yang dimaksud yang ada di rak perpustakaan.
+(4) Menyerahkan buku dan kartu anggota perpustakaan kepada petugas untuk di data
+(5) Petugas meng-scan barcode buku, dan memasukkan ke data peminjam.
+(6) Petugas menyerahkan buku kepada peminjam.
+
+Judul yang tepat untuk teks prosedur berdasarkan langkah-langkah di atas adalah…</strong></div>
+<div class="question_options">
+<input name="choice2[bind021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind021-1" name="choice[bind021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0211"/><p>Cara Berkunjung ke Perpustakaan</p></label>
+<input name="choice2[bind021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind021-2" name="choice[bind021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0212"/><p>Cara Membaca Buku di Perpustakaan</p></label>
+<input name="choice2[bind021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind021-3" name="choice[bind021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0213"/><p>Cara Mengembalikan Buku di Perpustakaan</p></label>
+<input name="choice2[bind021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind021-4" name="choice[bind021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0214"/><p>Cara Meminjam Buku di Perpustakaan</p></label>
+<input name="choice2[bind021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind021-5" name="choice[bind021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0215"/><p>Cara Menjadi Pustakawan di Perpustakaan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind021" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind021"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind021]"><input id="remind_list[bind021]" name="remind_list[bind021]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind022">
+<div class="question_title"><strong class="question-heading">22. Langkah-langkah penyusunan teks prosedur ….
+1) Menginventarisasi macam-macam kegiatan yang pernah atau dapat dilakukan.
+2) ……………………………………………………………………………………
+3) Membuat kerangka dalam bentuk topik-topik kegiatan secara garis besar.
+4) Mengumpulkan bahan-bahan.
+5) Mengembangkan kerangka menjadi sebuah petunjuk yang jelas dan lengkap
+
+Pernyataan yang tepat untuk melengkapi langkah-langkah penyusunan teks prosedur di atas adalah…</strong></div>
+<div class="question_options">
+<input name="choice2[bind022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind022-1" name="choice[bind022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0221"/><p>Menentukan alat</p></label>
+<input name="choice2[bind022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind022-2" name="choice[bind022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0222"/><p>Menentukan tema/topik</p></label>
+<input name="choice2[bind022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind022-3" name="choice[bind022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0223"/><p>Menentukan bahan</p></label>
+<input name="choice2[bind022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind022-4" name="choice[bind022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0224"/><p>Menentukan judul</p></label>
+<input name="choice2[bind022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind022-5" name="choice[bind022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0225"/><p>Mengembangkan tema</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind022" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind022"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind022]"><input id="remind_list[bind022]" name="remind_list[bind022]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind023">
+<div class="question_title"><strong class="question-heading">23. Cermati teks prosedur kompleks berikut!
+Proses Pembuatan Kartu Pelajar di Sekolah
+(1) Setelah blangko selesai Anda isi serahkan kepada petugas yang berjaga!
+(2) Datanglah ke kantor TU di sekolah Anda.!
+(3) Setelah itu Anda akan memasuki ruang pengambilan foto!
+(4) Mintalah blangko untuk kartu pelajar kepada petugas yang berjaga!
+(5) Setelah berfoto kartu pelajar akan selesai kurang lebih 2 minggu.
+(6) Isilah blangko dengan data yang benar dan jujur!
+
+Urutan langkah proses pembuatan Kartu Pelajar di sekolah adalah . . . .</strong></div>
+<div class="question_options">
+<input name="choice2[bind023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind023-1" name="choice[bind023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0231"/><p>1-3-5-6-2-4</p></label>
+<input name="choice2[bind023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind023-2" name="choice[bind023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0232"/><p>2-4-6-1-3-5</p></label>
+<input name="choice2[bind023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind023-3" name="choice[bind023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0233"/><p>6-5-3-2-1-4</p></label>
+<input name="choice2[bind023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind023-4" name="choice[bind023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0234"/><p>4-5-1-3-2-6</p></label>
+<input name="choice2[bind023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind023-5" name="choice[bind023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0235"/><p>5-6-1-3-2-4</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind023" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind023"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind023]"><input id="remind_list[bind023]" name="remind_list[bind023]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind024">
+<div class="question_title"><strong class="question-heading">24. Bacalah kutipan berikut!
+Komputer merupakan salah satu perangkat elektronik yang sering digunakan untuk memudahkan pekerjaan manusia. Sebelum digunakan, komputer ini harus dioperasikan terlebih dahulu. Dalam pengoperasian komputer, kita harus mengikuti setiap prosedur bagaimana cara menghidupkan komputer dengan benar.
+
+Kutipan teks prosedur di atas merupakan bagian….</strong></div>
+<div class="question_options">
+<input name="choice2[bind024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind024-1" name="choice[bind024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0241"/><p>Pernyataan umum</p></label>
+<input name="choice2[bind024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind024-2" name="choice[bind024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0242"/><p>tujuan</p></label>
+<input name="choice2[bind024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind024-3" name="choice[bind024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0243"/><p>tahapan-tahapan</p></label>
+<input name="choice2[bind024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind024-4" name="choice[bind024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0244"/><p>kesimpulan</p></label>
+<input name="choice2[bind024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind024-5" name="choice[bind024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0245"/><p>langkah-langkah</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind024" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind024"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind024]"><input id="remind_list[bind024]" name="remind_list[bind024]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind025">
+<div class="question_title"><strong class="question-heading">25. Teks yang berisi cara, tujuan untuk membuat atau melakukan sesuatu hal dengan langkah demi langkah yang tepat secara berurutan sehingga menghasilkan suatu tujuan yang diinginkan, dinamakan….</strong></div>
+<div class="question_options">
+<input name="choice2[bind025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind025-1" name="choice[bind025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0251"/><p>teks eksposisi</p></label>
+<input name="choice2[bind025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind025-2" name="choice[bind025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0252"/><p>teks eksplanasi</p></label>
+<input name="choice2[bind025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind025-3" name="choice[bind025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0253"/><p>teks observasi</p></label>
+<input name="choice2[bind025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind025-4" name="choice[bind025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0254"/><p>teks prosedur</p></label>
+<input name="choice2[bind025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind025-5" name="choice[bind025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0255"/><p>Teks Editorial</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind025" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind025"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind025]"><input id="remind_list[bind025]" name="remind_list[bind025]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind026">
+<div class="question_title"><strong class="question-heading">26. Teks prosedur yang pada setiap langkahnya bisa diubah tidak harus runut, walaupun berubah, tetapi hasil akhirnya tetap sama, misalnya, jika memasak mie instan kita bisa merebus dengan memasukkan mi dan bumbu kedalam air rebusan dari tungku atau bisa memasukkan air panas kedalam wadah yang berisi mie lalu memasukan bumbu.
+
+Teks prosedur di atas termasuk ke dalam jenis….</strong></div>
+<div class="question_options">
+<input name="choice2[bind026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind026-1" name="choice[bind026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0261"/><p>Teks prosedur kompleks</p></label>
+<input name="choice2[bind026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind026-2" name="choice[bind026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0262"/><p>Teks prosedur sederhana</p></label>
+<input name="choice2[bind026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind026-3" name="choice[bind026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0263"/><p>Teks prosedur protokol</p></label>
+<input name="choice2[bind026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind026-4" name="choice[bind026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0264"/><p>Teks prosedur aktivitas</p></label>
+<input name="choice2[bind026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind026-5" name="choice[bind026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0265"/><p>Teks prosedur sistematis</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind026" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind026"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind026]"><input id="remind_list[bind026]" name="remind_list[bind026]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind027">
+<div class="question_title"><strong class="question-heading">27. Untuk memudahkan pembaca maupun pendengar agar dapat mengikuti langkah atau perintah dari isi teks prosedur yang tujuan akhirnya bisa sesuai keinginan pembaca maupun pendengar merupakan … teks prosedur.
+
+Kalimat yang tepat untuk melengkapi paragraph di atas adalah … .</strong></div>
+<div class="question_options">
+<input name="choice2[bind027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind027-1" name="choice[bind027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0271"/><p>langkah-langkah</p></label>
+<input name="choice2[bind027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind027-2" name="choice[bind027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0272"/><p>pernyataan Umum</p></label>
+<input name="choice2[bind027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind027-3" name="choice[bind027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0273"/><p>tahapan-tahapan</p></label>
+<input name="choice2[bind027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind027-4" name="choice[bind027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0274"/><p>kesimpulan</p></label>
+<input name="choice2[bind027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind027-5" name="choice[bind027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0275"/><p>tujuan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind027" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind027"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind027]"><input id="remind_list[bind027]" name="remind_list[bind027]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind028">
+<div class="question_title"><strong class="question-heading">28. Teks prosedur sederhana yaitu teks yang berisi langkah-langkah sederhana yang biasaya hanya 2-4 langkah saja dalam melakukannya, contohnya cara login facebook, dinamakan...</strong></div>
+<div class="question_options">
+<input name="choice2[bind028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind028-1" name="choice[bind028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0281"/><p>Teks prosedur kompleks</p></label>
+<input name="choice2[bind028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind028-2" name="choice[bind028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0282"/><p>Teks prosedur protokol</p></label>
+<input name="choice2[bind028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind028-3" name="choice[bind028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0283"/><p>Teks prosedur sederhana</p></label>
+<input name="choice2[bind028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind028-4" name="choice[bind028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0284"/><p>Teks prosedur akttivitas</p></label>
+<input name="choice2[bind028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind028-5" name="choice[bind028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0285"/><p>Teks prosedur sistematis</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind028" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind028"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind028]"><input id="remind_list[bind028]" name="remind_list[bind028]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind029">
+<div class="question_title"><strong class="question-heading">29. Bacalah kutipan teks prosedur di bawah ini!
+(1) Kemudian angkat dan sajikan mi di atas piring saji.
+(2) Tumis bumbu yang dihaluskan hingga harum.
+(3) Berilah taburan bawang goreng dan hias dengan potongan timun dan tomat.
+(4) Angkat mi tersebut dan tiriskan.
+(5) Masukkan tauge dan sawi, aduk-aduk hingga layu.
+(6) Masukkkan mi dan telur orak-arik, aduk hingga rata.
+(7) Rebus sebentar mi goreng dalam air mendidih yang sudah dicampur dengan minyak.
+(8) Tuangkan kecap, garam. merica, aduk hingga rata. Masak hingga semua bahan matang.
+
+Urutan langkah membuat mi goreng adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[bind029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind029-1" name="choice[bind029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0291"/><p>7-4-2-5-6-8-1-3</p></label>
+<input name="choice2[bind029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind029-2" name="choice[bind029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0292"/><p>5-2-1-4-7-8-6-3</p></label>
+<input name="choice2[bind029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind029-3" name="choice[bind029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0293"/><p>5-1-4-2-3-7-8-6</p></label>
+<input name="choice2[bind029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind029-4" name="choice[bind029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0294"/><p>7-3-1-6-8-2-5-4</p></label>
+<input name="choice2[bind029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind029-5" name="choice[bind029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0295"/><p>7-1-4-2-3-6-8-5</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind029" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind029"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind029]"><input id="remind_list[bind029]" name="remind_list[bind029]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind030">
+<div class="question_title"><strong class="question-heading">30. Teks prosedur yang berisi banyak langkah dalam melakukannya. contohnya, cara membuat sambal balado, cara mengajukan pembuatan kartu SIM, cara memperpanjang STNK, prosedur pembuatan KTP, dinamakan…</strong></div>
+<div class="question_options">
+<input name="choice2[bind030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind030-1" name="choice[bind030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0301"/><p>Teks prosedur aktivitas</p></label>
+<input name="choice2[bind030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind030-2" name="choice[bind030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0302"/><p>Teks prosedur protokol</p></label>
+<input name="choice2[bind030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind030-3" name="choice[bind030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0303"/><p>Teks prosedur sederhana</p></label>
+<input name="choice2[bind030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind030-4" name="choice[bind030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0304"/><p>Teks prosedur kompleks</p></label>
+<input name="choice2[bind030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind030-5" name="choice[bind030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0305"/><p>Teks prosedur sistematis</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind030" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind030"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind030]"><input id="remind_list[bind030]" name="remind_list[bind030]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind031">
+<div class="question_title"><strong class="question-heading">31. Cermati kutipan teks berikut ini! Setiap orang harus memperhatikan dan menjaga kebersihan, baik kebersihan lingkungan maupun kebersihan diri sendiri. Menjaga kebersihan diri tidaklah sulit. Kita bisa melakukannya dengan kegiatan sederhana seperti mencuci tangan. Perlu diketahui bahwa penyebaran virus penyakit pertama kali bisa berasal dari tangan kita sendiri yang tanpa sadar telah memegang sesuatu yang kotor.
+
+Dalam struktur teks prosedur, kutipan teks di atas merupakan bagian…</strong></div>
+<div class="question_options">
+<input name="choice2[bind031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind031-1" name="choice[bind031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0311"/><p>ulasan</p></label>
+<input name="choice2[bind031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind031-2" name="choice[bind031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0312"/><p>tujuan</p></label>
+<input name="choice2[bind031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind031-3" name="choice[bind031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0313"/><p>penegasan ulang</p></label>
+<input name="choice2[bind031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind031-4" name="choice[bind031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0314"/><p>langkah-langkah</p></label>
+<input name="choice2[bind031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind031-5" name="choice[bind031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0315"/><p>interpretasi</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind031" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind031"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind031]"><input id="remind_list[bind031]" name="remind_list[bind031]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind032">
+<div class="question_title"><strong class="question-heading">32. Bacalah teks prosedur berikut. Komputer merupakan salah satu perangkat elektronik yang sering digunakan untuk memudahkan pekerjaan manusia. Sebelum digunakan, komputer ini harus dioperasikan terlebih dahulu. Dalam pengoperasian komputer, kita harus mengikuti setiap prosedur bagaimana cara menghidupkan komputer dengan benar. Untuk menghidupkan komputer dengan benar, ikutilah langkah-langkah berikut.
+1) Buka penutup layar monitor, CPU, keyboard dan printer.
+2) Pastikan sakelar yang menyediakan arus listrik terhubungkan ke stabilizer atau CPU komputer
+3) Tekan tombol power pada CPU dan tombol power monitor
+4) Komputer akan boating, tunggu proses ini sampai selesai.
+5) Setelah selesai boating, komputer siap untuk digunakan.
+Sumber : ilmusiana.co
+
+Teks prosedur di atas memiliki struktur yang sangat sederhana, yaitu...</strong></div>
+<div class="question_options">
+<input name="choice2[bind032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind032-1" name="choice[bind032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0321"/><p>Langkah-langkah dan pernyataan umum.</p></label>
+<input name="choice2[bind032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind032-2" name="choice[bind032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0322"/><p>Langkah-langkah dan proses</p></label>
+<input name="choice2[bind032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind032-3" name="choice[bind032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0323"/><p>Pernyataan umum dan maksud teks</p></label>
+<input name="choice2[bind032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind032-4" name="choice[bind032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0324"/><p>Tujuan dan langkah-langkah.</p></label>
+<input name="choice2[bind032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind032-5" name="choice[bind032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0325"/><p>Proses dan tujuan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind032" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind032"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind032]"><input id="remind_list[bind032]" name="remind_list[bind032]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind033">
+<div class="question_title"><strong class="question-heading">33. Perhatikan pernyataan di bawah ini!
+Pastikan pula kita menjaga kontak mata dengan pewawancara! Karena kontak mata penting dalam proses komunikasi, termasuk dalam wawancara kerja.
+
+Pernyataan di atas menggunakan kalimat…</strong></div>
+<div class="question_options">
+<input name="choice2[bind033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind033-1" name="choice[bind033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0331"/><p>interogatif</p></label>
+<input name="choice2[bind033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind033-2" name="choice[bind033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0332"/><p>imperatif</p></label>
+<input name="choice2[bind033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind033-3" name="choice[bind033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0333"/><p>persuasif</p></label>
+<input name="choice2[bind033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind033-4" name="choice[bind033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0334"/><p>naratif</p></label>
+<input name="choice2[bind033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind033-5" name="choice[bind033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0335"/><p>kompleks</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind033" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind033"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind033]"><input id="remind_list[bind033]" name="remind_list[bind033]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind034">
+<div class="question_title"><strong class="question-heading">34. Cermati kutipan teks berikut ini!
+Dengan persiapan matang dan unjuk diri yang baik saat wawancara, kita telah meninggalkan kesan yang layak untuk dipertimbangkan oleh perusahaan.
+
+Dalam struktur teks prosedur, kutipan teks di atas merupakan bagian…</strong></div>
+<div class="question_options">
+<input name="choice2[bind034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind034-1" name="choice[bind034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0341"/><p>Ulasan</p></label>
+<input name="choice2[bind034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind034-2" name="choice[bind034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0342"/><p>Pernyataan umum</p></label>
+<input name="choice2[bind034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind034-3" name="choice[bind034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0343"/><p>Penegasan ulang</p></label>
+<input name="choice2[bind034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind034-4" name="choice[bind034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0344"/><p>Langkah-langkah</p></label>
+<input name="choice2[bind034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind034-5" name="choice[bind034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0345"/><p>Tahapan-tahapan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind034" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind034"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind034]"><input id="remind_list[bind034]" name="remind_list[bind034]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind035">
+<div class="question_title"><strong class="question-heading">35. Cermati pernyataan di bawah ini!
+Singkatnya, akan lebih baik bila kita mampu menampilkan sikap yang antusias, verbal, maupun nonverbal. Pernyataan di atas menggunakan kalimat…</strong></div>
+<div class="question_options">
+<input name="choice2[bind035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind035-1" name="choice[bind035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0351"/><p>interogatif</p></label>
+<input name="choice2[bind035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind035-2" name="choice[bind035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0352"/><p>imperatif</p></label>
+<input name="choice2[bind035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind035-3" name="choice[bind035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0353"/><p>persuasif</p></label>
+<input name="choice2[bind035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind035-4" name="choice[bind035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0354"/><p>naratif</p></label>
+<input name="choice2[bind035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind035-5" name="choice[bind035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0355"/><p>kompleks</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind035" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind035"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind035]"><input id="remind_list[bind035]" name="remind_list[bind035]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind036">
+<div class="question_title"><strong class="question-heading">36. Cermati paragraf di bawah ini!
+Cara satu ini memiliki konsep dasar menanam akar tanaman yang kemudian akan tumbuh pada bagian lapisan nutrisi yang tidak dalam dan menjaga sirkulasi tanaman agar tetap mendapat nutrisi, oksigen, dan air secara baik dan tercukupi.
+
+Kata “kemudian” pada paragraf di atas merupakan konjungsi….</strong></div>
+<div class="question_options">
+<input name="choice2[bind036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind036-1" name="choice[bind036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0361"/><p>penambahan</p></label>
+<input name="choice2[bind036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind036-2" name="choice[bind036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0362"/><p>tujuan</p></label>
+<input name="choice2[bind036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind036-3" name="choice[bind036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0363"/><p>kausalitas</p></label>
+<input name="choice2[bind036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind036-4" name="choice[bind036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0364"/><p>temporal</p></label>
+<input name="choice2[bind036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind036-5" name="choice[bind036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0365"/><p>waktu</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind036" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind036"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind036]"><input id="remind_list[bind036]" name="remind_list[bind036]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind037">
+<div class="question_title"><strong class="question-heading">37. Sistem fisik yang menyediakan sarana transportasi, drainase, pengairan, bangunan gedung serta fasilitas publik lainnya, yang mana sarana ini dibutuhkan untuk memenuhi berbagai kebutuhan dasar manusia baik itu kebutuhan ekonomi maupun kebutuhan sosial.
+
+Pernyataan di atas menggunakan beberapa kata teknis, yaitu….</strong></div>
+<div class="question_options">
+<input name="choice2[bind037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind037-1" name="choice[bind037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0371"/><p>drainase, transportasi, sosial</p></label>
+<input name="choice2[bind037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind037-2" name="choice[bind037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0372"/><p>drainase, transportasi, fasilitas publik</p></label>
+<input name="choice2[bind037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind037-3" name="choice[bind037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0373"/><p>transportasi, sarana, publik</p></label>
+<input name="choice2[bind037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind037-4" name="choice[bind037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0374"/><p>bangunan, transportasi, ekonomi</p></label>
+<input name="choice2[bind037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind037-5" name="choice[bind037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0375"/><p>fisik, bangunan, fasilitas</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind037" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind037"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind037]"><input id="remind_list[bind037]" name="remind_list[bind037]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind038">
+<div class="question_title"><strong class="question-heading">38. Bacalah paragraf berikut dengan saksama!
+Gizi buruk pada anak sampai saat ini masih menjadi masalah di Indonesia. Hingga tahun 2017 ada sekitar satu juta anak di Indonesia yang mengalami gizi buruk. Hingga saat ini Indonesia masuk dalam lima besar untuk kasus gizi buruk. Gizi buruk akan memengaruhi banyak organ dan sistem organ yang akan merusak sistem pertahanan tubuh terhadap penyakit. Gizi buruk juga dapat mengganggu pertumbuhan dan perkembangan mental serta penurunan IQ. Kasus gizi buruk ditemukan di Kecamatan Jakenan, tepatnya di Desa Karangrejo Lor. Di Desa Karangrejo Lor terdapat enam kasus gizi buruk pada balita. Data tersebut menunjukkan bahwa kasus gizi buruk di Desa Karangrejo Lor tinggi. Penelitian ini bertujuan untuk mengetahuai penyebab gizi buruk pada balita, khususnya di Desa Karangrejo Lor. Selain itu, penelitian ini bertujuan untuk mencegah dan menurunkan angka gizi buruk pada balita di Desa Karangrejo Lor.
+Disadur dari: http//anysws.blogspot.co.id/2015/02/makalah gizi-buruk.html, diunduh 20 juli 2017
+
+Informasi yang dibahas dalam kutipan proposal di atas adalah ….</strong></div>
+<div class="question_options">
+<input name="choice2[bind038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind038-1" name="choice[bind038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0381"/><p>interogatif</p></label>
+<input name="choice2[bind038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind038-2" name="choice[bind038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0382"/><p>persuasif</p></label>
+<input name="choice2[bind038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind038-3" name="choice[bind038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0383"/><p>imperatif</p></label>
+<input name="choice2[bind038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind038-4" name="choice[bind038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0384"/><p>deklaratif</p></label>
+<input name="choice2[bind038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind038-5" name="choice[bind038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0385"/><p>retoris</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind038" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind038"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind038]"><input id="remind_list[bind038]" name="remind_list[bind038]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind039">
+<div class="question_title"><strong class="question-heading">39. Bacalah paragraf berikut dengan saksama!
+Gizi buruk pada anak sampai saat ini masih menjadi masalah di Indonesia. Hingga tahun 2017 ada sekitar satu juta anak di Indonesia yang mengalami gizi buruk. Hingga saat ini Indonesia masuk dalam lima besar untuk kasus gizi buruk. Gizi buruk akan memengaruhi banyak organ dan sistem organ yang akan merusak sistem pertahanan tubuh terhadap penyakit. Gizi buruk juga dapat mengganggu pertumbuhan dan perkembangan mental serta penurunan IQ. Kasus gizi buruk ditemukan di Kecamatan Jakenan, tepatnya di Desa Karangrejo Lor. Di Desa Karangrejo Lor terdapat enam kasus gizi buruk pada balita. Data tersebut menunjukkan bahwa kasus gizi buruk di Desa Karangrejo Lor tinggi. Penelitian ini bertujuan untuk mengetahuai penyebab gizi buruk pada balita, khususnya di Desa Karangrejo Lor. Selain itu, penelitian ini bertujuan untuk mencegah dan menurunkan angka gizi buruk pada balita di Desa Karangrejo Lor.
+Disadur dari: http//anysws.blogspot.co.id/2015/02/makalah gizi-buruk.html, diunduh 20 juli 2017
+
+Informasi yang sesuai dengan kutipan proposal di atas adalah ….</strong></div>
+<div class="question_options">
+<input name="choice2[bind039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind039-1" name="choice[bind039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0391"/><p>Gizi buruk di Desa Karangrejo diakibatkan akses pelayanan yang sulit dijangkau oleh masyarakat desa.</p></label>
+<input name="choice2[bind039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind039-2" name="choice[bind039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0392"/><p>Masyarakat Desa Karangrejo Lor kurang memperhatikan gizi anak balitanya.</p></label>
+<input name="choice2[bind039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind039-3" name="choice[bind039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0393"/><p>Tingginya angka kasus gizi buruk di Desa Karangrejo Lor, Kecamatan Jakenan.</p></label>
+<input name="choice2[bind039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind039-4" name="choice[bind039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0394"/><p>Gizi buruk yang terjadi di Desa Krangrejo Lor dapat memengaruhi pertumbuhaan dan perkembangan balita di Desa Karangrejo Lor.</p></label>
+<input name="choice2[bind039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind039-5" name="choice[bind039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0395"/><p>Angka gizi buruk di Desa Karangrejo Lor, Kecamatan Jakenan yang sulit turun.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind039" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind039"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind039]"><input id="remind_list[bind039]" name="remind_list[bind039]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind040">
+<div class="question_title"><strong class="question-heading">40. Bacalah paragraf berikut dengan saksama!
+Gizi buruk pada anak sampai saat ini masih menjadi masalah di Indonesia. Hingga tahun 2017 ada sekitar satu juta anak di Indonesia yang mengalami gizi buruk. Hingga saat ini Indonesia masuk dalam lima besar untuk kasus gizi buruk. Gizi buruk akan memengaruhi banyak organ dan sistem organ yang akan merusak sistem pertahanan tubuh terhadap penyakit. Gizi buruk juga dapat mengganggu pertumbuhan dan perkembangan mental serta penurunan IQ. Kasus gizi buruk ditemukan di Kecamatan Jakenan, tepatnya di Desa Karangrejo Lor. Di Desa Karangrejo Lor terdapat enam kasus gizi buruk pada balita. Data tersebut menunjukkan bahwa kasus gizi buruk di Desa Karangrejo Lor tinggi. Penelitian ini bertujuan untuk mengetahuai penyebab gizi buruk pada balita, khususnya di Desa Karangrejo Lor. Selain itu, penelitian ini bertujuan untuk mencegah dan menurunkan angka gizi buruk pada balita di Desa Karangrejo Lor.
+Disadur dari: http//anysws.blogspot.co.id/2015/02/makalah gizi-buruk.html, diunduh 20 juli 2017
+
+Informasi yang sesuai dengan kutipan proposal di atas adalah ….</strong></div>
+<div class="question_options">
+<input name="choice2[bind040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind040-1" name="choice[bind040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0401"/><p>Anak bergizi buruk akan mengalami gangguan pertumbuhan dan penurunan IQ.</p></label>
+<input name="choice2[bind040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind040-2" name="choice[bind040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0402"/><p>Penelitian ini bertujuan untuk mengetahui penyebab gizi buruk pada balita di Indonesia.</p></label>
+<input name="choice2[bind040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind040-3" name="choice[bind040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0403"/><p>Data angka gizi buruk di Desa Karangrejo Lor terus bertambah.</p></label>
+<input name="choice2[bind040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind040-4" name="choice[bind040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0404"/><p>Gizi buruk pada anak masih menjadi masalah terbesar bagi bangsa Indonesia.</p></label>
+<input name="choice2[bind040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind040-5" name="choice[bind040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0405"/><p>Indonesia termasuk ke dalam lima negara yang memerangi gizi buruk.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind040" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind040"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind040]"><input id="remind_list[bind040]" name="remind_list[bind040]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind041">
+<div class="question_title"><strong class="question-heading">41. Perhatikan pernyataan-pernyataan berikut!
+1) Jenis pendekatan yang digunakan dalam penelitian ”Hubungan Penurunan Populasi Capung dan Penurunan Kualitas Air” adalah observasi.
+2) Objek penelitian ini adalah capung dan kualitas air.
+3) Sumber data primer diperoleh dari penelitian yang dilakukan. Sumber data sekunder atau data pelengkap diperoleh dari buku, jurnal ilmiah, dan internet.
+4) Metode pengumpulan dalam penelitian ini adalah dengan metode dokumentasi.
+5) Teknik analisis data dalam penelitian ini adalah dengan menggunakan teknik deskripsi.
+
+Pernyatan-pernyataan tersebut merupakan bagian dari ….</strong></div>
+<div class="question_options">
+<input name="choice2[bind041]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind041-1" name="choice[bind041]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0411"/><p>Latar Belakang</p></label>
+<input name="choice2[bind041]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind041-2" name="choice[bind041]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0412"/><p>Rumusan Masalah</p></label>
+<input name="choice2[bind041]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind041-3" name="choice[bind041]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0413"/><p>Tinjauan Pustaka</p></label>
+<input name="choice2[bind041]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind041-4" name="choice[bind041]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0414"/><p>Metodologi Penelitian</p></label>
+<input name="choice2[bind041]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind041-5" name="choice[bind041]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0415"/><p>Hipotesis</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind041" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind041"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind041]"><input id="remind_list[bind041]" name="remind_list[bind041]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind042">
+<div class="question_title"><strong class="question-heading">42. Kalimat yang berisi pernyataan maksud dan tujuan proposal kegiatan karya wisata kelas XI SMA Nusa Pertiwi adalah …..</strong></div>
+<div class="question_options">
+<input name="choice2[bind042]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind042-1" name="choice[bind042]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0421"/><p>Tujuan umum penelitian ini mencakup dua hal yaitu meningkatkan pengetahuan peserta didik terhadap materi di dalam kelas dan meningkatkan kreativitas peserta didik di luar sekolah.</p></label>
+<input name="choice2[bind042]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind042-2" name="choice[bind042]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0422"/><p>Kegiatan karya wisata bertujuan menambah ilmu pengetahuan peserta didik, membantu peserta didik dalam mengaktualisasikan ilmu yang telah diperoleh di bangku sekolah, dan menggali ilmu-ilmu di luar sekolah.</p></label>
+<input name="choice2[bind042]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind042-3" name="choice[bind042]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0423"/><p>Kegiatan ekstrakulikuler dapat menjadi bekal bagi peserta didik untuk terjun di tengah masyarakat setelah menyelesaikan studinya nanti.</p></label>
+<input name="choice2[bind042]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind042-4" name="choice[bind042]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0424"/><p>Program “Satu Hari di Desa” ini bertujuan mengajak peserta didik untuk mengenal wilayah perdesaan sekaligus sebagai karya wisata.</p></label>
+<input name="choice2[bind042]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind042-5" name="choice[bind042]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0425"/><p>Kepala sekolah beserta komite sekolah telah menetapkan kegiatan karya wisata sebagai kegiatan yang wajib diikuti oleh seluruh peserta didik kelas XI.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind042" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind042"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind042]"><input id="remind_list[bind042]" name="remind_list[bind042]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind043">
+<div class="question_title"><strong class="question-heading">43. Perhatikan ilustrasi berikut!
+Warga SMA Persada akan mengadakan rehabilitasi lingkungan dalam bentuk kegiatan kerja bakti dan penanaman pohon. Kegiatan tersebut akan dilaksanakan pada hari Minggu, tanggal 23 Juli 2020 Latar belakang proposal yang sesuai dengan ilustrasi kegiatan tersebut adalah ….</strong></div>
+<div class="question_options">
+<input name="choice2[bind043]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind043-1" name="choice[bind043]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0431"/><p>Kebersihan lingkungan harus dijaga. Lingkungan yang bersih dan terjaga pelestariannya dapat menjaga kualitas udara. Salah satau cara menjaga kelestarian lingkungan adalah dengan merehabilitasi lingkungan.</p></label>
+<input name="choice2[bind043]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind043-2" name="choice[bind043]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0432"/><p>Kegiatan rehabilitasi lingkungan ini melibatkan seluruh warga SMA Persada Kegiatan ini bertujuan menumbuhkan sikap tanggung jawab terhadap kebersiahan dan lingkungan. Rehabliatas lingkungan ini penting untuk masa depan warga SMA Persada.</p></label>
+<input name="choice2[bind043]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind043-3" name="choice[bind043]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0433"/><p>Kegiatan ini akan dilaksanakan pada hari Minggu, tanggal 23 Juli 2020, di wilayah SMA Persada. Rincian kegiatan tersebut yaitu kerja bakti dan penanaman pohon. Kegiatan tersebut akan dibuka oleh kepala SMA Persada.</p></label>
+<input name="choice2[bind043]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind043-4" name="choice[bind043]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0434"/><p>Kegiatan kerja bakti dan penanaman pohon pada hari Minggu, tanggal 23 Juli 2020 di SMA Persada bertujuan untuk merehabilitasi lingungan yang mulai tercemar. Kegiatan ini digagas oleh warga SMA Persada.</p></label>
+<input name="choice2[bind043]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind043-5" name="choice[bind043]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0435"/><p>Pelaksanaan kegiatan ini diserahkan kepada pengurus SMA Persada. Kesiswaan SMA Persada berharap agar kegiatan kerjabakti dan penanaman pohon ini dapat rutin diadakan. Dengan demikian, rehabilitasi lingkungan SMA Persada dapat terus berlangsung.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind043" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind043"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind043]"><input id="remind_list[bind043]" name="remind_list[bind043]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind044">
+<div class="question_title"><strong class="question-heading">44. Cermati paragraf berikut!
+Penelitian Yayasan Lembaga Konsumen Indonesia (YLKI) terhadap Air Minum Dalam Kemasan (AMDK) yang diproduksi oleh 21 perusahaan menemukan AMDK gelas yang tidak layak minum. Selain itu, ada yang layak minum, tetapi dengan catatan habis dicermati lagi proses produksinya. Jika tidak, ia bisa menjadi tak layak minum. Penelitian YLKI ini dilatarbelakangi oleh ditemukannya AMDK gelas yang tercemar karena bocor dan ditemukannya nomor register yang berbeda-beda dalam satu dus. Bahkan, ada AMDK yang kandungan koloninya jauh melebihi SNI sementara tanggal kedaluwarsa AMDK tersebut masih satu tahun lebih.
+
+Informasi yang tidak sesuai dengan paragraf di atas adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[bind044]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind044-1" name="choice[bind044]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0441"/><p>Standar SNI untuk AMDK gelas boleh melebihi asal batas waktu kedaluwarsanya masih lama.</p></label>
+<input name="choice2[bind044]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind044-2" name="choice[bind044]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0442"/><p>Terdapat AMDK gelas yang tidak layak minum berdasarkan penelitian YLKI.</p></label>
+<input name="choice2[bind044]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind044-3" name="choice[bind044]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0443"/><p>Kandungan koloni jauh melebihi SNI sementara tanggal kedaluwarsa AMDK tersebut masih satu tahun lebih.</p></label>
+<input name="choice2[bind044]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind044-4" name="choice[bind044]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0444"/><p>YLKI melakukan penelitian 21 perusahaan dan menemukan AMDK gelas yang tidak layak minum.</p></label>
+<input name="choice2[bind044]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind044-5" name="choice[bind044]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0445"/><p>Ditemukannya AMDK gelas yang tercemar karena bocor dan ditemukannya nomor register yang berbeda-beda dalam satu dus.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind044" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind044"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind044]"><input id="remind_list[bind044]" name="remind_list[bind044]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind045">
+<div class="question_title"><strong class="question-heading">45. Menentukan sistematika penulisan proposal.
+Contoh:
+(1) Tujuan
+(2) Jenis Kegiatan
+(3) Latar belakang
+(4) Landasan Kegiatan
+(5) Penutup
+(6) Anggaran Biaya
+Sistematika penulisan proposal kegiatan yang tepat ditandai dengan nomor…..</strong></div>
+<div class="question_options">
+<input name="choice2[bind045]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind045-1" name="choice[bind045]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0451"/><p>(1), (3), (2), (4), (6), dan (5)</p></label>
+<input name="choice2[bind045]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind045-2" name="choice[bind045]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0452"/><p>(1), (3), (4), (2), (6), dan (5)</p></label>
+<input name="choice2[bind045]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind045-3" name="choice[bind045]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0453"/><p>(3), (1), (4), (2), (6), dan (5)</p></label>
+<input name="choice2[bind045]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind045-4" name="choice[bind045]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0454"/><p>(4), (2), (1), (6), (3), dan (5)</p></label>
+<input name="choice2[bind045]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind045-5" name="choice[bind045]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0455"/><p>(4), (3), (2), (1), (6), dan (5)</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind045" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind045"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind045]"><input id="remind_list[bind045]" name="remind_list[bind045]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind046">
+<div class="question_title"><strong class="question-heading">46. Hal yang tidak termasuk isi proposal ialah ….</strong></div>
+<div class="question_options">
+<input name="choice2[bind046]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind046-1" name="choice[bind046]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0461"/><p>pendahuluan</p></label>
+<input name="choice2[bind046]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind046-2" name="choice[bind046]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0462"/><p>tujuan</p></label>
+<input name="choice2[bind046]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind046-3" name="choice[bind046]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0463"/><p>dana yang dianggarkan</p></label>
+<input name="choice2[bind046]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind046-4" name="choice[bind046]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0464"/><p>jenis kegiatan</p></label>
+<input name="choice2[bind046]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind046-5" name="choice[bind046]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0465"/><p>honor panitia</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind046" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind046"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind046]"><input id="remind_list[bind046]" name="remind_list[bind046]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind047">
+<div class="question_title"><strong class="question-heading">47. Memiliki kemampuan berbicara tidaklah semudah yang dibayangkan orang. Banyak ahli terampil menuangkan gagasan nya dalam bentuk tulisan namun sering mereka kurang terampil menyajikannya secara lisan (langsung). Oleh sebab itu, perlu kiranya diadakan lomba diskusi panel untuk tingkat SMU se-DKI ini. Sebagai wadah bagi siswa berlatih berbicara dan mengeluarkan pendapat ….
+
+Penggalan proposal kegiatan di atas merupakan unsur proposal bagian ….</strong></div>
+<div class="question_options">
+<input name="choice2[bind047]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind047-1" name="choice[bind047]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0471"/><p>pendahuluan</p></label>
+<input name="choice2[bind047]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind047-2" name="choice[bind047]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0472"/><p>sasaran</p></label>
+<input name="choice2[bind047]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind047-3" name="choice[bind047]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0473"/><p>tema</p></label>
+<input name="choice2[bind047]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind047-4" name="choice[bind047]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0474"/><p>dasar pemikiran</p></label>
+<input name="choice2[bind047]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind047-5" name="choice[bind047]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0475"/><p>perkiraan anggaran</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind047" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind047"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind047]"><input id="remind_list[bind047]" name="remind_list[bind047]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind048">
+<div class="question_title"><strong class="question-heading">48. Bacalah kerangka proposal kegiatan berikut!
+Topik Proposal: Pelatihan Pemanfaatan Limbah Kertas Kerangka Proposal:
+(1) Latar belakang
+(2) …………...
+(3) Sasaran kegiatan
+(4) Tempat dan waktu kegiatan
+(5) Narasumber
+(6) Susunan Panitia
+(7) Jadwal kegiatan
+
+Bagian yang tepat untuk melengkapi kerangka proposal tersebut adalah ….</strong></div>
+<div class="question_options">
+<input name="choice2[bind048]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind048-1" name="choice[bind048]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0481"/><p>Rumusan Masalah</p></label>
+<input name="choice2[bind048]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind048-2" name="choice[bind048]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0482"/><p>Landasan Teori</p></label>
+<input name="choice2[bind048]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind048-3" name="choice[bind048]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0483"/><p>Tujuan Kegiatan</p></label>
+<input name="choice2[bind048]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind048-4" name="choice[bind048]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0484"/><p>Metode Pelatihan</p></label>
+<input name="choice2[bind048]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind048-5" name="choice[bind048]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0485"/><p>Angaran</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind048" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind048"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind048]"><input id="remind_list[bind048]" name="remind_list[bind048]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind049">
+<div class="question_title"><strong class="question-heading">49. Akhir kata, penulis mengucapkan terima kasih kepada semua pihak yang telah membantu terselesaikannya proposal ini.
+
+Kata ganti yang digunakan pada penggalan proposal di atas adalah ….</strong></div>
+<div class="question_options">
+<input name="choice2[bind049]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind049-1" name="choice[bind049]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0491"/><p>penulis</p></label>
+<input name="choice2[bind049]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind049-2" name="choice[bind049]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0492"/><p>kepada</p></label>
+<input name="choice2[bind049]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind049-3" name="choice[bind049]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0493"/><p>telah</p></label>
+<input name="choice2[bind049]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind049-4" name="choice[bind049]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0494"/><p>semua pihak</p></label>
+<input name="choice2[bind049]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind049-5" name="choice[bind049]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0495"/><p>membantu</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind049" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind049"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind049]"><input id="remind_list[bind049]" name="remind_list[bind049]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_bind050">
+<div class="question_title"><strong class="question-heading">50. Pengertian Air bersih Air bersih adalah salah satu jenis sumberdaya berbasis air yang bermutu baik dan biasa dimanfaatkan oleh manusia untuk dikonsumsi atau dalam melakukan aktivitas mereka sehari-hari dan memenuhi persyaratan untuk pengairan sawah, untuk treatment air minum dan untuk treatmen air sanitasi. Persyaratan disini ditinjau dari persyaratan kandungan kimia, fisika dan biologis.
+
+Penggalan proposal di atas merupakan isi proposal bagian….</strong></div>
+<div class="question_options">
+<input name="choice2[bind050]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind050-1" name="choice[bind050]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0501"/><p>Latar belakang</p></label>
+<input name="choice2[bind050]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind050-2" name="choice[bind050]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0502"/><p>Rumusan masalah</p></label>
+<input name="choice2[bind050]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-bind050-3" name="choice[bind050]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0503"/><p>Landasan teori</p></label>
+<input name="choice2[bind050]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind050-4" name="choice[bind050]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0504"/><p>Simpulan</p></label>
+<input name="choice2[bind050]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-bind050-5" name="choice[bind050]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="bind0505"/><p>Saran</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="bind050" name="save_now" type="button">Save and continue</button><span id="save_for_now_bind050"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[bind050]"><input id="remind_list[bind050]" name="remind_list[bind050]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+</form>
+</div>
+<script>
+(function(){
+  var TIMER_SECONDS = 3600;
+  function pad(n){return String(n).padStart(2,"0");}
+  function format(s){s=Math.max(0,Math.floor(s));return pad(Math.floor(s/3600))+":"+pad(Math.floor((s%3600)/60))+":"+pad(s%60);}
+  function update(){var t=format(TIMER_SECONDS);document.getElementById("exercise_clock_warning").textContent=t;document.getElementById("ppp-floating-clock-time").textContent=t;}
+  update(); setInterval(function(){ if(TIMER_SECONDS>0){TIMER_SECONDS--; update();} },1000);
+  var staticClock=document.getElementById("ppp-static-clock"), floating=document.getElementById("ppp-floating-clock");
+  function onScroll(){var r=staticClock.getBoundingClientRect(); if(r.bottom<0||r.top>window.innerHeight) floating.classList.add("is-visible"); else floating.classList.remove("is-visible");}
+  window.addEventListener("scroll",onScroll); window.addEventListener("resize",onScroll); onScroll();
+})();
+</script>
+<script>
+(function(){
+  function lockRadios(){
+    var radios = document.querySelectorAll('input[type="radio"]');
+    radios.forEach(function(radio){
+      var initial = radio.checked;
+      radio.setAttribute('data-locked-choice', 'true');
+      radio.setAttribute('aria-readonly', 'true');
+      radio.setAttribute('tabindex', '-1');
+      radio.addEventListener('click', function(ev){ ev.preventDefault(); radio.checked = initial; return false; }, true);
+      radio.addEventListener('change', function(){ radio.checked = initial; }, true);
+      radio.addEventListener('keydown', function(ev){ ev.preventDefault(); return false; }, true);
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', lockRadios);
+  } else {
+    lockRadios();
+  }
+})();
+</script><script>
+(function(){
+  function lockRadios(){
+    var radios = document.querySelectorAll('input[type="radio"]');
+    radios.forEach(function(radio){
+      var initial = radio.checked;
+      radio.defaultChecked = initial;
+      radio.setAttribute('data-locked-choice', 'true');
+      radio.setAttribute('aria-readonly', 'true');
+      radio.setAttribute('tabindex', '-1');
+      radio.onclick = function(){ return false; };
+      radio.onkeydown = function(){ return false; };
+      radio.addEventListener('click', function(ev){ ev.preventDefault(); radio.checked = initial; return false; }, true);
+      radio.addEventListener('change', function(){ radio.checked = initial; }, true);
+      radio.addEventListener('keydown', function(ev){ ev.preventDefault(); return false; }, true);
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', lockRadios);
+  } else {
+    lockRadios();
+  }
+})();
+</script></body>
+</html>
