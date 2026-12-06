@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SMK Informatika Utama - ASAS_PAI_XI_2526</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Open Sans",Arial,sans-serif;font-size:14px;line-height:1.42857143;color:#333;background:#fff}
+#cm-header{background:#fff}
+#cm-header .container{width:1170px;max-width:calc(100% - 30px);margin:auto;padding:0 15px}
+#cm-header>.container{min-height:108px;padding-top:9px}
+#header-logo{max-height:92px;max-width:100%}
+.navbar{min-height:50px;background:#337ab7;margin:0;border:0}
+.navbar .container{display:flex;justify-content:space-between;align-items:center}
+.navbar ul{list-style:none;margin:0;padding:0;display:flex}
+.navbar a{display:block;color:#fff;text-decoration:none;padding:15px;line-height:20px}
+.navbar .active a,.navbar a:hover{background:#2c5b8e}
+.avatar-user img{width:36px;height:36px;border-radius:50%;background:#fff;vertical-align:middle}
+.page-wrap{width:calc(100% - 212px);max-width:1140px;margin:0 auto;padding:20px 0 58px}
+.breadcrumb{padding:8px 15px;margin:0 0 21px;list-style:none;background:#f5f5f5;border-radius:4px;min-height:36px;line-height:20px;color:#777}
+.breadcrumb li{display:inline-block}
+.breadcrumb li+li:before{content:"/\00a0";padding:0 5px;color:#ccc}
+.breadcrumb a{color:#337ab7;text-decoration:none}
+.breadcrumb img{width:16px;height:16px;vertical-align:text-bottom;margin-right:3px}
+#ppp-static-clock{display:block;width:100%;margin:0 0 12px 0;padding:7px 10px 8px;border:1px solid #ddd;border-radius:4px;background:#fff;color:#337ab7;text-align:center;font-size:21px;line-height:1.25;font-weight:700}
+#exercise_clock_warning,#ppp-floating-clock-time{display:inline-block;color:#337ab7;font-weight:700}
+.ppp-clock-icon-wrap{display:inline-flex;align-items:center;justify-content:center;margin:0 4px;vertical-align:-3px;width:21px;height:21px}
+.ppp-clock-svg{display:block;width:21px;height:21px}
+#ppp-floating-clock{position:fixed;top:8px;left:50%;transform:translateX(-50%);z-index:999999;display:none;color:#337ab7;font-size:21px;line-height:1.1;font-weight:700;pointer-events:none;text-shadow:0 1px 0 rgba(255,255,255,.85)}
+#ppp-floating-clock.is-visible{display:inline-flex}
+#ppp-floating-clock .ppp-floating-label{display:none}
+.main-question{background:#fff;border:1px solid #ddd;border-radius:4px;margin:0 0 36px 0;padding:24px 20px 35px;box-shadow:0 1px 1px rgba(0,0,0,.025)}
+.question_title,.question_title strong{margin:0 0 15px;color:#555;font-size:21px;line-height:1.28;font-weight:700}
+.question_description{margin:0 0 20px;color:#4f6170;font-size:14px;line-height:1.45;font-weight:400}
+.question-image{display:block;max-width:100%;height:auto;margin:10px 0}
+.question_options{margin:26px 0 0;color:#2f3a43;font-size:14px}
+.question_options>input[type="hidden"]{display:none}
+label.radio{display:block;position:relative;min-height:20px;margin:0 0 14px 40px;padding:0 0 0 25px;color:#26333f;font-size:14px;line-height:1.43;font-weight:400;cursor:default}
+label.radio input[type="radio"]{position:absolute;left:0;top:2px;margin:0;width:13px;height:13px;cursor:default}
+label.radio,label.radio *{pointer-events:none!important}
+label.radio p{margin:0;padding:0;color:#26333f;line-height:1.43;font-weight:400}
+.form-actions{margin:20px 0 0;padding:10px 0 0;border-top:1px solid #ddd}
+.exercise_save_now_button{display:block;margin-left:25px;margin-top:8px}
+.btn{display:inline-block;margin-bottom:0;font-weight:normal;text-align:center;vertical-align:middle;cursor:pointer;background-image:none;border:1px solid transparent;white-space:nowrap;padding:8px 12px;font-size:14px;line-height:1.42857143;border-radius:4px;text-decoration:none}
+.btn-info{color:#fff;background-color:#5bc0de;border-color:#46b8da}
+.checkbox{font-weight:700}
+@media(max-width:900px){.page-wrap{width:calc(100% - 32px);padding-top:14px}.question_title,.question_title strong{font-size:19px}label.radio{margin-left:26px}}
+</style>
+<link href="media/favicon.png" rel="icon" type="image/png"/><link href="media/favicon.png" rel="shortcut icon" type="image/png"/>
+<style>
+label.radio, label.radio * { pointer-events: none !important; cursor: default !important; }
+label.radio input[type="radio"] { cursor: default !important; }
+</style>
+</head>
+<body class="page_origin_">
+<header id="cm-header">
+<div class="container">
+<div class="logo"><a href="#"><img alt="SMK Informatika Utama" id="header-logo" src="media/header-logo.png" title="Edukasi"/></a></div>
+</div>
+<nav class="navbar navbar-default">
+<div class="container">
+<ul class="nav navbar-nav">
+<li class="homepage"><a href="#">Homepage</a></li>
+<li class="my-course active"><a href="#">Daftar Mata Kuliah Ku</a></li>
+</ul>
+<ul class="nav navbar-nav navbar-right">
+<li class="dropdown avatar-user"><a href="#"><img alt="User" class="img-circle" src="media/unknown.png"/></a></li>
+</ul>
+</div>
+</nav>
+</header>
+<div class="page-wrap">
+<ul class="breadcrumb"><li class="active"><a href="#"><img alt="ASASPAIXI2526" src="media/home.png"/> ASAS_PAI_XI_2526</a></li><li class="active"><a href="#">Latihan</a></li><li class="active">ASAS_PAI_XI_2526</li></ul>
+<div aria-live="polite" class="count_down ppp-exercise-clock" id="ppp-static-clock">
+<span class="ppp-static-label">Remaining time to finish exercise</span>
+<span class="ppp-clock-icon-wrap"><svg aria-hidden="true" class="ppp-clock-svg" focusable="false" viewbox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" fill="#337ab7" r="30"></circle><circle cx="32" cy="32" fill="#ffffff" r="22"></circle><path d="M32 18v18H19" fill="none" stroke="#337ab7" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"></path></svg></span>
+<span id="exercise_clock_warning">01:30:00</span>
+</div>
+<div aria-hidden="true" aria-live="polite" id="ppp-floating-clock"><span class="ppp-floating-label">Remaining time to finish exercise</span><span id="ppp-floating-clock-time">01:30:00</span></div>
+<form action="#" autocomplete="off" id="exercise_form" method="post" name="frm_exercise">
+<input name="formSent" type="hidden" value="1"/>
+<input name="exerciseId" type="hidden" value="local"/>
+<input id="num_current_id" name="num" type="hidden" value="1"/>
+<input name="question_list" type="hidden" value="pai001,pai002,pai003,pai004,pai005,pai006,pai007,pai008,pai009,pai010,pai011,pai012,pai013,pai014,pai015,pai016,pai017,pai018,pai019,pai020,pai021,pai022,pai023,pai024,pai025,pai026,pai027,pai028,pai029,pai030,pai031,pai032,pai033,pai034,pai035,pai036,pai037,pai038,pai039,pai040,pai041,pai042,pai043,pai044,pai045,pai046,pai047,pai048,pai049,pai050"/>
+
+<!-- SOAL 1 (Kunci: C) -->
+<div class="main-question" id="question_div_pai001">
+<div class="question_title"><strong class="question-heading">1. Seorang siswa berjanji kepada temannya untuk mengembalikan buku pada hari Senin. Karena mengalami kesulitan menyelesaikan tugas, ia belum dapat mengembalikannya. Sikap yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai001]" type="radio" value="pai0011"/><p>A. Mengembalikan buku ketika tugasnya selesai tanpa perlu memberikan penjelasan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai001]" type="radio" value="pai0012"/><p>B. Meminta temannya memahami keadaan karena janji dapat disesuaikan dengan kondisi.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai001]" type="radio" value="pai0013"/><p>C. Menjelaskan keadaan yang sebenarnya dan mengusahakan pengembalian sesuai kesepakatan baru.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai001]" type="radio" value="pai0014"/><p>D. Meminta orang lain menyampaikan bahwa pengembalian buku akan ditunda.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai001]" type="radio" value="pai0015"/><p>E. Mengembalikan buku pada waktu lain ketika tidak lagi memiliki kesibukan.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 2 (Kunci: B) -->
+<div class="main-question" id="question_div_pai002">
+<div class="question_title"><strong class="question-heading">2. Dalam sebuah lingkungan masyarakat, warga yang berbeda agama bekerja sama membersihkan fasilitas umum dan menjaga keamanan lingkungan. Kegiatan tersebut mencerminkan ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai002]" type="radio" value="pai0021"/><p>A. Penyatuan keyakinan melalui kegiatan sosial bersama.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai002]" type="radio" value="pai0022"/><p>B. Penghormatan terhadap perbedaan melalui kerja sama dalam urusan kemasyarakatan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai002]" type="radio" value="pai0023"/><p>C. Penerapan toleransi dengan menyamakan seluruh kepentingan masyarakat.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai002]" type="radio" value="pai0024"/><p>D. Pengutamaan kepentingan umum di atas seluruh perbedaan keyakinan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai002]" type="radio" value="pai0025"/><p>E. Pembentukan hubungan sosial tanpa mempertimbangkan latar belakang agama.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 3 (Kunci: E) -->
+<div class="main-question" id="question_div_pai003">
+<div class="question_title"><strong class="question-heading">3. Keteladanan ulama Indonesia penting dipelajari oleh generasi muda karena ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai003]" type="radio" value="pai0031"/><p>A. Perjalanan hidup ulama memberikan gambaran mengenai keberhasilan pendidikan agama.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai003]" type="radio" value="pai0032"/><p>B. Sejarah ulama menunjukkan perkembangan lembaga pendidikan Islam di Indonesia.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai003]" type="radio" value="pai0033"/><p>C. Perjuangan ulama dapat menjadi dasar untuk memahami perkembangan masyarakat.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai003]" type="radio" value="pai0034"/><p>D. Karya ulama memberikan pengetahuan mengenai berbagai disiplin ilmu keislaman.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai003]" type="radio" value="pai0035"/><p>E. Nilai perjuangan dan pemikiran ulama dapat menjadi inspirasi dalam membangun kehidupan beragama dan berbangsa.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 4 (Kunci: B) -->
+<div class="main-question" id="question_div_pai004">
+<div class="question_title"><strong class="question-heading">4. Menjaga lisan tidak hanya berarti menghindari perkataan kasar, tetapi juga menghindari perkataan yang dapat merusak hubungan sosial. Contoh perilaku yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai004]" type="radio" value="pai0041"/><p>A. Menyampaikan pendapat secara terbuka meskipun dapat menyinggung perasaan orang lain.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai004]" type="radio" value="pai0042"/><p>B. Menghindari pembicaraan yang berkaitan dengan kekurangan orang lain.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai004]" type="radio" value="pai0043"/><p>C. Menyampaikan seluruh informasi yang diketahui agar tidak dianggap menyembunyikan sesuatu.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai004]" type="radio" value="pai0044"/><p>D. Membatasi pembicaraan hanya pada persoalan yang dianggap penting.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai004]" type="radio" value="pai0045"/><p>E. Menyampaikan kritik kepada seseorang melalui orang lain agar tidak terjadi konflik langsung.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 5 (Kunci: C) -->
+<div class="main-question" id="question_div_pai005">
+<div class="question_title"><strong class="question-heading">5. Perhatikan pernyataan berikut!<br/>1. Mengendalikan emosi ketika menghadapi provokasi.<br/>2. Menyelesaikan perselisihan melalui dialog.<br/>3. Menganggap kekerasan sebagai cara mempertahankan harga diri.<br/>4. Menjauhi penyalahgunaan minuman keras dan narkoba.<br/>5. Menyebarkan informasi pribadi teman yang terlibat masalah.<br/>Perilaku yang mencerminkan upaya menghindari akhlak mazmumah adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai005]" type="radio" value="pai0051"/><p>A. 1, 2, dan 3</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai005]" type="radio" value="pai0052"/><p>B. 1, 3, dan 4</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai005]" type="radio" value="pai0053"/><p>C. 1, 2, dan 4</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai005]" type="radio" value="pai0054"/><p>D. 2, 3, dan 5</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai005]" type="radio" value="pai0055"/><p>E. 3, 4, dan 5</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 6 (Kunci: E) -->
+<div class="main-question" id="question_div_pai006">
+<div class="question_title"><strong class="question-heading">6. Perhatikan beberapa pernyataan berikut!<br/>1. Khatib menyampaikan nasihat dalam khutbah Jumat.<br/>2. Seorang guru menjelaskan ajaran Islam kepada peserta didik.<br/>3. Seorang dai mengajak masyarakat melakukan kebaikan melalui kegiatan sosial.<br/>4. Seseorang menyampaikan pesan agama dengan memperhatikan keadaan pendengar.<br/>Pernyataan yang menunjukkan kegiatan penyampaian ajaran Islam adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai006]" type="radio" value="pai0061"/><p>A. 1, 2, dan 3 saja</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai006]" type="radio" value="pai0062"/><p>B. 1, 3, dan 4 saja</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai006]" type="radio" value="pai0063"/><p>C. 2 dan 4 saja</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai006]" type="radio" value="pai0064"/><p>D. 1 dan 2 saja</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai006]" type="radio" value="pai0065"/><p>E. 1, 2, 3, dan 4</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 7 (Kunci: D) -->
+<div class="main-question" id="question_div_pai007">
+<div class="question_title"><strong class="question-heading">7. Seorang pelajar mengetahui temannya mulai terlibat dalam penyalahgunaan narkoba. Ia ingin membantu tanpa mempermalukan temannya. Tindakan yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai007]" type="radio" value="pai0071"/><p>A. Mengingatkan temannya secara pribadi dan membiarkan ia menentukan keputusan sendiri.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai007]" type="radio" value="pai0072"/><p>B. Menjauhi temannya agar tidak ikut terpengaruh perilakunya.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai007]" type="radio" value="pai0073"/><p>C. Menyampaikan persoalan tersebut kepada semua teman agar mereka berhati-hati.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai007]" type="radio" value="pai0074"/><p>D. Memberikan dukungan, mengajak mencari bantuan profesional, dan melibatkan orang dewasa yang dipercaya.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai007]" type="radio" value="pai0075"/><p>E. Menasihati temannya berulang kali sampai ia bersedia mengubah perilakunya.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 8 (Kunci: D) -->
+<div class="main-question" id="question_div_pai008">
+<div class="question_title"><strong class="question-heading">8. Perkembangan teknologi informasi memberikan kemudahan dalam memperoleh pengetahuan. Namun, kemudahan tersebut juga menimbulkan risiko penyebaran informasi yang tidak benar. Sikap seorang muslim yang tepat adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai008]" type="radio" value="pai0081"/><p>A. Menggunakan teknologi sesuai kebutuhan dan menghindari seluruh informasi yang belum dikenal.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai008]" type="radio" value="pai0082"/><p>B. Menerima informasi yang disampaikan oleh tokoh terkenal karena dianggap lebih terpercaya.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai008]" type="radio" value="pai0083"/><p>C. Membatasi penggunaan teknologi agar tidak terpengaruh informasi yang salah.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai008]" type="radio" value="pai0084"/><p>D. Memanfaatkan teknologi secara bijak dengan memeriksa kebenaran informasi sebelum menyebarkannya.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai008]" type="radio" value="pai0085"/><p>E. Mengutamakan informasi yang paling banyak dibagikan karena dianggap mewakili pendapat masyarakat.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 9 (Kunci: E) -->
+<div class="main-question" id="question_div_pai009">
+<div class="question_title"><strong class="question-heading">9. Penyalahgunaan narkoba dapat memengaruhi kesehatan, pendidikan, keluarga, dan kehidupan sosial. Kesimpulan yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai009]" type="radio" value="pai0091"/><p>A. Penyalahgunaan narkoba merupakan persoalan pribadi yang dampaknya terutama dirasakan penggunanya.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai009]" type="radio" value="pai0092"/><p>B. Penyalahgunaan narkoba berkaitan dengan lemahnya pengawasan lingkungan pergaulan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai009]" type="radio" value="pai0093"/><p>C. Dampak narkoba dapat dikurangi apabila seseorang tetap menjalankan aktivitas pendidikan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai009]" type="radio" value="pai0094"/><p>D. Penyalahgunaan narkoba terutama berkaitan dengan persoalan moral individu.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai009]" type="radio" value="pai0095"/><p>E. Penyalahgunaan narkoba merupakan persoalan multidimensi yang membutuhkan pencegahan dan penanganan bersama.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 10 (Kunci: A) -->
+<div class="main-question" id="question_div_pai010">
+<div class="question_title"><strong class="question-heading">10. Seorang siswa berbeda pendapat dengan temannya mengenai pelaksanaan kegiatan sosial di sekolah. Meskipun memiliki pandangan berbeda, keduanya tetap bekerja sama menyelesaikan kegiatan. Perilaku tersebut menunjukkan ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai010]" type="radio" value="pai0101"/><p>A. Sikap toleransi dengan tetap menjaga hubungan baik dalam perbedaan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai010]" type="radio" value="pai0102"/><p>B. Sikap demokratis dengan mengutamakan kesepakatan kelompok.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai010]" type="radio" value="pai0103"/><p>C. Sikap persaudaraan dengan menghindari perbedaan pendapat.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai010]" type="radio" value="pai0104"/><p>D. Sikap tanggung jawab dengan menyelesaikan tugas bersama.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai010]" type="radio" value="pai0105"/><p>E. Sikap terbuka dengan menerima pandangan yang berbeda.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 11 (Kunci: A) -->
+<div class="main-question" id="question_div_pai011">
+<div class="question_title"><strong class="question-heading">11. Seorang siswa lebih memilih mempelajari keterampilan digital daripada membaca buku keagamaan karena menganggap teknologi lebih dibutuhkan pada masa sekarang. Penilaian yang tepat terhadap sikap tersebut adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai011]" type="radio" value="pai0111"/><p>A. Kurang tepat karena penguasaan teknologi perlu disertai pemahaman agama sebagai pedoman penggunaannya.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai011]" type="radio" value="pai0112"/><p>B. Tepat karena ilmu teknologi memiliki manfaat yang lebih langsung dalam kehidupan modern.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai011]" type="radio" value="pai0113"/><p>C. Kurang tepat karena ilmu agama harus dipelajari sebelum seseorang mengenal teknologi.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai011]" type="radio" value="pai0114"/><p>D. Tepat karena perkembangan zaman menuntut seseorang mengutamakan ilmu praktis.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai011]" type="radio" value="pai0115"/><p>E. Kurang tepat karena teknologi sebaiknya dipelajari setelah seseorang menguasai seluruh ilmu agama.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 12 (Kunci: B) -->
+<div class="main-question" id="question_div_pai012">
+<div class="question_title"><strong class="question-heading">12. Seorang siswa ingin meneladani perjuangan para ulama Indonesia. Ia kemudian membiasakan membaca buku, menulis karya ilmiah, dan mengikuti kegiatan sosial. Sikap tersebut menunjukkan ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai012]" type="radio" value="pai0121"/><p>A. Upaya mengembangkan kemampuan akademik berdasarkan tradisi keilmuan ulama.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai012]" type="radio" value="pai0122"/><p>B. Penerapan nilai keilmuan yang disertai tanggung jawab sosial dan semangat kebangsaan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai012]" type="radio" value="pai0123"/><p>C. Pengembangan potensi diri melalui kegiatan pendidikan dan kemasyarakatan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai012]" type="radio" value="pai0124"/><p>D. Usaha meningkatkan kualitas pribadi agar mampu bersaing dalam kehidupan modern.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai012]" type="radio" value="pai0125"/><p>E. Pembentukan karakter melalui kegiatan belajar dan pengalaman organisasi.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 13 (Kunci: B) -->
+<div class="main-question" id="question_div_pai013">
+<div class="question_title"><strong class="question-heading">13. Dalam QS. Al-Maidah ayat 90, khamar disebut sebagai perbuatan keji dan termasuk perbuatan setan. Hikmah utama larangan tersebut adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai013]" type="radio" value="pai0131"/><p>A. Membatasi kegiatan sosial yang dapat menimbulkan perbedaan perilaku.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai013]" type="radio" value="pai0132"/><p>B. Menjaga akal, moral, dan kehidupan manusia dari dampak buruk khamar.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai013]" type="radio" value="pai0133"/><p>C. Menghindarkan manusia dari seluruh bentuk kesenangan duniawi.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai013]" type="radio" value="pai0134"/><p>D. Membentuk masyarakat yang memiliki kebiasaan hidup seragam.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai013]" type="radio" value="pai0135"/><p>E. Mengatur penggunaan harta agar tidak digunakan untuk hal yang tidak produktif.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 14 (Kunci: D) -->
+<div class="main-question" id="question_div_pai014">
+<div class="question_title"><strong class="question-heading">14. Seorang siswa membaca berita tentang penemuan teknologi baru. Sebelum mempercayai berita tersebut, ia membandingkan informasi dari beberapa sumber yang dapat dipertanggungjawabkan. Perilaku tersebut merupakan contoh ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai014]" type="radio" value="pai0141"/><p>A. Berpikir kreatif karena mampu menemukan informasi dari berbagai sumber.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai014]" type="radio" value="pai0142"/><p>B. Berpikir terbuka karena menerima berbagai pendapat yang berkembang.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai014]" type="radio" value="pai0143"/><p>C. Berpikir logis karena menyusun informasi berdasarkan hubungan sebab akibat.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai014]" type="radio" value="pai0144"/><p>D. Berpikir kritis karena menguji kebenaran informasi sebelum mengambil kesimpulan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai014]" type="radio" value="pai0145"/><p>E. Berpikir analitis karena menguraikan informasi menjadi beberapa bagian.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 15 (Kunci: B) -->
+<div class="main-question" id="question_div_pai015">
+<div class="question_title"><strong class="question-heading">15. Dalam Islam, menuntut ilmu memiliki kedudukan penting. Hal tersebut karena ilmu ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai015]" type="radio" value="pai0151"/><p>A. Menjadi sarana untuk memperoleh kedudukan yang lebih baik dalam masyarakat.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai015]" type="radio" value="pai0152"/><p>B. Membantu manusia memahami kehidupan dan menjalankan tanggung jawab berdasarkan petunjuk agama.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai015]" type="radio" value="pai0153"/><p>C. Menjadi dasar utama untuk membedakan manusia berdasarkan kemampuan berpikir.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai015]" type="radio" value="pai0154"/><p>D. Memberikan kemampuan kepada manusia untuk menyelesaikan seluruh persoalan kehidupan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai015]" type="radio" value="pai0155"/><p>E. Menjadi ukuran utama keberhasilan seseorang dalam menjalankan kehidupan.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 16 (Kunci: B) -->
+<div class="main-question" id="question_div_pai016">
+<div class="question_title"><strong class="question-heading">16. Perhatikan pernyataan berikut!<br/>1. Mengembangkan teknologi untuk membantu kehidupan manusia.<br/>2. Menggunakan ilmu untuk melakukan tindakan yang merugikan masyarakat.<br/>3. Memeriksa kebenaran informasi digital.<br/>4. Menggunakan teknologi dengan mempertimbangkan nilai moral.<br/>5. Menganggap kemampuan teknologi dapat menggantikan seluruh kebutuhan manusia.<br/>Sikap yang sesuai dengan ajaran Islam adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai016]" type="radio" value="pai0161"/><p>A. 1, 2, dan 3</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai016]" type="radio" value="pai0162"/><p>B. 1, 3, dan 4</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai016]" type="radio" value="pai0163"/><p>C. 2, 3, dan 5</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai016]" type="radio" value="pai0164"/><p>D. 1, 4, dan 5</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai016]" type="radio" value="pai0165"/><p>E. 2, 4, dan 5</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 17 (Kunci: A) -->
+<div class="main-question" id="question_div_pai017">
+<div class="question_title"><strong class="question-heading">17. Dalam sebuah kegiatan sekolah, siswa diminta membuat proyek literasi yang membahas perjuangan tokoh ulama Indonesia. Kegiatan tersebut memiliki manfaat utama ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai017]" type="radio" value="pai0171"/><p>A. Meningkatkan pengetahuan sejarah sekaligus membangun penghargaan terhadap perjuangan ulama.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai017]" type="radio" value="pai0172"/><p>B. Memperkenalkan tokoh agama melalui informasi yang mudah dipahami siswa.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai017]" type="radio" value="pai0173"/><p>C. Melatih keterampilan membaca dan menulis melalui sumber sejarah.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai017]" type="radio" value="pai0174"/><p>D. Mengembangkan minat siswa terhadap kegiatan penelitian keagamaan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai017]" type="radio" value="pai0175"/><p>E. Memperkuat pengetahuan siswa mengenai perkembangan pendidikan Islam.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 18 (Kunci: A) -->
+<div class="main-question" id="question_div_pai018">
+<div class="question_title"><strong class="question-heading">18. Ayat di bawah menjelaskan tentang kemampuan menembus penjuru langit dan bumi dengan kekuatan atau kemampuan tertentu atas izin Allah (QS. Ar-Rahman: 33). Dalam konteks perkembangan ilmu pengetahuan, ayat tersebut dapat dipahami sebagai ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai018]" type="radio" value="pai0181"/><p>A. Dorongan untuk mengembangkan kemampuan dan pengetahuan dengan tetap menyadari keterbatasan manusia di hadapan Allah.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai018]" type="radio" value="pai0182"/><p>B. Perintah untuk menguasai teknologi agar manusia dapat mengendalikan alam sepenuhnya.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai018]" type="radio" value="pai0183"/><p>C. Penjelasan bahwa kemajuan teknologi merupakan bukti utama kesempurnaan manusia.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai018]" type="radio" value="pai0184"/><p>D. Dorongan agar manusia mengembangkan ilmu pengetahuan tanpa batas pertimbangan agama.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai018]" type="radio" value="pai0185"/><p>E. Penjelasan bahwa kemampuan manusia dalam menguasai alam sepenuhnya ditentukan oleh kecerdasan.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 19 (Kunci: B) -->
+<div class="main-question" id="question_div_pai019">
+<div class="question_title"><strong class="question-heading">19. Ayat di bawah ini menjelaskan bahwa penciptaan langit dan bumi serta pergantian malam dan siang merupakan tanda kebesaran Allah bagi orang yang berpikir (QS. Ali 'Imran: 190-191). Berdasarkan kandungan ayat tersebut, sikap yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai019]" type="radio" value="pai0191"/><p>A. Mempelajari fenomena alam untuk memperoleh pengetahuan sebanyak mungkin.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai019]" type="radio" value="pai0192"/><p>B. Mengamati alam, memahami keteraturannya, dan menghubungkan hasil pemikiran dengan keimanan kepada Allah.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai019]" type="radio" value="pai0193"/><p>C. Menjadikan hasil pengamatan alam sebagai dasar utama dalam menentukan keyakinan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai019]" type="radio" value="pai0194"/><p>D. Mengembangkan kemampuan berpikir agar dapat menjelaskan seluruh fenomena kehidupan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai019]" type="radio" value="pai0195"/><p>E. Memanfaatkan fenomena alam sebagai objek penelitian tanpa menghubungkannya dengan nilai agama.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 20 (Kunci: A) -->
+<div class="main-question" id="question_div_pai020">
+<div class="question_title"><strong class="question-heading">20. Dalam sebuah percakapan, seorang siswa mengetahui kekurangan pribadi temannya. Ia memilih tidak menceritakannya kepada orang lain selama tidak ada kepentingan yang dibenarkan untuk menyampaikannya. Sikap tersebut mencerminkan ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai020]" type="radio" value="pai0201"/><p>A. Menjaga kehormatan orang lain dengan tidak membuka aibnya.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai020]" type="radio" value="pai0202"/><p>B. Menghindari perbedaan pendapat dalam kehidupan pertemanan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai020]" type="radio" value="pai0203"/><p>C. Menjaga hubungan sosial dengan tidak membicarakan persoalan pribadi.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai020]" type="radio" value="pai0204"/><p>D. Membatasi komunikasi agar tidak terjadi kesalahpahaman.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai020]" type="radio" value="pai0205"/><p>E. Menunjukkan kesetiaan terhadap teman dalam berbagai keadaan.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 21 (Kunci: E) -->
+<div class="main-question" id="question_div_pai021">
+<div class="question_title"><strong class="question-heading">21. Seorang peneliti muslim menemukan metode pengolahan limbah yang dapat mengurangi pencemaran lingkungan. Penemuan tersebut kemudian dikembangkan agar dapat digunakan oleh masyarakat. Nilai yang paling sesuai dengan ajaran Islam adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai021]" type="radio" value="pai0211"/><p>A. Ilmu pengetahuan sebaiknya dikembangkan untuk memperoleh penghargaan akademik.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai021]" type="radio" value="pai0212"/><p>B. Penelitian menjadi sarana menunjukkan kemampuan manusia dalam menguasai alam.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai021]" type="radio" value="pai0213"/><p>C. Kemajuan teknologi merupakan tujuan utama dalam pengembangan peradaban.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai021]" type="radio" value="pai0214"/><p>D. Hasil penelitian dapat dimanfaatkan selama memberikan keuntungan ekonomi.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai021]" type="radio" value="pai0215"/><p>E. Ilmu pengetahuan dan teknologi seharusnya diarahkan untuk kemaslahatan manusia.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 22 (Kunci: A) -->
+<div class="main-question" id="question_div_pai022">
+<div class="question_title"><strong class="question-heading">22. Perkelahian antarpelajar sering terjadi karena persoalan kecil yang berkembang akibat provokasi dan emosi. Upaya pencegahan yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai022]" type="radio" value="pai0221"/><p>A. Memperkuat pengendalian diri, komunikasi, dan penyelesaian masalah secara damai.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai022]" type="radio" value="pai0222"/><p>B. Menghindari kelompok yang memiliki perbedaan pendapat dengan kelompok sendiri.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai022]" type="radio" value="pai0223"/><p>C. Menyerahkan seluruh persoalan kepada pihak sekolah setelah konflik terjadi.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai022]" type="radio" value="pai0224"/><p>D. Membatasi hubungan antarkelompok agar tidak muncul perselisihan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai022]" type="radio" value="pai0225"/><p>E. Memberikan sanksi kepada siswa yang terlibat tanpa perlu mengetahui penyebabnya.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 23 (Kunci: C) -->
+<div class="main-question" id="question_div_pai023">
+<div class="question_title"><strong class="question-heading">23. Perhatikan pernyataan berikut!<br/>1. Mengamati fenomena alam sebagai bahan renungan.<br/>2. Mempercayai informasi tanpa memeriksa sumbernya.<br/>3. Menghubungkan hasil pengamatan dengan kebesaran Allah.<br/>4. Mengembangkan kesimpulan berdasarkan bukti yang tersedia.<br/>5. Menolak pendapat yang berbeda tanpa mempertimbangkannya.<br/>Perilaku yang mencerminkan berpikir kritis adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai023]" type="radio" value="pai0231"/><p>A. 1, 2, dan 3</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai023]" type="radio" value="pai0232"/><p>B. 1, 3, dan 5</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai023]" type="radio" value="pai0233"/><p>C. 1, 3, dan 4</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai023]" type="radio" value="pai0234"/><p>D. 2, 3, dan 4</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai023]" type="radio" value="pai0235"/><p>E. 2, 4, dan 5</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 24 (Kunci: B) -->
+<div class="main-question" id="question_div_pai024">
+<div class="question_title"><strong class="question-heading">24. Khutbah, tablig, dan dakwah merupakan kegiatan yang berkaitan dengan penyampaian ajaran Islam. Perbedaan mendasar antara ketiganya adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai024]" type="radio" value="pai0241"/><p>A. Khutbah lebih menekankan nasihat, tablig menekankan pendidikan, dan dakwah menekankan kegiatan sosial.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai024]" type="radio" value="pai0242"/><p>B. Khutbah memiliki ketentuan tertentu, tablig merupakan penyampaian ajaran, sedangkan dakwah memiliki cakupan lebih luas.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai024]" type="radio" value="pai0243"/><p>C. Khutbah hanya dilakukan di masjid, tablig hanya dilakukan di masyarakat, dan dakwah hanya dilakukan melalui lembaga pendidikan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai024]" type="radio" value="pai0244"/><p>D. Khutbah merupakan kegiatan formal, sedangkan tablig dan dakwah tidak memiliki ketentuan penyampaian.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai024]" type="radio" value="pai0245"/><p>E. Khutbah dan tablig memiliki tujuan berbeda, sedangkan dakwah hanya berkaitan dengan ceramah keagamaan.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 25 (Kunci: A) -->
+<div class="main-question" id="question_div_pai025">
+<div class="question_title"><strong class="question-heading">25. Dalam diskusi kelas, seorang siswa berbeda pendapat dengan temannya mengenai suatu persoalan agama. Ia tidak langsung menyalahkan pendapat tersebut, tetapi meminta penjelasan dan mencari dasar argumentasinya. Sikap ini menunjukkan ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai025]" type="radio" value="pai0251"/><p>A. Kemampuan berpikir kritis yang disertai sikap menghargai perbedaan pendapat.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai025]" type="radio" value="pai0252"/><p>B. Kemampuan berpikir terbuka dengan menghindari penilaian terhadap pendapat orang lain.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai025]" type="radio" value="pai0253"/><p>C. Sikap toleransi dengan menerima seluruh pendapat yang disampaikan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai025]" type="radio" value="pai0254"/><p>D. Sikap objektif dengan menempatkan seluruh pendapat pada kedudukan yang sama.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai025]" type="radio" value="pai0255"/><p>E. Sikap demokratis dengan memberikan kesempatan kepada semua orang untuk berbicara.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 26 (Kunci: E) -->
+<div class="main-question" id="question_div_pai026">
+<div class="question_title"><strong class="question-heading">26. Bentuk syukur atas nikmat ilmu pengetahuan yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai026]" type="radio" value="pai0261"/><p>A. Memanfaatkan ilmu untuk kepentingan pribadi dan pengembangan karier.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai026]" type="radio" value="pai0262"/><p>B. Menjaga ilmu agar tidak digunakan oleh orang yang belum memahami bidang tersebut.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai026]" type="radio" value="pai0263"/><p>C. Mengembangkan kemampuan diri agar memperoleh pengakuan masyarakat.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai026]" type="radio" value="pai0264"/><p>D. Menyampaikan pengetahuan hanya kepada orang yang memiliki kemampuan setara.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai026]" type="radio" value="pai0265"/><p>E. Mengamalkan dan membagikan ilmu untuk memberikan manfaat kepada orang lain.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 27 (Kunci: C) -->
+<div class="main-question" id="question_div_pai027">
+<div class="question_title"><strong class="question-heading">27. Syekh Nawawi al-Bantani dikenal sebagai ulama Nusantara yang memiliki karya-karya keislaman dan dikenal luas di dunia Islam. Keteladanan yang dapat diambil dari perjalanan keilmuannya adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai027]" type="radio" value="pai0271"/><p>A. Pentingnya menempuh pendidikan di pusat-pusat keilmuan untuk memperoleh pengakuan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai027]" type="radio" value="pai0272"/><p>B. Pentingnya menguasai berbagai disiplin ilmu untuk meningkatkan kedudukan sosial.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai027]" type="radio" value="pai0273"/><p>C. Pentingnya menjaga tradisi keilmuan dan menghasilkan karya yang bermanfaat bagi umat.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai027]" type="radio" value="pai0274"/><p>D. Pentingnya membangun hubungan dengan ulama dari berbagai negara.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai027]" type="radio" value="pai0275"/><p>E. Pentingnya mengembangkan pendidikan melalui kegiatan pengajaran secara langsung.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 28 (Kunci: C) -->
+<div class="main-question" id="question_div_pai028">
+<div class="question_title"><strong class="question-heading">28. Seorang siswa jurusan informatika membuat aplikasi yang membantu masyarakat memperoleh informasi jadwal pelayanan kesehatan. Jika dikaitkan dengan nilai Islam, kegiatan tersebut menunjukkan ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai028]" type="radio" value="pai0281"/><p>A. Pemanfaatan ilmu pengetahuan untuk mengembangkan kemampuan individu.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai028]" type="radio" value="pai0282"/><p>B. Penerapan teknologi sebagai sarana meningkatkan produktivitas masyarakat.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai028]" type="radio" value="pai0283"/><p>C. Pengembangan ilmu yang diarahkan pada kemanfaatan dan pelayanan kepada sesama.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai028]" type="radio" value="pai0284"/><p>D. Pemanfaatan keterampilan untuk memperoleh pengalaman profesional.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai028]" type="radio" value="pai0285"/><p>E. Penerapan teknologi yang mengutamakan penyelesaian masalah secara praktis.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 29 (Kunci: D) -->
+<div class="main-question" id="question_div_pai029">
+<div class="question_title"><strong class="question-heading">29. Dalam sebuah kelompok, salah satu anggota melakukan kesalahan yang merugikan kegiatan bersama. Anggota lainnya ingin menjaga aib, tetapi juga harus menyelesaikan masalah tersebut. Tindakan yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai029]" type="radio" value="pai0291"/><p>A. Membiarkan kesalahan tersebut agar kehormatan anggota tetap terjaga.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai029]" type="radio" value="pai0292"/><p>B. Menyampaikan kesalahan tersebut kepada seluruh anggota agar menjadi pelajaran.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai029]" type="radio" value="pai0293"/><p>C. Meminta anggota yang bersalah mengundurkan diri dari kelompok.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai029]" type="radio" value="pai0294"/><p>D. Membicarakan persoalan secara proporsional kepada pihak yang berkepentingan dan mencari penyelesaian.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai029]" type="radio" value="pai0295"/><p>E. Menghindari anggota tersebut sampai ia menyadari kesalahannya.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 30 (Kunci: D) -->
+<div class="main-question" id="question_div_pai030">
+<div class="question_title"><strong class="question-heading">30. Perhatikan pernyataan berikut!<br/>1. Gemar membaca dan menulis.<br/>2. Mengembangkan semangat kebangsaan.<br/>3. Mengabaikan tanggung jawab sosial.<br/>4. Bekerja keras dan produktif.<br/>5. Menolak perkembangan ilmu pengetahuan.<br/>Nilai keteladanan ulama yang seharusnya dikembangkan generasi muda adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai030]" type="radio" value="pai0301"/><p>A. 1, 2, dan 3</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai030]" type="radio" value="pai0302"/><p>B. 1, 3, dan 5</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai030]" type="radio" value="pai0303"/><p>C. 2, 3, dan 4</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai030]" type="radio" value="pai0304"/><p>D. 1, 2, dan 4</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai030]" type="radio" value="pai0305"/><p>E. 2, 4, dan 5</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 31 (Kunci: E) -->
+<div class="main-question" id="question_div_pai031">
+<div class="question_title"><strong class="question-heading">31. Dalam menghadapi persoalan, seseorang mengumpulkan data, membandingkan beberapa pendapat, mempertimbangkan akibat, kemudian menentukan keputusan. Tahapan tersebut menunjukkan bahwa berpikir kritis ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai031]" type="radio" value="pai0311"/><p>A. Mengutamakan kecepatan dalam menentukan keputusan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai031]" type="radio" value="pai0312"/><p>B. Bertujuan memperoleh pendapat yang paling banyak disetujui.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai031]" type="radio" value="pai0313"/><p>C. Mengharuskan seseorang menghindari semua risiko keputusan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai031]" type="radio" value="pai0314"/><p>D. Menempatkan pengalaman pribadi sebagai dasar utama penilaian.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai031]" type="radio" value="pai0315"/><p>E. Melibatkan proses pemeriksaan informasi dan pertimbangan secara rasional.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 32 (Kunci: A) -->
+<div class="main-question" id="question_div_pai032">
+<div class="question_title"><strong class="question-heading">32. Peran ulama dalam perkembangan Islam di Indonesia tidak hanya berkaitan dengan penyampaian ajaran agama, tetapi juga pendidikan dan pembinaan masyarakat. Hal tersebut menunjukkan bahwa ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai032]" type="radio" value="pai0321"/><p>A. Ulama memiliki tanggung jawab dalam membangun kehidupan keagamaan dan sosial masyarakat.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai032]" type="radio" value="pai0322"/><p>B. Perkembangan Islam terutama ditentukan oleh keberadaan lembaga pendidikan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai032]" type="radio" value="pai0323"/><p>C. Keberhasilan ulama ditentukan oleh kemampuan memengaruhi kebijakan pemerintah.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai032]" type="radio" value="pai0324"/><p>D. Pendidikan agama merupakan sarana utama untuk mempertahankan pengaruh ulama.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai032]" type="radio" value="pai0325"/><p>E. Ulama berperan sebagai penghubung antara masyarakat dan lembaga pemerintahan.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 33 (Kunci: A) -->
+<div class="main-question" id="question_div_pai033">
+<div class="question_title"><strong class="question-heading">33. Seorang siswa mendapatkan pesan yang berisi penghinaan terhadap kelompok sekolahnya. Beberapa temannya mengajak membalas dengan kekerasan. Sikap yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai033]" type="radio" value="pai0331"/><p>A. Menolak ajakan tersebut dan membalas pesan dengan penjelasan yang tegas.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai033]" type="radio" value="pai0332"/><p>B. Membiarkan penghinaan tersebut karena tidak berhubungan langsung dengan dirinya.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai033]" type="radio" value="pai0333"/><p>C. Mengumpulkan teman-teman untuk memberikan tekanan kepada pengirim pesan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai033]" type="radio" value="pai0334"/><p>D. Membalas melalui media sosial agar pihak lain mengetahui kesalahannya.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai033]" type="radio" value="pai0335"/><p>E. Menghindari konflik dengan menghentikan seluruh komunikasi antarkelompok.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 34 (Kunci: C) -->
+<div class="main-question" id="question_div_pai034">
+<div class="question_title"><strong class="question-heading">34. Seorang siswa melihat temannya melakukan kesalahan. Ia tidak menyebarkan kesalahan tersebut ke media sosial, tetapi menasihatinya secara pribadi. Perilaku ini paling tepat menunjukkan ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai034]" type="radio" value="pai0341"/><p>A. Sikap toleransi dengan memberikan kesempatan kepada teman memperbaiki diri.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai034]" type="radio" value="pai0342"/><p>B. Sikap bijaksana dengan menghindari persoalan yang dapat merugikan kelompok.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai034]" type="radio" value="pai0343"/><p>C. Penerapan adab menjaga lisan sekaligus menutup aib orang lain.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai034]" type="radio" value="pai0344"/><p>D. Sikap persaudaraan dengan menghindari keterlibatan dalam masalah pribadi.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai034]" type="radio" value="pai0345"/><p>E. Kepedulian sosial dengan memberikan perlindungan terhadap nama baik teman.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 35 (Kunci: D) -->
+<div class="main-question" id="question_div_pai035">
+<div class="question_title"><strong class="question-heading">35. Memenuhi janji merupakan bagian dari cabang iman. Hal tersebut karena janji berkaitan erat dengan ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai035]" type="radio" value="pai0351"/><p>A. Kemampuan seseorang mempertahankan hubungan sosial.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai035]" type="radio" value="pai0352"/><p>B. Kesediaan seseorang menghindari konflik dengan orang lain.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai035]" type="radio" value="pai0353"/><p>C. Kepatuhan seseorang terhadap aturan yang berlaku di masyarakat.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai035]" type="radio" value="pai0354"/><p>D. Kejujuran dan tanggung jawab dalam menjaga kepercayaan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai035]" type="radio" value="pai0355"/><p>E. Kemampuan seseorang menyesuaikan diri dengan keadaan lingkungan.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 36 (Kunci: C) -->
+<div class="main-question" id="question_div_pai036">
+<div class="question_title"><strong class="question-heading">36. Dalam kegiatan dakwah, seorang dai menghadapi masyarakat dengan latar belakang pendidikan yang berbeda-beda. Ia menyesuaikan bahasa dan metode penyampaian tanpa mengubah prinsip ajaran Islam. Sikap tersebut mencerminkan ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai036]" type="radio" value="pai0361"/><p>A. Dakwah yang mengutamakan penerimaan masyarakat terhadap materi.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai036]" type="radio" value="pai0362"/><p>B. Dakwah yang menyesuaikan seluruh ajaran dengan kebiasaan masyarakat.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai036]" type="radio" value="pai0363"/><p>C. Penggunaan metode yang beragam sesuai kondisi sasaran dakwah.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai036]" type="radio" value="pai0364"/><p>D. Penyampaian ajaran dengan membatasi materi sesuai kemampuan pendengar.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai036]" type="radio" value="pai0365"/><p>E. Pengutamaan pendekatan sosial daripada ketepatan isi dakwah.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 37 (Kunci: B) -->
+<div class="main-question" id="question_div_pai037">
+<div class="question_title"><strong class="question-heading">37. Seorang siswa memperoleh beasiswa karena prestasinya. Ia tidak merasa bahwa keberhasilan tersebut semata-mata hasil kemampuannya, tetapi juga menyadari adanya nikmat dan pertolongan Allah. Sikap tersebut menunjukkan ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai037]" type="radio" value="pai0371"/><p>A. Tawakal yang diwujudkan dengan menerima hasil usaha.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai037]" type="radio" value="pai0372"/><p>B. Syukur yang disertai kesadaran bahwa nikmat berasal dari Allah.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai037]" type="radio" value="pai0373"/><p>C. Qanaah yang diwujudkan dengan menerima segala keadaan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai037]" type="radio" value="pai0374"/><p>D. Ikhlas yang diwujudkan dengan tidak mengharapkan penghargaan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai037]" type="radio" value="pai0375"/><p>E. Sabar yang diwujudkan dengan mempertahankan keberhasilan.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 38 (Kunci: E) -->
+<div class="main-question" id="question_div_pai038">
+<div class="question_title"><strong class="question-heading">38. Sebuah kelompok siswa membuat program kampanye toleransi, kepedulian sosial, dan cinta damai. Agar program tersebut sesuai dengan nilai QS. Yunus ayat 40–41, tindakan yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai038]" type="radio" value="pai0381"/><p>A. Mengajak seluruh siswa mengikuti kegiatan keagamaan yang sama.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai038]" type="radio" value="pai0382"/><p>B. Membatasi pembahasan perbedaan agar tidak menimbulkan persoalan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai038]" type="radio" value="pai0383"/><p>C. Mengutamakan kesamaan pandangan dalam menentukan kegiatan bersama.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai038]" type="radio" value="pai0384"/><p>D. Menjadikan toleransi sebagai alasan untuk menghindari perbedaan keyakinan.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai038]" type="radio" value="pai0385"/><p>E. Membangun kerja sama dalam kebaikan, menghormati perbedaan, dan bertanggung jawab atas pilihan masing-masing.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 39 (Kunci: D) -->
+<div class="main-question" id="question_div_pai039">
+<div class="question_title"><strong class="question-heading">39. Toleransi dalam Islam tidak berarti mencampuradukkan ajaran akidah. Makna yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai039]" type="radio" value="pai0391"/><p>A. Memberikan kebebasan kepada orang lain untuk menjalankan seluruh keyakinannya.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai039]" type="radio" value="pai0392"/><p>B. Menerima perbedaan pendapat tanpa harus mempertahankan prinsip agama.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai039]" type="radio" value="pai0393"/><p>C. Mengutamakan hubungan sosial ketika berhadapan dengan persoalan agama.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai039]" type="radio" value="pai0394"/><p>D. Menghormati perbedaan dan hak orang lain dengan tetap berpegang pada keyakinan sendiri.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai039]" type="radio" value="pai0395"/><p>E. Menghindari keterlibatan dalam persoalan yang berkaitan dengan perbedaan agama.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 40 (Kunci: D) -->
+<div class="main-question" id="question_div_pai040">
+<div class="question_title"><strong class="question-heading">40. Hubungan antara berpikir kritis dan keimanan sebagaimana dijelaskan dalam QS. Ali Imran ayat 190–191 adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai040]" type="radio" value="pai0401"/><p>A. Kemampuan berpikir menjadi pengganti keyakinan terhadap perkara gaib.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai040]" type="radio" value="pai0402"/><p>B. Keimanan cukup dibangun melalui pengamatan terhadap fenomena alam.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai040]" type="radio" value="pai0403"/><p>C. Berpikir kritis hanya diperlukan dalam memahami ilmu pengetahuan umum.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai040]" type="radio" value="pai0404"/><p>D. Kemampuan berpikir dapat digunakan untuk mengkaji tanda kebesaran Allah dan memperkuat kesadaran beriman.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai040]" type="radio" value="pai0405"/><p>E. Pengamatan terhadap alam merupakan kewajiban yang lebih utama daripada ibadah.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 41 (Kunci: D) -->
+<div class="main-question" id="question_div_pai041">
+<div class="question_title"><strong class="question-heading">41. Seorang khatib menyampaikan materi khutbah Jumat dengan bahasa yang mudah dipahami, disertai dalil dan nasihat yang relevan dengan kehidupan masyarakat. Hal tersebut menunjukkan ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai041]" type="radio" value="pai0411"/><p>A. Kemampuan menyampaikan informasi agama sesuai perkembangan masyarakat.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai041]" type="radio" value="pai0412"/><p>B. Penggunaan pendekatan pendidikan agar jamaah memperoleh pengetahuan agama.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai041]" type="radio" value="pai0413"/><p>C. Upaya meningkatkan kualitas komunikasi dalam kegiatan keagamaan.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai041]" type="radio" value="pai0414"/><p>D. Pelaksanaan khutbah yang memperhatikan isi, metode, dan kebutuhan jamaah.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai041]" type="radio" value="pai0415"/><p>E. Penerapan dakwah dengan mengutamakan kepentingan sosial masyarakat.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 42 (Kunci: B) -->
+<div class="main-question" id="question_div_pai042">
+<div class="question_title"><strong class="question-heading">42. Seorang ulama mengembangkan pendidikan pesantren dengan mengajarkan ilmu agama, membentuk karakter santri, dan membimbing kehidupan masyarakat. Peran tersebut menunjukkan bahwa ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai042]" type="radio" value="pai0421"/><p>A. Pesantren merupakan lembaga yang terutama berfungsi mengajarkan pengetahuan agama.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai042]" type="radio" value="pai0422"/><p>B. Ulama berperan dalam membangun pendidikan sekaligus membina akhlak masyarakat.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai042]" type="radio" value="pai0423"/><p>C. Pendidikan pesantren lebih mengutamakan pembentukan karakter daripada pengetahuan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai042]" type="radio" value="pai0424"/><p>D. Keberhasilan pendidikan agama ditentukan oleh kedalaman penguasaan kitab.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai042]" type="radio" value="pai0425"/><p>E. Pembinaan masyarakat merupakan kelanjutan dari kegiatan pendidikan formal.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 43 (Kunci: A) -->
+<div class="main-question" id="question_div_pai043">
+<div class="question_title"><strong class="question-heading">43. Dalam sebuah kegiatan sekolah, seorang siswa mengusulkan program edukasi bahaya narkoba dengan melibatkan guru, orang tua, tenaga kesehatan, dan organisasi siswa. Usulan tersebut tepat karena ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai043]" type="radio" value="pai0431"/><p>A. Pencegahan memerlukan kerja sama berbagai pihak sesuai peran dan tanggung jawab masing-masing.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai043]" type="radio" value="pai0432"/><p>B. Persoalan narkoba lebih efektif diselesaikan melalui kegiatan sekolah.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai043]" type="radio" value="pai0433"/><p>C. Keterlibatan banyak pihak dapat meningkatkan pengawasan terhadap seluruh siswa.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai043]" type="radio" value="pai0434"/><p>D. Pendidikan bahaya narkoba merupakan tanggung jawab utama keluarga dan sekolah.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai043]" type="radio" value="pai0435"/><p>E. Penanganan masalah sosial memerlukan pembagian tugas agar lebih mudah dilaksanakan.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 44 (Kunci: B) -->
+<div class="main-question" id="question_div_pai044">
+<div class="question_title"><strong class="question-heading">44. Ayat di bawah ini menjelaskan adanya orang yang beriman dan ada pula yang tidak beriman terhadap Al-Qur'an (QS. Yunus: 40-41). Ayat tersebut memberikan pelajaran bahwa ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai044]" type="radio" value="pai0441"/><p>A. Perbedaan keyakinan harus diselesaikan melalui kesepakatan bersama.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai044]" type="radio" value="pai0442"/><p>B. Manusia memiliki tanggung jawab terhadap pilihan dan perbuatannya masing-masing.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai044]" type="radio" value="pai0443"/><p>C. Perbedaan keyakinan tidak perlu dibicarakan dalam kehidupan sosial.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai044]" type="radio" value="pai0444"/><p>D. Seseorang harus menerima seluruh keyakinan yang berkembang di masyarakat.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai044]" type="radio" value="pai0445"/><p>E. Hubungan sosial harus dibatasi ketika terdapat perbedaan keimanan.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 45 (Kunci: B) -->
+<div class="main-question" id="question_div_pai045">
+<div class="question_title"><strong class="question-heading">45. Seorang siswa menemukan informasi di media sosial yang menyatakan bahwa suatu bencana alam merupakan akibat dari peristiwa tertentu. Ia tidak langsung menyebarkannya karena belum menemukan bukti ilmiah yang mendukung informasi tersebut. Keputusan ini menunjukkan ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai045]" type="radio" value="pai0451"/><p>A. Sikap berhati-hati yang didasarkan pada keinginan menghindari perdebatan.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai045]" type="radio" value="pai0452"/><p>B. Sikap kritis dengan mempertimbangkan bukti sebelum menerima suatu pernyataan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai045]" type="radio" value="pai0453"/><p>C. Sikap toleran dengan tidak membantah informasi yang beredar.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai045]" type="radio" value="pai0454"/><p>D. Sikap rasional dengan mengutamakan pendapat mayoritas masyarakat.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai045]" type="radio" value="pai0455"/><p>E. Sikap bijaksana dengan menghindari seluruh informasi yang belum dikenal.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 46 (Kunci: C) -->
+<div class="main-question" id="question_div_pai046">
+<div class="question_title"><strong class="question-heading">46. Islam melarang minuman keras karena dapat merusak akal dan memengaruhi perilaku manusia. Salah satu dampak sosial yang dapat muncul dari konsumsi minuman keras adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai046]" type="radio" value="pai0461"/><p>A. Berkurangnya kemampuan seseorang dalam mengelola keuangan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai046]" type="radio" value="pai0462"/><p>B. Meningkatnya ketergantungan seseorang terhadap lingkungan pergaulan.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai046]" type="radio" value="pai0463"/><p>C. Terganggunya hubungan sosial akibat menurunnya kemampuan mengendalikan perilaku.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai046]" type="radio" value="pai0464"/><p>D. Menurunnya produktivitas karena perubahan kebiasaan hidup.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai046]" type="radio" value="pai0465"/><p>E. Meningkatnya kemungkinan seseorang mengabaikan tanggung jawab keluarga.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 47 (Kunci: B) -->
+<div class="main-question" id="question_div_pai047">
+<div class="question_title"><strong class="question-heading">47. Dalam pelaksanaan khutbah Jumat, seorang khatib harus memperhatikan ketentuan dan rukun khutbah. Hal ini menunjukkan bahwa ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai047]" type="radio" value="pai0471"/><p>A. Khutbah merupakan kegiatan ceramah yang dapat dilakukan dengan berbagai susunan.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai047]" type="radio" value="pai0472"/><p>B. Khutbah memiliki tata cara khusus yang membedakannya dari ceramah biasa.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai047]" type="radio" value="pai0473"/><p>C. Penyampaian khutbah lebih mengutamakan isi daripada ketentuan pelaksanaannya.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai047]" type="radio" value="pai0474"/><p>D. Khutbah merupakan bagian dari dakwah yang tidak memiliki aturan tersendiri.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai047]" type="radio" value="pai0475"/><p>E. Pelaksanaan khutbah bergantung pada kebiasaan masyarakat setempat.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 48 (Kunci: A) -->
+<div class="main-question" id="question_div_pai048">
+<div class="question_title"><strong class="question-heading">48. Seorang penceramah memiliki pengetahuan agama yang baik, tetapi menggunakan kata-kata kasar ketika menyampaikan nasihat. Evaluasi yang paling tepat terhadap perilakunya adalah ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai048]" type="radio" value="pai0481"/><p>A. Materi yang benar perlu disertai cara penyampaian yang santun agar dakwah dapat diterima dengan baik.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai048]" type="radio" value="pai0482"/><p>B. Ketegasan dalam dakwah diperlukan agar masyarakat memahami kesalahan yang dilakukan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai048]" type="radio" value="pai0483"/><p>C. Penggunaan bahasa yang keras dapat dibenarkan selama materi yang disampaikan benar.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai048]" type="radio" value="pai0484"/><p>D. Keberhasilan dakwah lebih ditentukan oleh kedalaman materi daripada metode penyampaian.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai048]" type="radio" value="pai0485"/><p>E. Seorang pendakwah harus mengutamakan kebenaran materi meskipun tidak memperhatikan perasaan pendengar.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 49 (Kunci: C) -->
+<div class="main-question" id="question_div_pai049">
+<div class="question_title"><strong class="question-heading">49. Salah satu tujuan utama dakwah Islam adalah mewujudkan kehidupan yang sesuai dengan nilai-nilai Islam. Penerapan tujuan tersebut dalam lingkungan sekolah dapat dilakukan melalui ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai049]" type="radio" value="pai0491"/><p>A. Kegiatan keagamaan yang dilaksanakan secara rutin oleh pengurus sekolah.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai049]" type="radio" value="pai0492"/><p>B. Penyampaian materi agama dalam kegiatan pembelajaran formal.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai049]" type="radio" value="pai0493"/><p>C. Pembentukan lingkungan sekolah yang mengembangkan akhlak, kepedulian, dan tanggung jawab.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai049]" type="radio" value="pai0494"/><p>D. Peningkatan jumlah kegiatan keagamaan untuk seluruh warga sekolah.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai049]" type="radio" value="pai0495"/><p>E. Pembentukan organisasi siswa yang berorientasi pada kegiatan dakwah.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+<!-- SOAL 50 (Kunci: C) -->
+<div class="main-question" id="question_div_pai050">
+<div class="question_title"><strong class="question-heading">50. Dalam lingkungan sekolah terdapat siswa dengan latar belakang agama dan budaya yang berbeda. Sikap toleransi yang paling tepat ditunjukkan dengan ....</strong></div>
+<div class="question_options">
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai050]" type="radio" value="pai0501"/><p>A. Mengikuti kegiatan keagamaan teman untuk menunjukkan penghormatan.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai050]" type="radio" value="pai0502"/><p>B. Membatasi interaksi agar tidak terjadi perbedaan pandangan.</p></label>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" name="choice[pai050]" type="radio" value="pai0503"/><p>C. Menghormati hak dan keyakinan orang lain tanpa mencampuradukkan akidah.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai050]" type="radio" value="pai0504"/><p>D. Menerima seluruh praktik keagamaan yang dilakukan teman.</p></label>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" name="choice[pai050]" type="radio" value="pai0505"/><p>E. Menghindari pembicaraan mengenai perbedaan keyakinan dalam semua keadaan.</p></label>
+</div>
+<div class="form-actions"><div class="exercise_save_now_button"><button class="btn btn-info" type="button">Save and continue</button></div></div>
+</div>
+
+</form>
+</div>
+<script>
+(function(){
+  var TIMER_SECONDS = 5400;
+  function pad(n){return String(n).padStart(2,"0");}
+  function format(s){s=Math.max(0,Math.floor(s));return pad(Math.floor(s/3600))+":"+pad(Math.floor((s%3600)/60))+":"+pad(s%60);}
+  function update(){var t=format(TIMER_SECONDS);document.getElementById("exercise_clock_warning").textContent=t;document.getElementById("ppp-floating-clock-time").textContent=t;}
+  update(); setInterval(function(){ if(TIMER_SECONDS>0){TIMER_SECONDS--; update();} },1000);
+  var staticClock=document.getElementById("ppp-static-clock"), floating=document.getElementById("ppp-floating-clock");
+  function onScroll(){var r=staticClock.getBoundingClientRect(); if(r.bottom<0||r.top>window.innerHeight) floating.classList.add("is-visible"); else floating.classList.remove("is-visible");}
+  window.addEventListener("scroll",onScroll); window.addEventListener("resize",onScroll); onScroll();
+})();
+</script>
+<script>
+(function(){
+  function lockRadios(){
+    var radios = document.querySelectorAll('input[type="radio"]');
+    radios.forEach(function(radio){
+      var initial = radio.checked;
+      radio.defaultChecked = initial;
+      radio.setAttribute('data-locked-choice', 'true');
+      radio.setAttribute('aria-readonly', 'true');
+      radio.setAttribute('tabindex', '-1');
+      radio.onclick = function(){ return false; };
+      radio.onkeydown = function(){ return false; };
+      radio.addEventListener('click', function(ev){ ev.preventDefault(); radio.checked = initial; return false; }, true);
+      radio.addEventListener('change', function(){ radio.checked = initial; }, true);
+      radio.addEventListener('keydown', function(ev){ ev.preventDefault(); return false; }, true);
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', lockRadios);
+  } else {
+    lockRadios();
+  }
+})();
+</script>
+</body>
+</html>
