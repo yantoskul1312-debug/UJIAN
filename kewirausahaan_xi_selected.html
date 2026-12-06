@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SMK Informatika Utama - ASAS_KEWIRAUSAHAAN_XI_2526</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Open Sans",Arial,sans-serif;font-size:14px;line-height:1.42857143;color:#333;background:#fff}
+#cm-header{background:#fff}
+#cm-header .container{width:1170px;max-width:calc(100% - 30px);margin:auto;padding:0 15px}
+#cm-header>.container{min-height:108px;padding-top:9px}
+#header-logo{max-height:92px;max-width:100%}
+.navbar{min-height:50px;background:#337ab7;margin:0;border:0}
+.navbar .container{display:flex;justify-content:space-between;align-items:center}
+.navbar ul{list-style:none;margin:0;padding:0;display:flex}
+.navbar a{display:block;color:#fff;text-decoration:none;padding:15px;line-height:20px}
+.navbar .active a,.navbar a:hover{background:#2c5b8e}
+.avatar-user img{width:36px;height:36px;border-radius:50%;background:#fff;vertical-align:middle}
+.page-wrap{width:calc(100% - 212px);max-width:1140px;margin:0 auto;padding:20px 0 58px}
+.breadcrumb{padding:8px 15px;margin:0 0 21px;list-style:none;background:#f5f5f5;border-radius:4px;min-height:36px;line-height:20px;color:#777}
+.breadcrumb li{display:inline-block}
+.breadcrumb li+li:before{content:"/\00a0";padding:0 5px;color:#ccc}
+.breadcrumb a{color:#337ab7;text-decoration:none}
+.breadcrumb img{width:16px;height:16px;vertical-align:text-bottom;margin-right:3px}
+#ppp-static-clock{display:block;width:100%;margin:0 0 12px 0;padding:7px 10px 8px;border:1px solid #ddd;border-radius:4px;background:#fff;color:#337ab7;text-align:center;font-size:21px;line-height:1.25;font-weight:700}
+#exercise_clock_warning,#ppp-floating-clock-time{display:inline-block;color:#337ab7;font-weight:700}
+.ppp-clock-icon-wrap{display:inline-flex;align-items:center;justify-content:center;margin:0 4px;vertical-align:-3px;width:21px;height:21px}
+.ppp-clock-svg{display:block;width:21px;height:21px}
+#ppp-floating-clock{position:fixed;top:8px;left:50%;transform:translateX(-50%);z-index:999999;display:none;color:#337ab7;font-size:21px;line-height:1.1;font-weight:700;pointer-events:none;text-shadow:0 1px 0 rgba(255,255,255,.85)}
+#ppp-floating-clock.is-visible{display:inline-flex}
+#ppp-floating-clock .ppp-floating-label{display:none}
+.main-question{background:#fff;border:1px solid #ddd;border-radius:4px;margin:0 0 36px 0;padding:24px 20px 35px;box-shadow:0 1px 1px rgba(0,0,0,.025)}
+.question_title,.question_title strong{margin:0 0 15px;color:#555;font-size:21px;line-height:1.28;font-weight:700}
+.question_description{margin:0 0 20px;color:#4f6170;font-size:14px;line-height:1.45;font-weight:400}
+.question-image{display:block;max-width:100%;height:auto;margin:10px 0}
+.question_options{margin:26px 0 0;color:#2f3a43;font-size:14px}
+.question_options>input[type="hidden"]{display:none}
+label.radio{display:block;position:relative;min-height:20px;margin:0 0 14px 40px;padding:0 0 0 25px;color:#26333f;font-size:14px;line-height:1.43;font-weight:400;cursor:default}
+label.radio input[type="radio"]{position:absolute;left:0;top:2px;margin:0;width:13px;height:13px;cursor:default}
+label.radio,label.radio *{pointer-events:none!important}
+label.radio p{margin:0;padding:0;color:#26333f;line-height:1.43;font-weight:400}
+.form-actions{margin:20px 0 0;padding:10px 0 0;border-top:1px solid #ddd}
+.exercise_save_now_button{display:block;margin-left:25px;margin-top:8px}
+.btn{display:inline-block;margin-bottom:0;font-weight:normal;text-align:center;vertical-align:middle;cursor:pointer;background-image:none;border:1px solid transparent;white-space:nowrap;padding:8px 12px;font-size:14px;line-height:1.42857143;border-radius:4px;text-decoration:none}
+.btn-info{color:#fff;background-color:#5bc0de;border-color:#46b8da}
+.checkbox{font-weight:700}
+@media(max-width:900px){.page-wrap{width:calc(100% - 32px);padding-top:14px}.question_title,.question_title strong{font-size:19px}label.radio{margin-left:26px}}
+</style>
+<link href="media/favicon.png" rel="icon" type="image/png"/><link href="media/favicon.png" rel="shortcut icon" type="image/png"/><style>
+/* Locked answer display: selected answers stay visible but cannot be changed from the page UI. */
+label.radio,
+label.radio * {
+  pointer-events: none !important;
+  cursor: default !important;
+}
+label.radio input[type="radio"] {
+  cursor: default !important;
+}
+</style><style>
+/* Answer key applied from Kumpulan_Soal_Kewirausahaan_XI.docx; radios are locked visually and by events. */
+label.radio,
+label.radio * {
+  pointer-events: none !important;
+  cursor: default !important;
+}
+label.radio input[type="radio"] {
+  cursor: default !important;
+}
+</style></head>
+<body class="page_origin_">
+<header id="cm-header">
+<div class="container">
+<div class="logo"><a href="#"><img alt="SMK Informatika Utama" id="header-logo" src="media/header-logo.png" title="Edukasi"/></a></div>
+</div>
+<nav class="navbar navbar-default">
+<div class="container">
+<ul class="nav navbar-nav">
+<li class="homepage"><a href="#">Homepage</a></li>
+<li class="my-course active"><a href="#">Daftar Mata Kuliah Ku</a></li>
+</ul>
+<ul class="nav navbar-nav navbar-right">
+<li class="dropdown avatar-user"><a href="#"><img alt="User" class="img-circle" src="media/unknown.png"/></a></li>
+</ul>
+</div>
+</nav>
+</header>
+<div class="page-wrap">
+<ul class="breadcrumb"><li class="active"><a href="#"><img alt="ASASKEWIRAUSAHAANXI2526" src="media/home.png"/> ASASKEWIRAUSAHAANXI2526</a></li><li class="active"><a href="#">Latihan</a></li><li class="active">ASAS_KEWIRAUSAHAAN_XI_2526</li></ul>
+<div aria-live="polite" class="count_down ppp-exercise-clock" id="ppp-static-clock">
+<span class="ppp-static-label">Remaining time to finish exercise</span>
+<span class="ppp-clock-icon-wrap"><svg aria-hidden="true" class="ppp-clock-svg" focusable="false" viewbox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" fill="#337ab7" r="30"></circle><circle cx="32" cy="32" fill="#ffffff" r="22"></circle><path d="M32 18v18H19" fill="none" stroke="#337ab7" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"></path></svg></span>
+<span id="exercise_clock_warning">01:00:00</span>
+</div>
+<div aria-hidden="true" aria-live="polite" id="ppp-floating-clock"><span class="ppp-floating-label">Remaining time to finish exercise</span><span id="ppp-floating-clock-time">01:00:00</span></div>
+<form action="#" autocomplete="off" id="exercise_form" method="post" name="frm_exercise">
+<input name="formSent" type="hidden" value="1"/>
+<input name="exerciseId" type="hidden" value="local"/>
+<input id="num_current_id" name="num" type="hidden" value="1"/>
+<input name="question_list" type="hidden" value="pkk001,pkk002,pkk003,pkk004,pkk005,pkk006,pkk007,pkk008,pkk009,pkk010,pkk011,pkk012,pkk013,pkk014,pkk015,pkk016,pkk017,pkk018,pkk019,pkk020,pkk021,pkk022,pkk023,pkk024,pkk025,pkk026,pkk027,pkk028,pkk029,pkk030,pkk031,pkk032,pkk033,pkk034,pkk035,pkk036,pkk037,pkk038,pkk039,pkk040"/>
+<div class="main-question" id="question_div_pkk001">
+<div class="question_title"><strong class="question-heading">1. Sekelompok siswa ingin menjual makanan ringan di sekolah. Namun, banyak siswa lain sudah menjual produk yang sama. Agar produknya tetap diminati, strategi terbaik yang perlu dilakukan adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[pkk001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk001-1" name="choice[pkk001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0011"/><p>Menurunkan harga serendah mungkin tanpa menghitung biaya produksi</p></label>
+<input name="choice2[pkk001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk001-2" name="choice[pkk001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0012"/><p>Menjual produk yang sama tanpa perubahan</p></label>
+<input name="choice2[pkk001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk001-3" name="choice[pkk001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0013"/><p>Membuat inovasi rasa dan kemasan berdasarkan minat konsumen</p></label>
+<input name="choice2[pkk001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk001-4" name="choice[pkk001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0014"/><p>Mengurangi jumlah produk yang dijual tanpa melakukan evaluasi</p></label>
+<input name="choice2[pkk001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk001-5" name="choice[pkk001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0015"/><p>Meniru seluruh strategi pesaing agar cepat dikenal</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk001" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk001"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk001]"><input id="remind_list[pkk001]" name="remind_list[pkk001]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk002">
+<div class="question_title"><strong class="question-heading">2. Rina menjual keripik dengan modal Rp200.000. Setelah semua produk terjual, ia memperoleh uang Rp280.000. Namun, Rina belum menghitung biaya transportasi sebesar Rp20.000. Kesimpulan yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[pkk002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk002-1" name="choice[pkk002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0021"/><p>Rina memperoleh laba Rp80.000</p></label>
+<input name="choice2[pkk002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk002-2" name="choice[pkk002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0022"/><p>Rina memperoleh laba bersih Rp60.000</p></label>
+<input name="choice2[pkk002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk002-3" name="choice[pkk002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0023"/><p>Rina mengalami kerugian Rp20.000</p></label>
+<input name="choice2[pkk002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk002-4" name="choice[pkk002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0024"/><p>Rina memperoleh laba bersih Rp100.000</p></label>
+<input name="choice2[pkk002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk002-5" name="choice[pkk002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0025"/><p>Rina belum memperoleh pendapatan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk002" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk002"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk002]"><input id="remind_list[pkk002]" name="remind_list[pkk002]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk003">
+<div class="question_title"><strong class="question-heading">3. Sebuah kelompok siswa mempromosikan produknya melalui Instagram. Banyak orang melihat unggahan tersebut, tetapi hanya sedikit yang membeli. Langkah evaluasi paling tepat adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[pkk003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk003-1" name="choice[pkk003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0031"/><p>Menghentikan promosi melalui media sosial</p></label>
+<input name="choice2[pkk003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk003-2" name="choice[pkk003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0032"/><p>Mengunggah foto yang sama lebih sering tanpa evaluasi</p></label>
+<input name="choice2[pkk003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk003-3" name="choice[pkk003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0033"/><p>Menambah jumlah pengikut dengan cara apa pun</p></label>
+<input name="choice2[pkk003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk003-4" name="choice[pkk003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0034"/><p>Menganalisis harga, kualitas produk, informasi promosi, dan kemudahan pemesanan</p></label>
+<input name="choice2[pkk003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk003-5" name="choice[pkk003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0035"/><p>Mengganti nama usaha setiap hari</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk003" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk003"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk003]"><input id="remind_list[pkk003]" name="remind_list[pkk003]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk004">
+<div class="question_title"><strong class="question-heading">4. Seorang siswa membuat produk minuman herbal kemasan. Ia melakukan uji coba rasa kepada teman-temannya dan mencatat saran yang diberikan untuk memperbaiki produk. Langkah yang dilakukan siswa tersebut termasuk dalam tahapan …</strong></div>
+<div class="question_options">
+<input name="choice2[pkk004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk004-1" name="choice[pkk004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0041"/><p>Produksi</p></label>
+<input name="choice2[pkk004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk004-2" name="choice[pkk004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0042"/><p>Evaluasi produk</p></label>
+<input name="choice2[pkk004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk004-3" name="choice[pkk004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0043"/><p>Promosi</p></label>
+<input name="choice2[pkk004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk004-4" name="choice[pkk004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0044"/><p>Perencanaan produksi</p></label>
+<input name="choice2[pkk004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk004-5" name="choice[pkk004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0045"/><p>Distribusi</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk004" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk004"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk004]"><input id="remind_list[pkk004]" name="remind_list[pkk004]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk005">
+<div class="question_title"><strong class="question-heading">5. Disamping membuka lapangan kerja baru, manfaat dari wirausaha diantaranya adalah …</strong></div>
+<div class="question_options">
+<input name="choice2[pkk005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk005-1" name="choice[pkk005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0051"/><p>Mendidik untuk menjadi tekun dan pesimistis</p></label>
+<input name="choice2[pkk005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk005-2" name="choice[pkk005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0052"/><p>Mendidik untuk menjadi disiplin, mandiri, jujur, dan tekun</p></label>
+<input name="choice2[pkk005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk005-3" name="choice[pkk005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0053"/><p>Hidup dengan sangat berhemat</p></label>
+<input name="choice2[pkk005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk005-4" name="choice[pkk005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0054"/><p>Selalu menghalalkan segala cara untuk mencapai tujuan</p></label>
+<input name="choice2[pkk005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk005-5" name="choice[pkk005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0055"/><p>Melatih kita menjadi seorang yang prihatin</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk005" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk005"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk005]"><input id="remind_list[pkk005]" name="remind_list[pkk005]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk006">
+<div class="question_title"><strong class="question-heading">6. Sebuah tim siswa membuat rencana usaha "Cookies Sehat Anak Sekolah". Produk ini dibuat dari bahan alami dan dikemas menarik. Nilai kreativitas dan inovasi dalam usaha tersebut terlihat dari …</strong></div>
+<div class="question_options">
+<input name="choice2[pkk006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk006-1" name="choice[pkk006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0061"/><p>Harga jual lebih murah dari pesaing</p></label>
+<input name="choice2[pkk006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk006-2" name="choice[pkk006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0062"/><p>Rasa dan kemasan produk yang berbeda dari yang lain</p></label>
+<input name="choice2[pkk006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk006-3" name="choice[pkk006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0063"/><p>Promosi besar-besaran</p></label>
+<input name="choice2[pkk006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk006-4" name="choice[pkk006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0064"/><p>Penjualan di toko modern</p></label>
+<input name="choice2[pkk006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk006-5" name="choice[pkk006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0065"/><p>Produksi dalam jumlah besar</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk006" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk006"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk006]"><input id="remind_list[pkk006]" name="remind_list[pkk006]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk007">
+<div class="question_title"><strong class="question-heading">7. Terkadang bisnis juga mengalami kegagalan. Berikut ini yang bukan penyebab terjadinya kegagalan bisnis adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[pkk007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk007-1" name="choice[pkk007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0071"/><p>Modal kecil</p></label>
+<input name="choice2[pkk007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk007-2" name="choice[pkk007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0072"/><p>Manajemen usaha</p></label>
+<input name="choice2[pkk007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk007-3" name="choice[pkk007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0073"/><p>Lokasi kurang strategis</p></label>
+<input name="choice2[pkk007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk007-4" name="choice[pkk007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0074"/><p>Pemasaran kurang</p></label>
+<input name="choice2[pkk007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk007-5" name="choice[pkk007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0075"/><p>Kemampuan leadership</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk007" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk007"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk007]"><input id="remind_list[pkk007]" name="remind_list[pkk007]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk008">
+<div class="question_title"><strong class="question-heading">8. Tujuan utama kewirausahaan adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[pkk008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk008-1" name="choice[pkk008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0081"/><p>Menghindari persaingan bisnis</p></label>
+<input name="choice2[pkk008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk008-2" name="choice[pkk008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0082"/><p>Menciptakan lapangan kerja dan meningkatkan kesejahteraan</p></label>
+<input name="choice2[pkk008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk008-3" name="choice[pkk008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0083"/><p>Memperoleh keuntungan tanpa memikirkan risiko</p></label>
+<input name="choice2[pkk008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk008-4" name="choice[pkk008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0084"/><p>Meningkatkan pajak bagi pemerintah</p></label>
+<input name="choice2[pkk008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk008-5" name="choice[pkk008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0085"/><p>Membuat perusahaan sebesar mungkin tanpa inovasi</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk008" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk008"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk008]"><input id="remind_list[pkk008]" name="remind_list[pkk008]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk009">
+<div class="question_title"><strong class="question-heading">9. Berikut ini adalah strategi promosi yang baik untuk produk kreatif, kecuali…</strong></div>
+<div class="question_options">
+<input name="choice2[pkk009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk009-1" name="choice[pkk009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0091"/><p>Memanfaatkan media sosial dan digital marketing</p></label>
+<input name="choice2[pkk009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk009-2" name="choice[pkk009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0092"/><p>Memberikan pelayanan pelanggan yang baik</p></label>
+<input name="choice2[pkk009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk009-3" name="choice[pkk009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0093"/><p>Mengabaikan masukan dari pelanggan</p></label>
+<input name="choice2[pkk009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk009-4" name="choice[pkk009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0094"/><p>Mengadakan acara promosi atau diskon</p></label>
+<input name="choice2[pkk009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk009-5" name="choice[pkk009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0095"/><p>Memperbaiki desain dan kemasan produk</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk009" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk009"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk009]"><input id="remind_list[pkk009]" name="remind_list[pkk009]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk010">
+<div class="question_title"><strong class="question-heading">10. Yang dimaksud dengan inovasi dalam kewirausahaan adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[pkk010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk010-1" name="choice[pkk010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0101"/><p>Mengembangkan ide baru yang dapat meningkatkan nilai tambah</p></label>
+<input name="choice2[pkk010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk010-2" name="choice[pkk010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0102"/><p>Menggunakan teknologi canggih tanpa memahami kebutuhan pasar</p></label>
+<input name="choice2[pkk010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk010-3" name="choice[pkk010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0103"/><p>Meniru produk yang sudah ada tanpa perubahan</p></label>
+<input name="choice2[pkk010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk010-4" name="choice[pkk010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0104"/><p>Memproduksi barang dalam jumlah besar tanpa memperhatikan kualitas</p></label>
+<input name="choice2[pkk010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk010-5" name="choice[pkk010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0105"/><p>Menjual produk dengan harga yang sangat murah tanpa memperhatikan keuntungan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk010" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk010"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk010]"><input id="remind_list[pkk010]" name="remind_list[pkk010]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk011">
+<div class="question_title"><strong class="question-heading">11. Apa yang seharusnya dilakukan seorang wirausahawan ketika ide bisnisnya tidak diterima oleh pasar?</strong></div>
+<div class="question_options">
+<input name="choice2[pkk011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk011-1" name="choice[pkk011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0111"/><p>Berhenti dan mencari pekerjaan lain</p></label>
+<input name="choice2[pkk011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk011-2" name="choice[pkk011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0112"/><p>Tetap bertahan dengan ide tersebut tanpa perubahan</p></label>
+<input name="choice2[pkk011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk011-3" name="choice[pkk011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0113"/><p>Melakukan evaluasi dan mencari cara untuk memperbaiki produk atau layanan</p></label>
+<input name="choice2[pkk011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk011-4" name="choice[pkk011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0114"/><p>Mengubah semua aspek bisnisnya tanpa mempertimbangkan konsistensi</p></label>
+<input name="choice2[pkk011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk011-5" name="choice[pkk011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0115"/><p>Meningkatkan harga produk agar terlihat lebih eksklusif</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk011" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk011"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk011]"><input id="remind_list[pkk011]" name="remind_list[pkk011]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk012">
+<div class="question_title"><strong class="question-heading">12. Apa yang dimaksud dengan peluang usaha?</strong></div>
+<div class="question_options">
+<input name="choice2[pkk012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk012-1" name="choice[pkk012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0121"/><p>Proses penjualan barang dalam jumlah besar</p></label>
+<input name="choice2[pkk012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk012-2" name="choice[pkk012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0122"/><p>Kesempatan untuk menjalankan usaha dengan tujuan mendapatkan keuntungan</p></label>
+<input name="choice2[pkk012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk012-3" name="choice[pkk012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0123"/><p>Kegiatan membeli barang dari pemasok</p></label>
+<input name="choice2[pkk012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk012-4" name="choice[pkk012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0124"/><p>Aktivitas memproduksi barang tanpa memperhatikan pasar</p></label>
+<input name="choice2[pkk012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk012-5" name="choice[pkk012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0125"/><p>Usaha yang pasti sukses tanpa risiko</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk012" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk012"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk012]"><input id="remind_list[pkk012]" name="remind_list[pkk012]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk013">
+<div class="question_title"><strong class="question-heading">13. Salah satu indikator peluang usaha yang baik adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[pkk013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk013-1" name="choice[pkk013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0131"/><p>Tidak membutuhkan inovasi</p></label>
+<input name="choice2[pkk013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk013-2" name="choice[pkk013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0132"/><p>Mampu bertahan dalam jangka Panjang</p></label>
+<input name="choice2[pkk013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk013-3" name="choice[pkk013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0133"/><p>Terbatas pada segmen pasar tertentu</p></label>
+<input name="choice2[pkk013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk013-4" name="choice[pkk013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0134"/><p>Mudah ditiru oleh competitor</p></label>
+<input name="choice2[pkk013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk013-5" name="choice[pkk013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0135"/><p>Menghindari tantangan bisnis</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk013" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk013"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk013]"><input id="remind_list[pkk013]" name="remind_list[pkk013]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk014">
+<div class="question_title"><strong class="question-heading">14. Manakah dari berikut ini yang bukan komponen utama dalam analisis SWOT?</strong></div>
+<div class="question_options">
+<input name="choice2[pkk014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk014-1" name="choice[pkk014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0141"/><p>Strengths (Kekuatan)</p></label>
+<input name="choice2[pkk014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk014-2" name="choice[pkk014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0142"/><p>Weaknesses (Kelemahan)</p></label>
+<input name="choice2[pkk014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk014-3" name="choice[pkk014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0143"/><p>Opportunities (Peluang)</p></label>
+<input name="choice2[pkk014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk014-4" name="choice[pkk014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0144"/><p>Taxes (Pajak)</p></label>
+<input name="choice2[pkk014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk014-5" name="choice[pkk014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0145"/><p>Threats (Ancaman)</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk014" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk014"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk014]"><input id="remind_list[pkk014]" name="remind_list[pkk014]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk015">
+<div class="question_title"><strong class="question-heading">15. Apa yang dapat dikategorikan sebagai ancaman dalam analisis SWOT?</strong></div>
+<div class="question_options">
+<input name="choice2[pkk015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk015-1" name="choice[pkk015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0151"/><p>Perubahan kebijakan pemerintah yang merugikan</p></label>
+<input name="choice2[pkk015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk015-2" name="choice[pkk015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0152"/><p>Inovasi produk baru dalam perusahaan</p></label>
+<input name="choice2[pkk015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk015-3" name="choice[pkk015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0153"/><p>Peningkatan efisiensi produksi</p></label>
+<input name="choice2[pkk015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk015-4" name="choice[pkk015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0154"/><p>Loyalitas pelanggan yang tinggi</p></label>
+<input name="choice2[pkk015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk015-5" name="choice[pkk015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0155"/><p>Modal usaha yang kuat</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk015" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk015"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk015]"><input id="remind_list[pkk015]" name="remind_list[pkk015]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk016">
+<div class="question_title"><strong class="question-heading">16. Yang termasuk dalam faktor internal pada analisis SWOT adalah:</strong></div>
+<div class="question_options">
+<input name="choice2[pkk016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk016-1" name="choice[pkk016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0161"/><p>Peluang dan kekuatan</p></label>
+<input name="choice2[pkk016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk016-2" name="choice[pkk016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0162"/><p>Kekuatan dan kelemahan</p></label>
+<input name="choice2[pkk016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk016-3" name="choice[pkk016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0163"/><p>Kelemahan dan ancaman</p></label>
+<input name="choice2[pkk016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk016-4" name="choice[pkk016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0164"/><p>Peluang dan ancaman</p></label>
+<input name="choice2[pkk016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk016-5" name="choice[pkk016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0165"/><p>Kekuatan dan ancaman</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk016" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk016"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk016]"><input id="remind_list[pkk016]" name="remind_list[pkk016]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk017">
+<div class="question_title"><strong class="question-heading">17. Tujuan utama dari analisis SWOT dalam usaha adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[pkk017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk017-1" name="choice[pkk017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0171"/><p>Menentukan keuntungan yang akan didapat</p></label>
+<input name="choice2[pkk017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk017-2" name="choice[pkk017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0172"/><p>Mengetahui posisi perusahaan di pasar dan langkah-langkah strategis yang perlu diambil</p></label>
+<input name="choice2[pkk017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk017-3" name="choice[pkk017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0173"/><p>Menentukan berapa modal yang diperlukan</p></label>
+<input name="choice2[pkk017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk017-4" name="choice[pkk017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0174"/><p>Mengetahui produk yang harus dijual</p></label>
+<input name="choice2[pkk017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk017-5" name="choice[pkk017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0175"/><p>Menghindari risiko usaha</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk017" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk017"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk017]"><input id="remind_list[pkk017]" name="remind_list[pkk017]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk018">
+<div class="question_title"><strong class="question-heading">18. Apa yang dimaksud dengan analisis 5W 1H?</strong></div>
+<div class="question_options">
+<input name="choice2[pkk018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk018-1" name="choice[pkk018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0181"/><p>Metode untuk menentukan harga produk</p></label>
+<input name="choice2[pkk018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk018-2" name="choice[pkk018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0182"/><p>Teknik untuk menganalisis masalah dan mencari solusi dengan pertanyaan dasar</p></label>
+<input name="choice2[pkk018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk018-3" name="choice[pkk018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0183"/><p>Alat untuk menghitung keuntungan dan kerugian bisnis</p></label>
+<input name="choice2[pkk018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk018-4" name="choice[pkk018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0184"/><p>Cara mengelola sumber daya manusia di perusahaan</p></label>
+<input name="choice2[pkk018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk018-5" name="choice[pkk018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0185"/><p>Teknik untuk mempromosikan produk secara online</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk018" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk018"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk018]"><input id="remind_list[pkk018]" name="remind_list[pkk018]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk019">
+<div class="question_title"><strong class="question-heading">19. Dalam konteks analisis 5W 1H, pertanyaan "Why" digunakan untuk:</strong></div>
+<div class="question_options">
+<input name="choice2[pkk019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk019-1" name="choice[pkk019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0191"/><p>Menentukan lokasi di mana sesuatu terjadi</p></label>
+<input name="choice2[pkk019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk019-2" name="choice[pkk019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0192"/><p>Menjelaskan alasan di balik suatu peristiwa atau keputusan</p></label>
+<input name="choice2[pkk019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk019-3" name="choice[pkk019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0193"/><p>Mengidentifikasi pihak yang terlibat</p></label>
+<input name="choice2[pkk019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk019-4" name="choice[pkk019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0194"/><p>Mencari tahu waktu terjadinya suatu peristiwa</p></label>
+<input name="choice2[pkk019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk019-5" name="choice[pkk019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0195"/><p>Menjelaskan cara untuk melakukan sesuatu</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk019" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk019"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk019]"><input id="remind_list[pkk019]" name="remind_list[pkk019]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk020">
+<div class="question_title"><strong class="question-heading">20. Kegiatan promosi adalah salah satu cara sebuah usaha (barang/jasa) untuk meningkatkan…</strong></div>
+<div class="question_options">
+<input name="choice2[pkk020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk020-1" name="choice[pkk020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0201"/><p>Keringanan modal usaha</p></label>
+<input name="choice2[pkk020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk020-2" name="choice[pkk020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0202"/><p>Produksi barang</p></label>
+<input name="choice2[pkk020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk020-3" name="choice[pkk020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0203"/><p>Produksi barang (alternatif duplikat soal)</p></label>
+<input name="choice2[pkk020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk020-4" name="choice[pkk020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0204"/><p>Ekspansi usaha</p></label>
+<input name="choice2[pkk020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk020-5" name="choice[pkk020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0205"/><p>Volume penjualan produknya</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk020" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk020"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk020]"><input id="remind_list[pkk020]" name="remind_list[pkk020]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk021">
+<div class="question_title"><strong class="question-heading">21. Apa yang dimaksud dengan studi kelayakan usaha?</strong></div>
+<div class="question_options">
+<input name="choice2[pkk021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk021-1" name="choice[pkk021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0211"/><p>Proses penilaian kemampuan seorang pengusaha</p></label>
+<input name="choice2[pkk021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk021-2" name="choice[pkk021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0212"/><p>Analisis untuk menentukan apakah suatu usaha layak dilaksanakan atau tidak</p></label>
+<input name="choice2[pkk021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk021-3" name="choice[pkk021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0213"/><p>Teknik untuk mengelola sumber daya manusia dalam usaha</p></label>
+<input name="choice2[pkk021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk021-4" name="choice[pkk021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0214"/><p>Strategi pemasaran untuk meningkatkan penjualan produk</p></label>
+<input name="choice2[pkk021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk021-5" name="choice[pkk021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0215"/><p>Metode untuk menghitung keuntungan dan kerugian perusahaan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk021" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk021"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk021]"><input id="remind_list[pkk021]" name="remind_list[pkk021]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk022">
+<div class="question_title"><strong class="question-heading">22. Manakah di bawah ini yang merupakan langkah awal dalam merintis usaha baru?</strong></div>
+<div class="question_options">
+<input name="choice2[pkk022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk022-1" name="choice[pkk022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0221"/><p>Memilih lokasi usaha</p></label>
+<input name="choice2[pkk022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk022-2" name="choice[pkk022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0222"/><p>Menentukan harga jual produk</p></label>
+<input name="choice2[pkk022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk022-3" name="choice[pkk022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0223"/><p>Mengidentifikasi peluang usaha</p></label>
+<input name="choice2[pkk022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk022-4" name="choice[pkk022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0224"/><p>Mencari pekerja</p></label>
+<input name="choice2[pkk022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk022-5" name="choice[pkk022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0225"/><p>Melakukan promosi produk</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk022" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk022"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk022]"><input id="remind_list[pkk022]" name="remind_list[pkk022]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk023">
+<div class="question_title"><strong class="question-heading">23. Inovasi dalam kewirausahaan bertujuan untuk…</strong></div>
+<div class="question_options">
+<input name="choice2[pkk023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk023-1" name="choice[pkk023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0231"/><p>Membuat produk yang sama dengan yang lain</p></label>
+<input name="choice2[pkk023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk023-2" name="choice[pkk023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0232"/><p>Menghindari risiko dalam bisnis</p></label>
+<input name="choice2[pkk023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk023-3" name="choice[pkk023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0233"/><p>Menambah nilai dan daya tarik produk di pasar</p></label>
+<input name="choice2[pkk023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk023-4" name="choice[pkk023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0234"/><p>Mengurangi kualitas produk untuk menekan biaya</p></label>
+<input name="choice2[pkk023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk023-5" name="choice[pkk023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0235"/><p>Membatasi akses pasar terhadap produk baru</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk023" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk023"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk023]"><input id="remind_list[pkk023]" name="remind_list[pkk023]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk024">
+<div class="question_title"><strong class="question-heading">24. Peluang usaha di bidang teknologi informasi semakin berkembang karena:</strong></div>
+<div class="question_options">
+<input name="choice2[pkk024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk024-1" name="choice[pkk024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0241"/><p>Tren digitalisasi dan kebutuhan akan solusi berbasis teknologi</p></label>
+<input name="choice2[pkk024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk024-2" name="choice[pkk024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0242"/><p>Banyaknya pesaing di pasar teknologi</p></label>
+<input name="choice2[pkk024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk024-3" name="choice[pkk024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0243"/><p>Modal yang diperlukan sangat kecil</p></label>
+<input name="choice2[pkk024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk024-4" name="choice[pkk024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0244"/><p>Tidak adanya kebutuhan untuk inovasi</p></label>
+<input name="choice2[pkk024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk024-5" name="choice[pkk024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0245"/><p>Teknologi informasi tidak memerlukan keterampilan khusus</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk024" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk024"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk024]"><input id="remind_list[pkk024]" name="remind_list[pkk024]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk025">
+<div class="question_title"><strong class="question-heading">25. Banyak metode untuk menganalisis peluang usaha, salah satunya metodenya analisis SWOT. Metode analisis peluang usaha SWOT adalah…</strong></div>
+<div class="question_options">
+<input name="choice2[pkk025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk025-1" name="choice[pkk025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0251"/><p>Strength – Weakness – Opportunities – Threat</p></label>
+<input name="choice2[pkk025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk025-2" name="choice[pkk025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0252"/><p>Strength – Wake up – Opportunities – Threat</p></label>
+<input name="choice2[pkk025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk025-3" name="choice[pkk025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0253"/><p>Standart – Weakness – Opportunities – Threat</p></label>
+<input name="choice2[pkk025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk025-4" name="choice[pkk025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0254"/><p>Strength – Weakness – Opportunities – Thrend</p></label>
+<input name="choice2[pkk025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk025-5" name="choice[pkk025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0255"/><p>Strength – Weakness – Opportunities – Thrain</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk025" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk025"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk025]"><input id="remind_list[pkk025]" name="remind_list[pkk025]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk026">
+<div class="question_title"><strong class="question-heading">26. Metode analaisis peluang usaha SWOT terdiri dari huruf S-W-O-T yang mempresentasikan masing-masing kata dalam Bahasa inggris dengan makna tersendiri. Makna dari huruf S adalah…</strong></div>
+<div class="question_options">
+<input name="choice2[pkk026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk026-1" name="choice[pkk026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0261"/><p>Menganalisis kelemahan dan kekurangan yang dimiliki sebelum menjalankan usaha</p></label>
+<input name="choice2[pkk026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk026-2" name="choice[pkk026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0262"/><p>Menganalisis kesempatan yang dimiliki sebelum menjalankan usaha</p></label>
+<input name="choice2[pkk026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk026-3" name="choice[pkk026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0263"/><p>Menganalisis Tindakan yang harus dilakukan sebelum menjalankan usaha</p></label>
+<input name="choice2[pkk026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk026-4" name="choice[pkk026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0264"/><p>Menganalisis seberapa besar jumlah karyawan yang dimiliki</p></label>
+<input name="choice2[pkk026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk026-5" name="choice[pkk026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0265"/><p>Menganalisis kekuatan dan dukungan yang dimiliki sebelum menjalankan suatu usaha</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk026" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk026"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk026]"><input id="remind_list[pkk026]" name="remind_list[pkk026]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk027">
+<div class="question_title"><strong class="question-heading">27. Salah satu kontribusi kewirausahaan bagi masyarakat adalah…</strong></div>
+<div class="question_options">
+<input name="choice2[pkk027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk027-1" name="choice[pkk027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0271"/><p>Membuka lapangan kerja baru</p></label>
+<input name="choice2[pkk027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk027-2" name="choice[pkk027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0272"/><p>Menurunkan tingkat inovasi dalam pasar</p></label>
+<input name="choice2[pkk027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk027-3" name="choice[pkk027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0273"/><p>Membatasi penggunaan produk local</p></label>
+<input name="choice2[pkk027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk027-4" name="choice[pkk027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0274"/><p>Meningkatkan biaya hidup</p></label>
+<input name="choice2[pkk027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk027-5" name="choice[pkk027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0275"/><p>Menurunkan daya beli Masyarakat</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk027" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk027"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk027]"><input id="remind_list[pkk027]" name="remind_list[pkk027]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk028">
+<div class="question_title"><strong class="question-heading">28. Salah satu karakteristik yang harus dimiliki oleh seorang wirausahawan adalah…</strong></div>
+<div class="question_options">
+<input name="choice2[pkk028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk028-1" name="choice[pkk028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0281"/><p>Pesimis menghadapi tantangan</p></label>
+<input name="choice2[pkk028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk028-2" name="choice[pkk028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0282"/><p>Berani mengambil risiko</p></label>
+<input name="choice2[pkk028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk028-3" name="choice[pkk028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0283"/><p>Malas dalam bekerja</p></label>
+<input name="choice2[pkk028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk028-4" name="choice[pkk028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0284"/><p>Cepat putus asa</p></label>
+<input name="choice2[pkk028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk028-5" name="choice[pkk028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0285"/><p>Enggan berinovasi</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk028" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk028"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk028]"><input id="remind_list[pkk028]" name="remind_list[pkk028]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk029">
+<div class="question_title"><strong class="question-heading">29. Yang bukan termasuk dalam manfaat dari produk kreatif adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[pkk029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk029-1" name="choice[pkk029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0291"/><p>Menambah nilai ekonomi pada suatu barang</p></label>
+<input name="choice2[pkk029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk029-2" name="choice[pkk029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0292"/><p>Meningkatkan kreativitas Masyarakat</p></label>
+<input name="choice2[pkk029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk029-3" name="choice[pkk029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0293"/><p>Membatasi inovasi di lingkungan kerja</p></label>
+<input name="choice2[pkk029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk029-4" name="choice[pkk029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0294"/><p>Membuka lapangan pekerjaan baru</p></label>
+<input name="choice2[pkk029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk029-5" name="choice[pkk029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0295"/><p>Memperluas peluang ekspor produk local</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk029" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk029"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk029]"><input id="remind_list[pkk029]" name="remind_list[pkk029]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk030">
+<div class="question_title"><strong class="question-heading">30. Dalam tahap brainstorming ide usaha, setiap anggota kelompok mengusulkan ide berbeda-beda. Agar menghasilkan keputusan terbaik, tim sebaiknya…</strong></div>
+<div class="question_options">
+<input name="choice2[pkk030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk030-1" name="choice[pkk030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0301"/><p>Memilih ide ketua tanpa diskusi</p></label>
+<input name="choice2[pkk030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk030-2" name="choice[pkk030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0302"/><p>Menilai setiap ide berdasarkan kriteria objektif</p></label>
+<input name="choice2[pkk030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk030-3" name="choice[pkk030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0303"/><p>Memilih ide yang paling popular</p></label>
+<input name="choice2[pkk030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk030-4" name="choice[pkk030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0304"/><p>Menggabungkan semua ide menjadi satu</p></label>
+<input name="choice2[pkk030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk030-5" name="choice[pkk030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0305"/><p>Mengulang pertemuan tanpa keputusan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk030" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk030"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk030]"><input id="remind_list[pkk030]" name="remind_list[pkk030]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk031">
+<div class="question_title"><strong class="question-heading">31. Peluang usaha atau peluang bisnis dapat ditemukan di berbagai bidang kehidupan, seperti pendidikan, produksi, distribusi, transportasi, dan sebagainya. Berikut ini yang merupakan contoh peluang bisnis di bidang jasa adalah …</strong></div>
+<div class="question_options">
+<input name="choice2[pkk031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk031-1" name="choice[pkk031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0311"/><p>Salon kecantikan dan pemasok sembako</p></label>
+<input name="choice2[pkk031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk031-2" name="choice[pkk031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0312"/><p>Salon kecantikan dan bengkel</p></label>
+<input name="choice2[pkk031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk031-3" name="choice[pkk031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0313"/><p>Penjualan kartu perdana</p></label>
+<input name="choice2[pkk031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk031-4" name="choice[pkk031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0314"/><p>Pembuatan tempe</p></label>
+<input name="choice2[pkk031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk031-5" name="choice[pkk031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0315"/><p>Produksi makanan ringan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk031" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk031"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk031]"><input id="remind_list[pkk031]" name="remind_list[pkk031]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk032">
+<div class="question_title"><strong class="question-heading">32. Ketika usaha sedang berkembang, pemilik bisnis ingin memperluas pasar ke luar kota. Namun, biaya pengiriman cukup tinggi. Solusi yang paling kreatif adalah…</strong></div>
+<div class="question_options">
+<input name="choice2[pkk032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk032-1" name="choice[pkk032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0321"/><p>Menutup cabang luar kota</p></label>
+<input name="choice2[pkk032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk032-2" name="choice[pkk032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0322"/><p>Menjual hanya di daerah asal</p></label>
+<input name="choice2[pkk032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk032-3" name="choice[pkk032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0323"/><p>Bekerja sama dengan jasa ekspedisi local</p></label>
+<input name="choice2[pkk032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk032-4" name="choice[pkk032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0324"/><p>Menaikkan harga jual tanpa alasan</p></label>
+<input name="choice2[pkk032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk032-5" name="choice[pkk032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0325"/><p>Mengurangi ukuran produk</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk032" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk032"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk032]"><input id="remind_list[pkk032]" name="remind_list[pkk032]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk033">
+<div class="question_title"><strong class="question-heading">33. Membuka usaha seperti jasa laundry didekat kampus sangat menjanjikan, karena pasti banyak mahasiswa yang memilih mencucikan baju di tempat laundry yang lebih praktis. Hal tersebut merupakan penerapan analisis peluang usaha menggunakan analisis SWOT yang disebut …</strong></div>
+<div class="question_options">
+<input name="choice2[pkk033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk033-1" name="choice[pkk033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0331"/><p>Strengths</p></label>
+<input name="choice2[pkk033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk033-2" name="choice[pkk033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0332"/><p>Location</p></label>
+<input name="choice2[pkk033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk033-3" name="choice[pkk033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0333"/><p>Weakness</p></label>
+<input name="choice2[pkk033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk033-4" name="choice[pkk033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0334"/><p>Threats</p></label>
+<input name="choice2[pkk033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk033-5" name="choice[pkk033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0335"/><p>Opportunity</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk033" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk033"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk033]"><input id="remind_list[pkk033]" name="remind_list[pkk033]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk034">
+<div class="question_title"><strong class="question-heading">34. Ada beberapa faktor keberhasilan peluang usaha. Salah satu faktor keberhasilan usaha tersebut adalah …</strong></div>
+<div class="question_options">
+<input name="choice2[pkk034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk034-1" name="choice[pkk034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0341"/><p>Peluang usaha meniru produk orang lain</p></label>
+<input name="choice2[pkk034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk034-2" name="choice[pkk034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0342"/><p>Memiliki banyak modal</p></label>
+<input name="choice2[pkk034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk034-3" name="choice[pkk034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0343"/><p>Produk tidak perlu dilakukan uji pasar</p></label>
+<input name="choice2[pkk034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk034-4" name="choice[pkk034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0344"/><p>Memiliki strategi pemasaran yang banyak</p></label>
+<input name="choice2[pkk034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk034-5" name="choice[pkk034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0345"/><p>Peluang memiliki tingkat resiko kegagalan yang kecil bila dijalankan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk034" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk034"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk034]"><input id="remind_list[pkk034]" name="remind_list[pkk034]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk035">
+<div class="question_title"><strong class="question-heading">35. Seorang wirausaha mampu bertahan di tengah persaingan ketat karena selalu memperbaiki produk berdasarkan kebutuhan pasar. Sikap yang ditunjukkan wirausaha tersebut adalah …</strong></div>
+<div class="question_options">
+<input name="choice2[pkk035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk035-1" name="choice[pkk035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0351"/><p>Konsisten dan disiplin</p></label>
+<input name="choice2[pkk035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk035-2" name="choice[pkk035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0352"/><p>Berorientasi pada hasil</p></label>
+<input name="choice2[pkk035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk035-3" name="choice[pkk035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0353"/><p>Tanggung jawab social</p></label>
+<input name="choice2[pkk035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk035-4" name="choice[pkk035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0354"/><p>Adaptif terhadap perubahan</p></label>
+<input name="choice2[pkk035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk035-5" name="choice[pkk035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0355"/><p>Hemat dan efisien</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk035" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk035"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk035]"><input id="remind_list[pkk035]" name="remind_list[pkk035]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk036">
+<div class="question_title"><strong class="question-heading">36. Dalam kegiatan promosi digital, salah satu keuntungan menggunakan media sosial adalah …</strong></div>
+<div class="question_options">
+<input name="choice2[pkk036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk036-1" name="choice[pkk036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0361"/><p>Biaya promosi tinggi</p></label>
+<input name="choice2[pkk036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk036-2" name="choice[pkk036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0362"/><p>Hanya menjangkau wilayah tertentu</p></label>
+<input name="choice2[pkk036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk036-3" name="choice[pkk036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0363"/><p>Menjangkau konsumen lebih luas dan cepat</p></label>
+<input name="choice2[pkk036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk036-4" name="choice[pkk036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0364"/><p>Tidak membutuhkan strategi pemasaran</p></label>
+<input name="choice2[pkk036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk036-5" name="choice[pkk036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0365"/><p>Hanya bisa dilakukan oleh perusahaan besar</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk036" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk036"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk036]"><input id="remind_list[pkk036]" name="remind_list[pkk036]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk037">
+<div class="question_title"><strong class="question-heading">37. Seorang siswa membuat logo, kemasan, dan nama produk yang mudah diingat oleh konsumen. Langkah ini termasuk dalam aspek …</strong></div>
+<div class="question_options">
+<input name="choice2[pkk037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk037-1" name="choice[pkk037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0371"/><p>Produksi</p></label>
+<input name="choice2[pkk037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk037-2" name="choice[pkk037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0372"/><p>Branding</p></label>
+<input name="choice2[pkk037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk037-3" name="choice[pkk037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0373"/><p>Evaluasi</p></label>
+<input name="choice2[pkk037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk037-4" name="choice[pkk037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0374"/><p>Riset pasar</p></label>
+<input name="choice2[pkk037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk037-5" name="choice[pkk037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0375"/><p>Pendistribusian</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk037" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk037"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk037]"><input id="remind_list[pkk037]" name="remind_list[pkk037]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk038">
+<div class="question_title"><strong class="question-heading">38. Seorang wirausaha mencatat pengeluaran harian dan pemasukan penjualan setiap hari secara rutin. Tindakan tersebut menunjukkan sikap …</strong></div>
+<div class="question_options">
+<input name="choice2[pkk038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk038-1" name="choice[pkk038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0381"/><p>Kreatif</p></label>
+<input name="choice2[pkk038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk038-2" name="choice[pkk038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0382"/><p>Disiplin dan tanggung jawab</p></label>
+<input name="choice2[pkk038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk038-3" name="choice[pkk038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0383"/><p>Komunikatif</p></label>
+<input name="choice2[pkk038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk038-4" name="choice[pkk038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0384"/><p>Berani mengambil risiko</p></label>
+<input name="choice2[pkk038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk038-5" name="choice[pkk038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0385"/><p>Adaptif</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk038" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk038"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk038]"><input id="remind_list[pkk038]" name="remind_list[pkk038]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk039">
+<div class="question_title"><strong class="question-heading">39. Seorang siswa membuat bisnis minuman kekinian. Ia menggunakan kemasan ramah lingkungan karena sadar akan dampak limbah plastik. Hal ini menunjukkan penerapan nilai…</strong></div>
+<div class="question_options">
+<input name="choice2[pkk039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk039-1" name="choice[pkk039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0391"/><p>Estetika</p></label>
+<input name="choice2[pkk039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk039-2" name="choice[pkk039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0392"/><p>Ekonomis</p></label>
+<input name="choice2[pkk039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk039-3" name="choice[pkk039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0393"/><p>Etika</p></label>
+<input name="choice2[pkk039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk039-4" name="choice[pkk039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0394"/><p>Inovasi</p></label>
+<input name="choice2[pkk039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk039-5" name="choice[pkk039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0395"/><p>Keberlanjutan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk039" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk039"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk039]"><input id="remind_list[pkk039]" name="remind_list[pkk039]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_pkk040">
+<div class="question_title"><strong class="question-heading">40. Strategi pemasaran yang paling efektif bagi usaha kecil dengan modal terbatas adalah…</strong></div>
+<div class="question_options">
+<input name="choice2[pkk040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk040-1" name="choice[pkk040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0401"/><p>Beriklan di televisi nasional</p></label>
+<input name="choice2[pkk040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk040-2" name="choice[pkk040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0402"/><p>Membuka cabang di luar kota</p></label>
+<input name="choice2[pkk040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-pkk040-3" name="choice[pkk040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0403"/><p>Menggunakan media sosial untuk promosi</p></label>
+<input name="choice2[pkk040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk040-4" name="choice[pkk040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0404"/><p>Mengadakan pameran besar</p></label>
+<input name="choice2[pkk040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-pkk040-5" name="choice[pkk040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="pkk0405"/><p>Menyewa influencer mahal</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="pkk040" name="save_now" type="button">Save and continue</button><span id="save_for_now_pkk040"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[pkk040]"><input id="remind_list[pkk040]" name="remind_list[pkk040]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+</form>
+</div>
+<script>
+(function(){
+  var TIMER_SECONDS = 3600;
+  function pad(n){return String(n).padStart(2,"0");}
+  function format(s){s=Math.max(0,Math.floor(s));return pad(Math.floor(s/3600))+":"+pad(Math.floor((s%3600)/60))+":"+pad(s%60);}
+  function update(){var t=format(TIMER_SECONDS);document.getElementById("exercise_clock_warning").textContent=t;document.getElementById("ppp-floating-clock-time").textContent=t;}
+  update(); setInterval(function(){ if(TIMER_SECONDS>0){TIMER_SECONDS--; update();} },1000);
+  var staticClock=document.getElementById("ppp-static-clock"), floating=document.getElementById("ppp-floating-clock");
+  function onScroll(){var r=staticClock.getBoundingClientRect(); if(r.bottom<0||r.top>window.innerHeight) floating.classList.add("is-visible"); else floating.classList.remove("is-visible");}
+  window.addEventListener("scroll",onScroll); window.addEventListener("resize",onScroll); onScroll();
+})();
+</script>
+<script>
+(function(){
+  function lockRadios(){
+    var radios = document.querySelectorAll('input[type="radio"]');
+    radios.forEach(function(radio){
+      var initial = radio.checked;
+      radio.setAttribute('data-locked-choice', 'true');
+      radio.setAttribute('aria-readonly', 'true');
+      radio.setAttribute('tabindex', '-1');
+      radio.addEventListener('click', function(ev){ ev.preventDefault(); radio.checked = initial; return false; }, true);
+      radio.addEventListener('change', function(){ radio.checked = initial; }, true);
+      radio.addEventListener('keydown', function(ev){ ev.preventDefault(); return false; }, true);
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', lockRadios);
+  } else {
+    lockRadios();
+  }
+})();
+</script><script>
+(function(){
+  function lockRadios(){
+    var radios = document.querySelectorAll('input[type="radio"]');
+    radios.forEach(function(radio){
+      var initial = radio.checked;
+      radio.defaultChecked = initial;
+      radio.setAttribute('data-locked-choice', 'true');
+      radio.setAttribute('aria-readonly', 'true');
+      radio.setAttribute('tabindex', '-1');
+      radio.onclick = function(){ return false; };
+      radio.onkeydown = function(){ return false; };
+      radio.addEventListener('click', function(ev){ ev.preventDefault(); radio.checked = initial; return false; }, true);
+      radio.addEventListener('change', function(){ radio.checked = initial; }, true);
+      radio.addEventListener('keydown', function(ev){ ev.preventDefault(); return false; }, true);
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', lockRadios);
+  } else {
+    lockRadios();
+  }
+})();
+</script></body>
+</html>
+```[cite: 1, 2]

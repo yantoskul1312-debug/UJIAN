@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SMK Informatika Utama - ASAS_PEMROGRAMAN_WEB_LARAVEL_XI_2526</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Open Sans",Arial,sans-serif;font-size:14px;line-height:1.42857143;color:#333;background:#fff}
+#cm-header{background:#fff}
+#cm-header .container{width:1170px;max-width:calc(100% - 30px);margin:auto;padding:0 15px}
+#cm-header>.container{min-height:108px;padding-top:9px}
+#header-logo{max-height:92px;max-width:100%}
+.navbar{min-height:50px;background:#337ab7;margin:0;border:0}
+.navbar .container{display:flex;justify-content:space-between;align-items:center}
+.navbar ul{list-style:none;margin:0;padding:0;display:flex}
+.navbar a{display:block;color:#fff;text-decoration:none;padding:15px;line-height:20px}
+.navbar .active a,.navbar a:hover{background:#2c5b8e}
+.avatar-user img{width:36px;height:36px;border-radius:50%;background:#fff;vertical-align:middle}
+.page-wrap{width:calc(100% - 212px);max-width:1140px;margin:0 auto;padding:20px 0 58px}
+.breadcrumb{padding:8px 15px;margin:0 0 21px;list-style:none;background:#f5f5f5;border-radius:4px;min-height:36px;line-height:20px;color:#777}
+.breadcrumb li{display:inline-block}
+.breadcrumb li+li:before{content:"/\00a0";padding:0 5px;color:#ccc}
+.breadcrumb a{color:#337ab7;text-decoration:none}
+.breadcrumb img{width:16px;height:16px;vertical-align:text-bottom;margin-right:3px}
+#ppp-static-clock{display:block;width:100%;margin:0 0 12px 0;padding:7px 10px 8px;border:1px solid #ddd;border-radius:4px;background:#fff;color:#337ab7;text-align:center;font-size:21px;line-height:1.25;font-weight:700}
+#exercise_clock_warning,#ppp-floating-clock-time{display:inline-block;color:#337ab7;font-weight:700}
+.ppp-clock-icon-wrap{display:inline-flex;align-items:center;justify-content:center;margin:0 4px;vertical-align:-3px;width:21px;height:21px}
+.ppp-clock-svg{display:block;width:21px;height:21px}
+#ppp-floating-clock{position:fixed;top:8px;left:50%;transform:translateX(-50%);z-index:999999;display:none;color:#337ab7;font-size:21px;line-height:1.1;font-weight:700;pointer-events:none;text-shadow:0 1px 0 rgba(255,255,255,.85)}
+#ppp-floating-clock.is-visible{display:inline-flex}
+#ppp-floating-clock .ppp-floating-label{display:none}
+.main-question{background:#fff;border:1px solid #ddd;border-radius:4px;margin:0 0 36px 0;padding:24px 20px 35px;box-shadow:0 1px 1px rgba(0,0,0,.025)}
+.question_title,.question_title strong{margin:0 0 15px;color:#555;font-size:21px;line-height:1.28;font-weight:700}
+.question_description{margin:0 0 20px;color:#4f6170;font-size:14px;line-height:1.45;font-weight:400}
+.question-image{display:block;max-width:100%;height:auto;margin:10px 0}
+.question_options{margin:26px 0 0;color:#2f3a43;font-size:14px}
+.question_options>input[type="hidden"]{display:none}
+label.radio{display:block;position:relative;min-height:20px;margin:0 0 14px 40px;padding:0 0 0 25px;color:#26333f;font-size:14px;line-height:1.43;font-weight:400;cursor:default}
+label.radio input[type="radio"],label.radio input[type="checkbox"]{position:absolute;left:0;top:2px;margin:0;width:13px;height:13px;cursor:default}
+label.radio,label.radio *{pointer-events:none!important}
+label.radio p{margin:0;padding:0;color:#26333f;line-height:1.43;font-weight:400}
+.form-actions{margin:20px 0 0;padding:10px 0 0;border-top:1px solid #ddd}
+.exercise_save_now_button{display:block;margin-left:25px;margin-top:8px}
+.btn{display:inline-block;margin-bottom:0;font-weight:normal;text-align:center;vertical-align:middle;cursor:pointer;background-image:none;border:1px solid transparent;white-space:nowrap;padding:8px 12px;font-size:14px;line-height:1.42857143;border-radius:4px;text-decoration:none}
+.btn-info{color:#fff;background-color:#5bc0de;border-color:#46b8da}
+.checkbox{font-weight:700}
+@media(max-width:900px){.page-wrap{width:calc(100% - 32px);padding-top:14px}.question_title,.question_title strong{font-size:19px}label.radio{margin-left:26px}}
+</style>
+<link href="media/favicon.png" rel="icon" type="image/png"/><link href="media/favicon.png" rel="shortcut icon" type="image/png"/><style>
+/* Locked answer display: selected answers stay visible but cannot be changed from the page UI. */
+label.radio,
+label.radio * {
+  pointer-events: none !important;
+  cursor: default !important;
+}
+label.radio input[type="radio"],
+label.radio input[type="checkbox"] {
+  cursor: default !important;
+}
+</style><style>
+/* Answer key applied from Kumpulan_Soal_Web_Laravel_XI_Complete.docx; inputs are locked visually and by events. */
+label.radio,
+label.radio * {
+  pointer-events: none !important;
+  cursor: default !important;
+}
+label.radio input[type="radio"],
+label.radio input[type="checkbox"] {
+  cursor: default !important;
+}
+</style></head>
+<body class="page_origin_">
+<header id="cm-header">
+<div class="container">
+<div class="logo"><a href="#"><img alt="SMK Informatika Utama" id="header-logo" src="media/header-logo.png" title="Edukasi"/></a></div>
+</div>
+<nav class="navbar navbar-default">
+<div class="container">
+<ul class="nav navbar-nav">
+<li class="homepage"><a href="#">Homepage</a></li>
+<li class="my-course active"><a href="#">Daftar Mata Kuliah Ku</a></li>
+</ul>
+<ul class="nav navbar-nav navbar-right">
+<li class="dropdown avatar-user"><a href="#"><img alt="User" class="img-circle" src="media/unknown.png"/></a></li>
+</ul>
+</div>
+</nav>
+</header>
+<div class="page-wrap">
+<ul class="breadcrumb"><li class="active"><a href="#"><img alt="ASASPEMROGRAMANWEBLARAVELXI2526" src="media/home.png"/> ASASPEMROGRAMANWEBLARAVELXI2526</a></li><li class="active"><a href="#">Latihan</a></li><li class="active">ASAS_PEMROGRAMAN_WEB_LARAVEL_XI_2526</li></ul>
+<div aria-live="polite" class="count_down ppp-exercise-clock" id="ppp-static-clock">
+<span class="ppp-static-label">Remaining time to finish exercise</span>
+<span class="ppp-clock-icon-wrap"><svg aria-hidden="true" class="ppp-clock-svg" focusable="false" viewbox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" fill="#337ab7" r="30"></circle><circle cx="32" cy="32" fill="#ffffff" r="22"></circle><path d="M32 18v18H19" fill="none" stroke="#337ab7" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"></path></svg></span>
+<span id="exercise_clock_warning">01:00:00</span>
+</div>
+<div aria-hidden="true" aria-live="polite" id="ppp-floating-clock"><span class="ppp-floating-label">Remaining time to finish exercise</span><span id="ppp-floating-clock-time">01:00:00</span></div>
+<form action="#" autocomplete="off" id="exercise_form" method="post" name="frm_exercise">
+<input name="formSent" type="hidden" value="1"/>
+<input name="exerciseId" type="hidden" value="local"/>
+<input id="num_current_id" name="num" type="hidden" value="1"/>
+<input name="question_list" type="hidden" value="web001,web002,web003,web004,web005,web006,web007,web008,web009,web010,web011,web012,web013,web014,web015,web016,web017,web018,web019,web020,web021,web022,web023,web024,web025,web026,web027,web028,web029,web030,web031,web032,web033,web034,web035,web036,web037,web038,web039,web040"/>
+<div class="main-question" id="question_div_web001">
+<div class="question_title"><strong class="question-heading">1. Berdasarkan bacaan di bawah, peran browser, web server, dan basis data yang tepat berturut-turut adalah ....<br/>Sari membuka halaman "Daftar Nilai" pada situs sekolah. Server menjalankan program PHP yang mengambil data nilai dari basis data, menyusunnya menjadi dokumen HTML, lalu mengirimkannya sebagai respons sehingga halaman tampil di perangkat Sari.</strong></div>
+<div class="question_options">
+<input name="choice2[web001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web001-1" name="choice[web001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0011"/><p>Browser menyimpan data nilai; web server menampilkan halaman; basis data mengirim respons.</p></label>
+<input name="choice2[web001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web001-2" name="choice[web001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0012"/><p>Browser menjalankan program PHP; web server menyimpan data nilai; basis data meminta halaman.</p></label>
+<input name="choice2[web001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web001-3" name="choice[web001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0013"/><p>Browser meminta dan menampilkan halaman; web server menjalankan program lalu mengirim respons; basis data menyimpan data nilai.</p></label>
+<input name="choice2[web001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web001-4" name="choice[web001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0014"/><p>Browser mengirim respons; web server menampilkan halaman; basis data menjalankan program PHP.</p></label>
+<input name="choice2[web001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web001-5" name="choice[web001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0015"/><p>Browser menyimpan data nilai; web server meminta halaman; basis data menampilkan halaman.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web001" name="save_now" type="button">Save and continue</button><span id="save_for_now_web001"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web001]"><input id="remind_list[web001]" name="remind_list[web001]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web002">
+<div class="question_title"><strong class="question-heading">2. Perhatikan diagram alur akses situs web di atas!<br/>Urutan panah yang benar, mulai dari pengguna mengetik www.contoh.sch.id pada browser hingga halaman diterima browser, adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[web002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web002-1" name="choice[web002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0021"/><p>P - R - S - Q</p></label>
+<input name="choice2[web002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web002-2" name="choice[web002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0022"/><p>R - P - S - Q</p></label>
+<input name="choice2[web002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web002-3" name="choice[web002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0023"/><p>S - R - P - Q</p></label>
+<input name="choice2[web002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web002-4" name="choice[web002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0024"/><p>R - S - P - Q</p></label>
+<input name="choice2[web002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web002-5" name="choice[web002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0025"/><p>P - Q - R - S</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web002" name="save_now" type="button">Save and continue</button><span id="save_for_now_web002"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web002]"><input id="remind_list[web002]" name="remind_list[web002]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web003">
+<div class="question_title"><strong class="question-heading">3. Perhatikan gambar URL di atas!<br/>Nama bagian URL yang ditandai nomor 1, 2, 3, dan 4 berturut-turut adalah....</strong></div>
+<div class="question_options">
+<input name="choice2[web003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web003-1" name="choice[web003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0031"/><p>Protokol, nama domain, path (lokasi berkas), dan query string</p></label>
+<input name="choice2[web003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web003-2" name="choice[web003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0032"/><p>Nama domain, protokol, query string, dan path</p></label>
+<input name="choice2[web003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web003-3" name="choice[web003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0033"/><p>Protokol, path, nama domain, dan query string</p></label>
+<input name="choice2[web003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web003-4" name="choice[web003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0034"/><p>Protokol, nama domain, query string, dan path</p></label>
+<input name="choice2[web003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web003-5" name="choice[web003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0035"/><p>Nama host, skema, path, dan fragmen</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web003" name="save_now" type="button">Save and continue</button><span id="save_for_now_web003"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web003]"><input id="remind_list[web003]" name="remind_list[web003]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web004">
+<div class="question_title"><strong class="question-heading">4. Berdasarkan tabel di bawah, klasifikasi fungsi situs P, Q, dan R berturut-turut adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[web004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web004-1" name="choice[web004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0041"/><p>P e-commerce, Q portal berita, R situs pendidikan</p></label>
+<input name="choice2[web004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web004-2" name="choice[web004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0042"/><p>P situs pendidikan, Q e-commerce, R portal berita</p></label>
+<input name="choice2[web004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web004-3" name="choice[web004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0043"/><p>P portal berita, Q situs pendidikan, R e-commerce</p></label>
+<input name="choice2[web004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web004-4" name="choice[web004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0044"/><p>P portal berita, Q e-commerce, R situs pendidikan</p></label>
+<input name="choice2[web004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web004-5" name="choice[web004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0045"/><p>P media sosial, Q situs pendidikan, R e-commerce</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web004" name="save_now" type="button">Save and continue</button><span id="save_for_now_web004"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web004]"><input id="remind_list[web004]" name="remind_list[web004]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web005">
+<div class="question_title"><strong class="question-heading">5. Berdasarkan tabel di bawah ini, klasifikasi sifat dan platform pengelolaan situs A dan situs B yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[web005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web005-1" name="choice[web005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0051"/><p>Situs A statis dan dikelola secara manual dengan pengodean langsung; situs B dinamis dan dikelola dengan CMS.</p></label>
+<input name="choice2[web005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web005-2" name="choice[web005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0052"/><p>Situs A dinamis dan dikelola dengan CMS; situs B statis dan dikelola secara manual dengan pengodean langsung.</p></label>
+<input name="choice2[web005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web005-3" name="choice[web005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0053"/><p>Situs A statis dan dikelola dengan CMS; situs B dinamis dan dikelola secara manual dengan pengodean langsung.</p></label>
+<input name="choice2[web005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web005-4" name="choice[web005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0054"/><p>Situs A dinamis dan dikelola dengan website builder; situs B statis dan dikelola dengan framework.</p></label>
+<input name="choice2[web005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web005-5" name="choice[web005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0055"/><p>Situs A statis dan dikelola dengan framework; situs B dinamis dan dikelola dengan website builder.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web005" name="save_now" type="button">Save and continue</button><span id="save_for_now_web005"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web005]"><input id="remind_list[web005]" name="remind_list[web005]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web006">
+<div class="question_title"><strong class="question-heading">6. Pilihan platform pengelolaan situs beserta alasan yang paling tepat bagi Ibu Rina adalah ....<br/>Ibu Rina memiliki usaha kue rumahan. Ia ingin memiliki toko daring dengan katalog produk, keranjang belanja, dan pembayaran. Ia tidak memiliki programmer, anggarannya terbatas, dan ia ingin dapat menambah atau mengubah produk sendiri kapan saja.</strong></div>
+<div class="question_options">
+<input name="choice2[web006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web006-1" name="choice[web006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0061"/><p>Menulis halaman HTML statis secara manual, karena paling cepat dan produk dapat diubah tanpa mengedit berkas.</p></label>
+<input name="choice2[web006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web006-2" name="choice[web006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0062"/><p>Membangun dengan framework dari nol, karena tidak membutuhkan keahlian pemrograman dan biayanya paling murah.</p></label>
+<input name="choice2[web006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web006-3" name="choice[web006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0063"/><p>Menggunakan media sosial sebagai pengganti situs, karena keranjang belanja dan pembayarannya dapat diatur sepenuhnya.</p></label>
+<input name="choice2[web006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web006-4" name="choice[web006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0064"/><p>Menyewa hosting saja tanpa memasang perangkat lunak apa pun, karena hosting sudah menyediakan etalase dan keranjang belanja.</p></label>
+<input name="choice2[web006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web006-5" name="choice[web006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0065"/><p>Menggunakan CMS (misalnya WordPress) dengan plugin toko daring, karena produk dapat dikelola lewat dashboard tanpa menulis kode dari awal dan biayanya relatif rendah.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web006" name="save_now" type="button">Save and continue</button><span id="save_for_now_web006"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web006]"><input id="remind_list[web006]" name="remind_list[web006]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web007">
+<div class="question_title"><strong class="question-heading">7. Elemen semantik HTML5 yang paling tepat untuk area P, Q, R, dan S berturut-turut adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[web007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web007-1" name="choice[web007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0071"/><p>&lt;nav&gt;, &lt;header&gt;, &lt;main&gt;, &lt;footer&gt;</p></label>
+<input name="choice2[web007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web007-2" name="choice[web007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0072"/><p>&lt;header&gt;, &lt;main&gt;, &lt;nav&gt;, &lt;footer&gt;</p></label>
+<input name="choice2[web007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web007-3" name="choice[web007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0073"/><p>&lt;footer&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;header&gt;</p></label>
+<input name="choice2[web007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web007-4" name="choice[web007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0074"/><p>&lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;footer&gt;</p></label>
+<input name="choice2[web007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web007-5" name="choice[web007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0075"/><p>&lt;header&gt;, &lt;nav&gt;, &lt;footer&gt;, &lt;main&gt;</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web007" name="save_now" type="button">Save and continue</button><span id="save_for_now_web007"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web007]"><input id="remind_list[web007]" name="remind_list[web007]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web008">
+<div class="question_title"><strong class="question-heading">8. Penempatan elemen p pada kode di bawah tidak sesuai dengan struktur dasar dokumen HTML. Perbaikan yang paling tepat adalah ....<br/>&lt;!DOCTYPE html&gt;<br/>&lt;html lang="id"&gt;<br/>&lt;head&gt;<br/>&nbsp;&nbsp;&lt;meta charset="UTF-8"&gt;<br/>&nbsp;&nbsp;&lt;title&gt;Beranda&lt;/title&gt;<br/>&nbsp;&nbsp;&lt;p&gt;Selamat datang&lt;/p&gt;<br/>&lt;/head&gt;<br/>&lt;body&gt;<br/>&nbsp;&nbsp;&lt;h1&gt;Toko Buku&lt;/h1&gt;<br/>&lt;/body&gt;<br/>&lt;/html&gt;</strong></div>
+<div class="question_options">
+<input name="choice2[web008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web008-1" name="choice[web008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0081"/><p>Memindahkan &lt;title&gt; ke dalam &lt;body&gt;.</p></label>
+<input name="choice2[web008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web008-2" name="choice[web008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0082"/><p>Memindahkan &lt;p&gt; ke dalam &lt;body&gt; karena &lt;head&gt; hanya memuat metadata dan sumber daya halaman.</p></label>
+<input name="choice2[web008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web008-3" name="choice[web008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0083"/><p>Menghapus &lt;meta charset="UTF-8"&gt; agar &lt;p&gt; menjadi valid.</p></label>
+<input name="choice2[web008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web008-4" name="choice[web008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0084"/><p>Mengganti &lt;p&gt; dengan &lt;h1&gt; tanpa memindahkannya.</p></label>
+<input name="choice2[web008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web008-5" name="choice[web008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0085"/><p>Memindahkan &lt;/head&gt; ke bawah &lt;/html&gt;.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web008" name="save_now" type="button">Save and continue</button><span id="save_for_now_web008"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web008]"><input id="remind_list[web008]" name="remind_list[web008]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web009">
+<div class="question_title"><strong class="question-heading">9. Tampilan yang dihasilkan oleh kode di bawah adalah ....<br/>&lt;ol&gt;<br/>&nbsp;&nbsp;&lt;li&gt;HTML<br/>&nbsp;&nbsp;&nbsp;&nbsp;&lt;ul&gt;<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;head&lt;/li&gt;<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;body&lt;/li&gt;<br/>&nbsp;&nbsp;&nbsp;&nbsp;&lt;/ul&gt;<br/>&nbsp;&nbsp;&lt;/li&gt;<br/>&nbsp;&nbsp;&lt;li&gt;CSS&lt;/li&gt;<br/>&lt;/ol&gt;</strong></div>
+<div class="question_options">
+<input name="choice2[web009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web009-1" name="choice[web009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0091"/><p>Daftar berpoin dengan butir "HTML" dan "CSS", sedangkan "head" dan "body" tampil bernomor 1 dan 2.</p></label>
+<input name="choice2[web009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web009-2" name="choice[web009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0092"/><p>Daftar bernomor dengan butir 1 "HTML" yang memuat sub-daftar berpoin "head" dan "body", serta butir 2 "CSS".</p></label>
+<input name="choice2[web009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web009-3" name="choice[web009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0093"/><p>Daftar bernomor 1 sampai 4 berisi HTML, head, body, dan CSS.</p></label>
+<input name="choice2[web009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web009-4" name="choice[web009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0094"/><p>Daftar berpoin dengan sub-daftar bernomor pada butir "CSS".</p></label>
+<input name="choice2[web009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web009-5" name="choice[web009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0095"/><p>Daftar bernomor 1 "HTML" dan 2 "CSS" tanpa sub-daftar karena &lt;ul&gt; tidak boleh berada di dalam &lt;li&gt;.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web009" name="save_now" type="button">Save and continue</button><span id="save_for_now_web009"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web009]"><input id="remind_list[web009]" name="remind_list[web009]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web010">
+<div class="question_title"><strong class="question-heading">10. Seorang murid akan menampilkan berkas logo.png yang tersimpan di folder img, dengan lebar 120 piksel dan teks pengganti "Logo Sekolah". Kode yang benar adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[web010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web010-1" name="choice[web010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0101"/><p>&lt;img href="img/logo.png" alt="Logo Sekolah" width="120"&gt;</p></label>
+<input name="choice2[web010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web010-2" name="choice[web010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0102"/><p>&lt;img src="logo.png" alt="img/logo.png" width="120"&gt;</p></label>
+<input name="choice2[web010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web010-3" name="choice[web010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0103"/><p>&lt;img src="img/logo.png" alt="Logo Sekolah" width="120"&gt;</p></label>
+<input name="choice2[web010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web010-4" name="choice[web010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0104"/><p>&lt;img src="img/logo.png" title="Logo Sekolah" size="120"&gt;</p></label>
+<input name="choice2[web010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web010-5" name="choice[web010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0105"/><p>&lt;image src="img/logo.png" alt="Logo Sekolah" width="120"&gt;</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web010" name="save_now" type="button">Save and continue</button><span id="save_for_now_web010"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web010]"><input id="remind_list[web010]" name="remind_list[web010]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web011">
+<div class="question_title"><strong class="question-heading">11. Seorang murid ingin menyematkan berkas profil.mp4 dengan ketentuan:<br/>1. video tidak diputar otomatis,<br/>2. pengguna dapat memutar, menjeda, dan mengatur volume seperti pada gambar, serta<br/>3. tampil pesan cadangan pada browser yang tidak mendukung elemen video.<br/>Kode yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[web011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web011-1" name="choice[web011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0111"/><p>&lt;video src="profil.mp4" autoplay&gt;Video tidak didukung.&lt;/video&gt;</p></label>
+<input name="choice2[web011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web011-2" name="choice[web011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0112"/><p>&lt;video src="profil.mp4" controls autoplay&gt;Video tidak didukung.&lt;/video&gt;</p></label>
+<input name="choice2[web011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web011-3" name="choice[web011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0113"/><p>&lt;video src="profil.mp4" controls&gt;&lt;/video&gt;</p></label>
+<input name="choice2[web011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web011-4" name="choice[web011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0114"/><p>&lt;video src="profil.mp4" controls&gt;Video tidak didukung.&lt;/video&gt;</p></label>
+<input name="choice2[web011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web011-5" name="choice[web011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0115"/><p>&lt;video controls&gt;Video tidak didukung.&lt;/video&gt;</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web011" name="save_now" type="button">Save and continue</button><span id="save_for_now_web011"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web011]"><input id="remind_list[web011]" name="remind_list[web011]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web012">
+<div class="question_title"><strong class="question-heading">12. Berdasarkan kode dan gambar di bawah, penyebab video tidak tampil serta perbaikan yang tepat adalah ....<br/>&lt;video controls width="320"&gt;<br/>&nbsp;&nbsp;&lt;source src="profil.mp4" type="video/mp4"&gt;<br/>&lt;/video&gt;</strong></div>
+<div class="question_options">
+<input name="choice2[web012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web012-1" name="choice[web012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0121"/><p>Atribut controls membuat video diblokir; hapus atribut tersebut.</p></label>
+<input name="choice2[web012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web012-2" name="choice[web012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0122"/><p>Path pada src salah karena berkas berada di folder media; ubah menjadi src="media/profil.mp4".</p></label>
+<input name="choice2[web012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web012-3" name="choice[web012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0123"/><p>Nilai type harus audio/mp4; ubah atribut type.</p></label>
+<input name="choice2[web012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web012-4" name="choice[web012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0124"/><p>Elemen &lt;source&gt; tidak boleh berada di dalam &lt;video&gt;; pindahkan ke luar elemen.</p></label>
+<input name="choice2[web012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web012-5" name="choice[web012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0125"/><p>Lebar 320 piksel terlalu kecil; ubah menjadi width="640".</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web012" name="save_now" type="button">Save and continue</button><span id="save_for_now_web012"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web012]"><input id="remind_list[web012]" name="remind_list[web012]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web013">
+<div class="question_title"><strong class="question-heading">13. Berdasarkan diagram di bawah, komponen yang berinteraksi langsung dengan basis data dan komponen yang menyusun HTML hasil akhir berturut-turut adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[web013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web013-1" name="choice[web013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0131"/><p>Controller dan Model</p></label>
+<input name="choice2[web013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web013-2" name="choice[web013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0132"/><p>Model dan Controller</p></label>
+<input name="choice2[web013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web013-3" name="choice[web013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0133"/><p>Model dan View</p></label>
+<input name="choice2[web013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web013-4" name="choice[web013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0134"/><p>View dan Controller</p></label>
+<input name="choice2[web013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web013-5" name="choice[web013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0135"/><p>Controller dan View</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web013" name="save_now" type="button">Save and continue</button><span id="save_for_now_web013"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web013]"><input id="remind_list[web013]" name="remind_list[web013]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web014">
+<div class="question_title"><strong class="question-heading">14. Kode PHP prosedural di atas akan dialihkan ke arsitektur MVC pada sebuah framework. Pembagian tanggung jawab yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[web014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web014-1" name="choice[web014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0141"/><p>Model: tabel HTML; View: query SELECT; Controller: koneksi ke database.</p></label>
+<input name="choice2[web014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web014-2" name="choice[web014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0142"/><p>Model: menerima permintaan; View: query SELECT; Controller: tabel HTML.</p></label>
+<input name="choice2[web014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web014-3" name="choice[web014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0143"/><p>Model: tabel HTML dan query; View: koneksi database; Controller: tidak diperlukan.</p></label>
+<input name="choice2[web014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web014-4" name="choice[web014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0144"/><p>Model: menampilkan data; View: menerima permintaan dari browser; Controller: query SELECT.</p></label>
+<input name="choice2[web014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web014-5" name="choice[web014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0145"/><p>Model: query ke tabel siswa; Controller: menerima permintaan dan mengambil data dari Model; View: tabel HTML yang menampilkan data.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web014" name="save_now" type="button">Save and continue</button><span id="save_for_now_web014"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web014]"><input id="remind_list[web014]" name="remind_list[web014]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web015">
+<div class="question_title"><strong class="question-heading">15. Satu baris pada tabel perbandingan di bawah memuat pernyataan yang keliru. Aspek yang pernyataannya keliru adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[web015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web015-1" name="choice[web015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0151"/><p>Struktur berkas</p></label>
+<input name="choice2[web015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web015-2" name="choice[web015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0152"/><p>Pemisahan tampilan dan logika</p></label>
+<input name="choice2[web015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web015-3" name="choice[web015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0153"/><p>Routing</p></label>
+<input name="choice2[web015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web015-4" name="choice[web015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0154"/><p>Penggunaan kembali kode</p></label>
+<input name="choice2[web015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web015-5" name="choice[web015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0155"/><p>Fitur keamanan dasar</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web015" name="save_now" type="button">Save and continue</button><span id="save_for_now_web015"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web015]"><input id="remind_list[web015]" name="remind_list[web015]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web016">
+<div class="question_title"><strong class="question-heading">16. Urutan langkah yang benar untuk membuat dan menjalankan proyek Laravel yang menggunakan database adalah ....<br/>P. Memasang PHP dan Composer.<br/>Q. Menjalankan php artisan serve.<br/>R. Menjalankan composer create-project laravel/laravel toko.<br/>S. Mengisi DB_DATABASE, DB_USERNAME, dan DB_PASSWORD pada berkas .env.<br/>T. Menjalankan php artisan migrate.</strong></div>
+<div class="question_options">
+<input name="choice2[web016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web016-1" name="choice[web016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0161"/><p>P - S - R - T - Q</p></label>
+<input name="choice2[web016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web016-2" name="choice[web016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0162"/><p>R - P - S - T - Q</p></label>
+<input name="choice2[web016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web016-3" name="choice[web016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0163"/><p>P - R - S - Q - T</p></label>
+<input name="choice2[web016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web016-4" name="choice[web016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0164"/><p>P - R - S - T - Q</p></label>
+<input name="choice2[web016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web016-5" name="choice[web016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0165"/><p>P - R - T - S - Q</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web016" name="save_now" type="button">Save and continue</button><span id="save_for_now_web016"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web016]"><input id="remind_list[web016]" name="remind_list[web016]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web017">
+<div class="question_title"><strong class="question-heading">17. Perhatikan gambar struktur proyek Laravel di bawah! Pasangan nama direktori atau berkas dan fungsinya yang tepat adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[web017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web017-1" name="choice[web017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0171"/><p>vendor/ - menyimpan berkas view Blade.</p></label>
+<input name="choice2[web017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web017-2" name="choice[web017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0172"/><p>.env - menyimpan pengaturan lingkungan, misalnya koneksi database.</p></label>
+<input name="choice2[web017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web017-3" name="choice[web017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0173"/><p>database/migrations/ - menyimpan berkas controller.</p></label>
+<input name="choice2[web017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web017-4" name="choice[web017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0174"/><p>public/ - menyimpan kode model Eloquent.</p></label>
+<input name="choice2[web017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web017-5" name="choice[web017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0175"/><p>storage/ - menyimpan berkas definisi rute aplikasi.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web017" name="save_now" type="button">Save and continue</button><span id="save_for_now_web017"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web017]"><input id="remind_list[web017]" name="remind_list[web017]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web018">
+<div class="question_title"><strong class="question-heading">18. Berdasarkan gambar di bawah, penyebab galat dan perbaikan yang paling tepat adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[web018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web018-1" name="choice[web018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0181"/><p>Database bernama toko belum dibuat di server MySQL atau namanya tidak sama dengan DB_DATABASE; buat database tersebut, lalu jalankan ulang php artisan migrate.</p></label>
+<input name="choice2[web018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web018-2" name="choice[web018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0182"/><p>Composer belum terpasang; instal Composer lalu jalankan composer update.</p></label>
+<input name="choice2[web018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web018-3" name="choice[web018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0183"/><p>Berkas migration salah ditulis; hapus folder database/migrations.</p></label>
+<input name="choice2[web018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web018-4" name="choice[web018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0184"/><p>Versi PHP terlalu baru; turunkan PHP ke versi pertama yang tersedia.</p></label>
+<input name="choice2[web018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web018-5" name="choice[web018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0185"/><p>Folder vendor terhapus; jalankan php artisan serve untuk memulihkannya.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web018" name="save_now" type="button">Save and continue</button><span id="save_for_now_web018"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web018]"><input id="remind_list[web018]" name="remind_list[web018]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web019">
+<div class="question_title"><strong class="question-heading">19. Berdasarkan kode di bawah, hasil yang ditampilkan browser pada elemen h1 adalah ....<br/>// Controller<br/>return view("berita", [<br/>&nbsp;&nbsp;"judul" =&gt; "&lt;b&gt;Halo&lt;/b&gt;"<br/>]);<br/><br/>{{-- berita.blade.php --}}<br/>&lt;h1&gt;{{ $judul }}&lt;/h1&gt;</strong></div>
+<div class="question_options">
+<input name="choice2[web019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web019-1" name="choice[web019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0191"/><p>Teks Halo bercetak tebal.</p></label>
+<input name="choice2[web019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web019-2" name="choice[web019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0192"/><p>Pesan galat karena variabel $judul mengandung tag HTML.</p></label>
+<input name="choice2[web019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web019-3" name="choice[web019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0193"/><p>Halaman kosong karena Blade tidak boleh memuat tag HTML.</p></label>
+<input name="choice2[web019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web019-4" name="choice[web019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0194"/><p>Teks Halo tampil apa adanya sebagai teks karena Blade melakukan escape otomatis.</p></label>
+<input name="choice2[web019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web019-5" name="choice[web019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0195"/><p>Teks Halo bercetak miring.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web019" name="save_now" type="button">Save and continue</button><span id="save_for_now_web019"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web019]"><input id="remind_list[web019]" name="remind_list[web019]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web020">
+<div class="question_title"><strong class="question-heading">20. Berdasarkan kode di bawah, pernyataan yang paling tepat ketika view beranda ditampilkan adalah ....<br/>{{-- layouts/app.blade.php --}}<br/>&lt;body&gt;<br/>&nbsp;&nbsp;@include("partials.nav")<br/>&nbsp;&nbsp;&lt;main&gt;@yield("konten")&lt;/main&gt;<br/>&lt;/body&gt;<br/><br/>{{-- beranda.blade.php --}}<br/>@extends("layouts.app")<br/>@section("konten")<br/>&nbsp;&nbsp;&lt;h1&gt;Beranda&lt;/h1&gt;<br/>@endsection</strong></div>
+<div class="question_options">
+<input name="choice2[web020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web020-1" name="choice[web020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0201"/><p>Judul &lt;h1&gt;Beranda&lt;/h1&gt; menempati posisi @yield("konten") pada layout, dan navigasi dari partials.nav tampil di atasnya.</p></label>
+<input name="choice2[web020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web020-2" name="choice[web020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0202"/><p>Seluruh isi beranda.blade.php tampil tanpa layout karena @extends bersifat opsional.</p></label>
+<input name="choice2[web020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web020-3" name="choice[web020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0203"/><p>Navigasi partials.nav tidak tampil karena @include hanya berfungsi pada view anak.</p></label>
+<input name="choice2[web020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web020-4" name="choice[web020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0204"/><p>@yield("konten") menimbulkan galat karena nama section harus sama dengan nama berkas view.</p></label>
+<input name="choice2[web020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web020-5" name="choice[web020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0205"/><p>@extends("layouts.app") menggandakan isi layout ke dalam @section sehingga &lt;h1&gt; tampil dua kali.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web020" name="save_now" type="button">Save and continue</button><span id="save_for_now_web020"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web020]"><input id="remind_list[web020]" name="remind_list[web020]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web021">
+<div class="question_title"><strong class="question-heading">21. Berdasarkan kode di bawah, hasil yang tampil dan alasannya adalah ....<br/>{{-- partials/kartu.blade.php --}}<br/>&lt;div class="kartu"&gt;{{ $judul }}&lt;/div&gt;<br/><br/>{{-- beranda.blade.php --}}<br/>@include("partials.kartu", ["judul" =&gt; "Promo"])</strong></div>
+<div class="question_options">
+<input name="choice2[web021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web021-1" name="choice[web021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0211"/><p>Galat variabel $judul tidak terdefinisi karena @include tidak dapat membawa data.</p></label>
+<input name="choice2[web021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web021-2" name="choice[web021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0212"/><p>Tampil "Promo" karena @include dapat mengirim data ke view parsial melalui argumen kedua.</p></label>
+<input name="choice2[web021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web021-3" name="choice[web021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0213"/><p>Tampil teks {{ $judul }} apa adanya karena view parsial tidak diproses oleh Blade.</p></label>
+<input name="choice2[web021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web021-4" name="choice[web021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0214"/><p>Tampil kosong karena data baru terkirim bila memakai @extends.</p></label>
+<input name="choice2[web021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web021-5" name="choice[web021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0215"/><p>Tampil "Promo" hanya bila $judul dideklarasikan pada berkas route.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web021" name="save_now" type="button">Save and continue</button><span id="save_for_now_web021"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web021]"><input id="remind_list[web021]" name="remind_list[web021]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web022">
+<div class="question_title"><strong class="question-heading">22. Perhatikan potongan berkas migration di bawah! Selain kolom judul dan stok, kolom yang otomatis dibuat oleh $table-&gt;id() dan $table-&gt;timestamps() adalah ....<br/>Schema::create("buku", function (Blueprint $table) {<br/>&nbsp;&nbsp;$table-&gt;id();<br/>&nbsp;&nbsp;$table-&gt;string("judul");<br/>&nbsp;&nbsp;$table-&gt;integer("stok")-&gt;default(0);<br/>&nbsp;&nbsp;$table-&gt;timestamps();<br/>});</strong></div>
+<div class="question_options">
+<input name="choice2[web022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web022-1" name="choice[web022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0221"/><p>id bertipe teks, created_at, dan deleted_at</p></label>
+<input name="choice2[web022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web022-2" name="choice[web022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0222"/><p>uuid, created_at, dan updated_at</p></label>
+<input name="choice2[web022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web022-3" name="choice[web022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0223"/><p>id dan satu kolom timestamp</p></label>
+<input name="choice2[web022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web022-4" name="choice[web022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0224"/><p>id, deleted_at, dan updated_at</p></label>
+<input name="choice2[web022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web022-5" name="choice[web022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0225"/><p>id (primary key auto increment), created_at, dan updated_at</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web022" name="save_now" type="button">Save and continue</button><span id="save_for_now_web022"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web022]"><input id="remind_list[web022]" name="remind_list[web022]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web023">
+<div class="question_title"><strong class="question-heading">23. Seorang murid membuat tabel buku melalui migration, lalu membuat model Buku. Saat memanggil Buku::all(), halaman menampilkan galat seperti pada gambar. Langkah perbaikan yang paling tepat pada model Buku adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[web023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web023-1" name="choice[web023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0231"/><p>Menambahkan protected $primaryKey = "buku";</p></label>
+<input name="choice2[web023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web023-2" name="choice[web023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0232"/><p>Menambahkan protected $table = "buku";</p></label>
+<input name="choice2[web023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web023-3" name="choice[web023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0233"/><p>Menambahkan public $timestamps = false;</p></label>
+<input name="choice2[web023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web023-4" name="choice[web023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0234"/><p>Menambahkan protected $fillable = ["buku"];</p></label>
+<input name="choice2[web023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web023-5" name="choice[web023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0235"/><p>Menambahkan protected $connection = "buku";</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web023" name="save_now" type="button">Save and continue</button><span id="save_for_now_web023"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web023]"><input id="remind_list[web023]" name="remind_list[web023]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web024">
+<div class="question_title"><strong class="question-heading">24. Potongan kode di bawah ditulis pada migration tabel produk. Fungsi kode tersebut adalah ....<br/>$table-&gt;foreignId("kategori_id")<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&gt;constrained("kategori")<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&gt;cascadeOnDelete();</strong></div>
+<div class="question_options">
+<input name="choice2[web024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web024-1" name="choice[web024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0241"/><p>Membuat tabel kategori baru beserta kolom kategori_id.</p></label>
+<input name="choice2[web024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web024-2" name="choice[web024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0242"/><p>Membuat kolom kategori_id bertipe teks yang boleh berisi nilai apa pun.</p></label>
+<input name="choice2[web024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web024-3" name="choice[web024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0243"/><p>Membuat kolom kategori_id sebagai foreign key ke tabel kategori, dan baris produk ikut terhapus saat kategori terkait dihapus.</p></label>
+<input name="choice2[web024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web024-4" name="choice[web024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0244"/><p>Membuat foreign key yang menolak penghapusan kategori selama masih memiliki produk.</p></label>
+<input name="choice2[web024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web024-5" name="choice[web024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0245"/><p>Membuat kolom kategori_id dan mengisinya otomatis dengan nama kategori.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web024" name="save_now" type="button">Save and continue</button><span id="save_for_now_web024"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web024]"><input id="remind_list[web024]" name="remind_list[web024]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web025">
+<div class="question_title"><strong class="question-heading">25. Perhatikan diagram relasi tabel di bawah! Jenis relasi antara tabel kategori dan produk serta penulisannya pada model Kategori yang tepat adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[web025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web025-1" name="choice[web025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0251"/><p>Many-to-many; model Kategori memakai belongsToMany(Produk::class).</p></label>
+<input name="choice2[web025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web025-2" name="choice[web025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0252"/><p>One-to-many; model Kategori memakai belongsTo(Produk::class).</p></label>
+<input name="choice2[web025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web025-3" name="choice[web025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0253"/><p>One-to-many; model Kategori memakai hasMany(Produk::class).</p></label>
+<input name="choice2[web025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web025-4" name="choice[web025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0254"/><p>One-to-one; model Kategori memakai hasOne(Produk::class).</p></label>
+<input name="choice2[web025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web025-5" name="choice[web025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0255"/><p>One-to-many; model Produk memakai hasMany(Kategori::class).</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web025" name="save_now" type="button">Save and continue</button><span id="save_for_now_web025"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web025]"><input id="remind_list[web025]" name="remind_list[web025]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web026">
+<div class="question_title"><strong class="question-heading">26. Agar relasi belongsToMany pada bacaan di bawah bekerja tanpa pengaturan nama tabel tambahan, tabel penghubung (pivot) yang sesuai konvensi Laravel adalah ....<br/>Di sebuah sekolah, seorang siswa dapat mengikuti banyak kegiatan ekstrakurikuler, dan setiap ekstrakurikuler diikuti oleh banyak siswa. Pengembang membuat model Siswa dan Ekskul, lalu menghubungkannya dengan belongsToMany.</strong></div>
+<div class="question_options">
+<input name="choice2[web026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web026-1" name="choice[web026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0261"/><p>Tabel siswa_ekskul dengan kolom siswa dan ekskul</p></label>
+<input name="choice2[web026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web026-2" name="choice[web026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0262"/><p>Tabel ekskuls_siswas dengan kolom ekskuls_id dan siswas_id</p></label>
+<input name="choice2[web026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web026-3" name="choice[web026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0263"/><p>Tabel ekskul dengan tambahan kolom siswa_id</p></label>
+<input name="choice2[web026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web026-4" name="choice[web026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0264"/><p>Tabel ekskul_siswa dengan kolom ekskul_id dan siswa_id</p></label>
+<input name="choice2[web026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web026-5" name="choice[web026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0265"/><p>Tabel siswa_ekskul dengan kolom siswa_id dan ekskul_id</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web026" name="save_now" type="button">Save and continue</button><span id="save_for_now_web026"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web026]"><input id="remind_list[web026]" name="remind_list[web026]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web027">
+<div class="question_title"><strong class="question-heading">27. Setelah kode di bawah dijalankan, ekstrakurikuler yang diikuti Andi adalah ....<br/>Siswa bernama Andi saat ini mengikuti ekstrakurikuler dengan id 1, 2, dan 3 (relasi many-to-many antara model Siswa dan Ekskul).<br/>$andi-&gt;ekskul()-&gt;sync([1, 2, 5]);</strong></div>
+<div class="question_options">
+<input name="choice2[web027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web027-1" name="choice[web027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0271"/><p>Id 1, 2, 3, dan 5; sync hanya menambahkan id yang belum ada.</p></label>
+<input name="choice2[web027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web027-2" name="choice[web027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0272"/><p>Id 5 saja; sync mengganti seluruh relasi dengan satu id terakhir.</p></label>
+<input name="choice2[web027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web027-3" name="choice[web027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0273"/><p>Id 3 saja; sync mempertahankan relasi lama dan mengabaikan id baru.</p></label>
+<input name="choice2[web027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web027-4" name="choice[web027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0274"/><p>Id 1, 2, dan 3; id 5 ditolak karena tidak ada pada relasi sebelumnya.</p></label>
+<input name="choice2[web027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web027-5" name="choice[web027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0275"/><p>Id 1, 2, dan 5; relasi dengan id 3 dilepas dan id 5 ditambahkan.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web027" name="save_now" type="button">Save and continue</button><span id="save_for_now_web027"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web027]"><input id="remind_list[web027]" name="remind_list[web027]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web028">
+<div class="question_title"><strong class="question-heading">28. Berdasarkan hasil php artisan route:list di bawah, method pada BukuController yang dijalankan ketika form tambah data dikirim dengan HTTP POST ke /buku adalah ....</strong></div>
+<div class="question_options">
+<input name="choice2[web028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web028-1" name="choice[web028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0281"/><p>store</p></label>
+<input name="choice2[web028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web028-2" name="choice[web028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0282"/><p>create</p></label>
+<input name="choice2[web028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web028-3" name="choice[web028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0283"/><p>update</p></label>
+<input name="choice2[web028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web028-4" name="choice[web028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0284"/><p>index</p></label>
+<input name="choice2[web028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web028-5" name="choice[web028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0285"/><p>destroy</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web028" name="save_now" type="button">Save and continue</button><span id="save_for_now_web028"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web028]"><input id="remind_list[web028]" name="remind_list[web028]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web029">
+<div class="question_title"><strong class="question-heading">29. Form edit di bawah mengirim data ke rute pembaruan buku, tetapi muncul galat seperti pada gambar. Perbaikan yang paling tepat pada kode form adalah ....<br/>&lt;form action="{{ route("buku.update", $buku-&gt;id) }}" method="POST"&gt;<br/>&nbsp;&nbsp;@csrf<br/>&nbsp;&nbsp;&lt;input name="judul" value="{{ $buku-&gt;judul }}"&gt;<br/>&nbsp;&nbsp;&lt;button&gt;Simpan&lt;/button&gt;<br/>&lt;/form&gt;</strong></div>
+<div class="question_options">
+<input name="choice2[web029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web029-1" name="choice[web029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0291"/><p>Mengubah atribut method pada form menjadi "PUT".</p></label>
+<input name="choice2[web029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web029-2" name="choice[web029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0292"/><p>Menghapus @csrf dari form.</p></label>
+<input name="choice2[web029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web029-3" name="choice[web029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0293"/><p>Mengganti route("buku.update", $buku-&gt;id) dengan route("buku.store").</p></label>
+<input name="choice2[web029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web029-4" name="choice[web029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0294"/><p>Menambahkan atribut enctype="multipart/form-data" pada form.</p></label>
+<input name="choice2[web029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web029-5" name="choice[web029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0295"/><p>Menambahkan @method("PUT") di dalam form.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web029" name="save_now" type="button">Save and continue</button><span id="save_for_now_web029"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web029]"><input id="remind_list[web029]" name="remind_list[web029]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web030">
+<div class="question_title"><strong class="question-heading">30. Berdasarkan kode di bawah, pernyataan yang paling tepat adalah ....<br/>Route::get("/buku/{buku}", [BukuController::class, "show"]);<br/><br/>public function show(Buku $buku)<br/>{<br/>&nbsp;&nbsp;&nbsp;&nbsp;return view("buku.show", compact("buku"));<br/>}</strong></div>
+<div class="question_options">
+<input name="choice2[web030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web030-1" name="choice[web030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0301"/><p>Laravel otomatis mengambil data Buku berdasarkan nilai {buku} pada URL, dan menampilkan halaman 404 bila data tidak ditemukan.</p></label>
+<input name="choice2[web030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web030-2" name="choice[web030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0302"/><p>Variabel $buku selalu berisi angka id sehingga harus dicari manual dengan Buku::find($buku).</p></label>
+<input name="choice2[web030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web030-3" name="choice[web030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0303"/><p>Rute ini hanya dapat diakses melalui HTTP POST karena membawa parameter.</p></label>
+<input name="choice2[web030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web030-4" name="choice[web030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0304"/><p>Galat terjadi karena nama parameter rute harus {id} agar cocok dengan method show.</p></label>
+<input name="choice2[web030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web030-5" name="choice[web030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="web0305"/><p>Method show otomatis mengubah data buku yang sedang ditampilkan.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web030" name="save_now" type="button">Save and continue</button><span id="save_for_now_web030"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web030]"><input id="remind_list[web030]" name="remind_list[web030]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web031">
+<div class="question_title"><strong class="question-heading">31. Pilihlah semua pernyataan yang benar tentang cara kerja situs web!</strong></div>
+<div class="question_options">
+<input name="choice2[web031][1]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web031-1" name="choice[web031][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0311"/><p>Nama domain memudahkan manusia mengingat alamat server yang sebenarnya berupa alamat IP.</p></label>
+<input name="choice2[web031][2]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web031-2" name="choice[web031][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0312"/><p>Situs web statis maupun dinamis sama-sama selalu membutuhkan basis data.</p></label>
+<input name="choice2[web031][3]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web031-3" name="choice[web031][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0313"/><p>HTTP adalah protokol yang mengatur komunikasi antara client dan server pada web.</p></label>
+<input name="choice2[web031][4]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web031-4" name="choice[web031][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0314"/><p>Web server bertugas mengubah kode HTML menjadi tampilan visual di layar pengguna.</p></label>
+<input name="choice2[web031][5]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web031-5" name="choice[web031][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0315"/><p>Hosting adalah layanan penyewaan ruang pada server agar berkas situs dapat diakses melalui internet.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web031" name="save_now" type="button">Save and continue</button><span id="save_for_now_web031"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web031]"><input id="remind_list[web031]" name="remind_list[web031]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web032">
+<div class="question_title"><strong class="question-heading">32. Berdasarkan bacaan di bawah, pilihlah semua klasifikasi yang tepat untuk situs web tersebut!<br/>Dinda mengamati sebuah situs web. Di situs tersebut pengunjung dapat membuat akun, mengunggah foto dan video, memberi komentar, serta mengikuti akun pengguna lain. Beranda setiap pengguna menampilkan konten yang berbeda sesuai akun yang diikutinya.</strong></div>
+<div class="question_options">
+<input name="choice2[web032][1]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web032-1" name="choice[web032][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0321"/><p>Termasuk situs media sosial berdasarkan fungsinya.</p></label>
+<input name="choice2[web032][2]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web032-2" name="choice[web032][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0322"/><p>Termasuk situs dinamis berdasarkan sifatnya.</p></label>
+<input name="choice2[web032][3]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web032-3" name="choice[web032][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0323"/><p>Termasuk situs statis karena tata letak halamannya tetap.</p></label>
+<input name="choice2[web032][4]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web032-4" name="choice[web032][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0324"/><p>Termasuk situs company profile karena memperkenalkan sebuah lembaga.</p></label>
+<input name="choice2[web032][5]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web032-5" name="choice[web032][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0325"/><p>Isi halamannya dihasilkan dari data pada basis data sehingga dapat berbeda pada setiap pengguna.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web032" name="save_now" type="button">Save and continue</button><span id="save_for_now_web032"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web032]"><input id="remind_list[web032]" name="remind_list[web032]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web033">
+<div class="question_title"><strong class="question-heading">33. Pilihlah semua pasangan elemen HTML dan fungsinya yang tepat!</strong></div>
+<div class="question_options">
+<input name="choice2[web033][1]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web033-1" name="choice[web033][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0331"/><p>&lt;a href="..."&gt; - membuat tautan ke halaman atau sumber lain.</p></label>
+<input name="choice2[web033][2]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web033-2" name="choice[web033][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0332"/><p>&lt;ul&gt; - membuat daftar berurutan yang bernomor.</p></label>
+<input name="choice2[web033][3]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web033-3" name="choice[web033][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0333"/><p>&lt;tr&gt; - mendefinisikan satu baris pada tabel.</p></label>
+<input name="choice2[web033][4]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web033-4" name="choice[web033][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0334"/><p>&lt;form&gt; - mengelompokkan kontrol isian yang datanya dikirim ke server.</p></label>
+<input name="choice2[web033][5]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web033-5" name="choice[web033][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0335"/><p>&lt;br&gt; - membuat paragraf baru dengan jarak antarparagraf.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web033" name="save_now" type="button">Save and continue</button><span id="save_for_now_web033"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web033]"><input id="remind_list[web033]" name="remind_list[web033]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web034">
+<div class="question_title"><strong class="question-heading">34. Perhatikan kode di bawah! Pilihlah semua pernyataan yang benar mengenai kode tersebut!<br/>&lt;audio controls loop&gt;<br/>&nbsp;&nbsp;&lt;source src="lagu.mp3" type="audio/mpeg"&gt;<br/>&nbsp;&nbsp;&lt;source src="lagu.ogg" type="audio/ogg"&gt;<br/>&nbsp;&nbsp;Browser tidak mendukung audio.<br/>&lt;/audio&gt;</strong></div>
+<div class="question_options">
+<input name="choice2[web034][1]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web034-1" name="choice[web034][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0341"/><p>Atribut controls menampilkan pemutar audio lengkap dengan tombol kendali.</p></label>
+<input name="choice2[web034][2]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web034-2" name="choice[web034][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0342"/><p>Atribut loop membuat audio diputar ulang dari awal setelah selesai.</p></label>
+<input name="choice2[web034][3]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web034-3" name="choice[web034][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0343"/><p>Browser memutar berkas mp3 dan ogg secara bersamaan.</p></label>
+<input name="choice2[web034][4]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web034-4" name="choice[web034][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0344"/><p>Browser memilih format pertama yang didukungnya, sedangkan teks cadangan hanya tampil bila tidak ada format yang didukung.</p></label>
+<input name="choice2[web034][5]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web034-5" name="choice[web034][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0345"/><p>Audio langsung diputar saat halaman dimuat karena adanya elemen &lt;source&gt;.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web034" name="save_now" type="button">Save and continue</button><span id="save_for_now_web034"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web034]"><input id="remind_list[web034]" name="remind_list[web034]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web035">
+<div class="question_title"><strong class="question-heading">35. Pilihlah semua pernyataan yang benar tentang keunggulan framework web dibandingkan pemrograman prosedural murni!</strong></div>
+<div class="question_options">
+<input name="choice2[web035][1]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web035-1" name="choice[web035][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0351"/><p>Framework menyediakan struktur proyek dan konvensi yang seragam sehingga kerja tim lebih mudah.</p></label>
+<input name="choice2[web035][2]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web035-2" name="choice[web035][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0352"/><p>Framework menyediakan fitur bawaan seperti routing, ORM, validasi, dan proteksi keamanan dasar.</p></label>
+<input name="choice2[web035][3]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web035-3" name="choice[web035][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0353"/><p>Dengan framework, pengembang tidak perlu lagi menguasai bahasa pemrograman yang digunakan.</p></label>
+<input name="choice2[web035][4]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web035-4" name="choice[web035][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0354"/><p>Arsitektur MVC memisahkan data, tampilan, dan alur logika sehingga kode lebih mudah dipelihara.</p></label>
+<input name="choice2[web035][5]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web035-5" name="choice[web035][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0355"/><p>Aplikasi berbasis framework selalu berjalan lebih cepat daripada PHP prosedural dalam semua kondisi.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web035" name="save_now" type="button">Save and continue</button><span id="save_for_now_web035"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web035]"><input id="remind_list[web035]" name="remind_list[web035]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web036">
+<div class="question_title"><strong class="question-heading">36. Pilihlah semua komponen yang dibutuhkan untuk menjalankan proyek Laravel pada komputer lokal!</strong></div>
+<div class="question_options">
+<input name="choice2[web036][1]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web036-1" name="choice[web036][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0361"/><p>Kompiler Java (JDK)</p></label>
+<input name="choice2[web036][2]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web036-2" name="choice[web036][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0362"/><p>PHP beserta ekstensi yang dibutuhkan</p></label>
+<input name="choice2[web036][3]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web036-3" name="choice[web036][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0363"/><p>Composer sebagai pengelola dependensi</p></label>
+<input name="choice2[web036][4]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web036-4" name="choice[web036][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0364"/><p>Sistem basis data seperti MySQL/MariaDB atau SQLite</p></label>
+<input name="choice2[web036][5]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web036-5" name="choice[web036][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0365"/><p>Unity Engine</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web036" name="save_now" type="button">Save and continue</button><span id="save_for_now_web036"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web036]"><input id="remind_list[web036]" name="remind_list[web036]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web037">
+<div class="question_title"><strong class="question-heading">37. Perhatikan potongan view Blade di bawah! Pilihlah semua pernyataan yang benar!<br/>@forelse ($produk as $p)<br/>&nbsp;&nbsp;&lt;li&gt;{{ $loop-&gt;iteration }}. {{ $p-&gt;nama }}&lt;/li&gt;<br/>@empty<br/>&nbsp;&nbsp;&lt;li&gt;Belum ada produk&lt;/li&gt;<br/>@endforelse</strong></div>
+<div class="question_options">
+<input name="choice2[web037][1]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web037-1" name="choice[web037][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0371"/><p>$loop-&gt;iteration menghasilkan nomor urut perulangan yang dimulai dari 1.</p></label>
+<input name="choice2[web037][2]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web037-2" name="choice[web037][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0372"/><p>Bagian @empty tampil apabila $produk tidak berisi data.</p></label>
+<input name="choice2[web037][3]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web037-3" name="choice[web037][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0373"/><p>{{ $p-&gt;nama }} mencetak nama produk tanpa melakukan escape HTML.</p></label>
+<input name="choice2[web037][4]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web037-4" name="choice[web037][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0374"/><p>Teks "Belum ada produk" tetap tampil di akhir daftar meskipun $produk berisi data.</p></label>
+<input name="choice2[web037][5]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web037-5" name="choice[web037][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0375"/><p>Pada perulangan yang sama, $loop-&gt;index dimulai dari 0 sehingga selisih satu angka dengan $loop-&gt;iteration.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web037" name="save_now" type="button">Save and continue</button><span id="save_for_now_web037"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web037]"><input id="remind_list[web037]" name="remind_list[web037]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web038">
+<div class="question_title"><strong class="question-heading">38. Pilihlah semua pernyataan yang benar tentang migration dan model Eloquent!</strong></div>
+<div class="question_options">
+<input name="choice2[web038][1]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web038-1" name="choice[web038][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0381"/><p>php artisan migrate menghapus seluruh data lalu membuat ulang tabel setiap kali dijalankan.</p></label>
+<input name="choice2[web038][2]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web038-2" name="choice[web038][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0382"/><p>php artisan migrate:rollback membatalkan batch migration yang terakhir dijalankan.</p></label>
+<input name="choice2[web038][3]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web038-3" name="choice[web038][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0383"/><p>$fillable pada model menentukan kolom yang boleh diisi melalui mass assignment.</p></label>
+<input name="choice2[web038][4]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web038-4" name="choice[web038][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0384"/><p>Eloquent ORM mengharuskan penulisan query SQL mentah untuk setiap operasi data.</p></label>
+<input name="choice2[web038][5]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web038-5" name="choice[web038][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0385"/><p>Migration membuat perubahan struktur basis data tercatat dan dapat dibagikan melalui version control.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web038" name="save_now" type="button">Save and continue</button><span id="save_for_now_web038"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web038]"><input id="remind_list[web038]" name="remind_list[web038]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web039">
+<div class="question_title"><strong class="question-heading">39. Perhatikan kode relasi di bawah! Pilihlah semua pernyataan yang benar!<br/>// Model Penulis<br/>public function buku()<br/>{<br/>&nbsp;&nbsp;&nbsp;&nbsp;return $this-&gt;hasMany(Buku::class);<br/>}<br/><br/>// Model Buku<br/>public function penulis()<br/>{<br/>&nbsp;&nbsp;&nbsp;&nbsp;return $this-&gt;belongsTo(Penulis::class);<br/>}</strong></div>
+<div class="question_options">
+<input name="choice2[web039][1]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web039-1" name="choice[web039][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0391"/><p>Tabel buku diasumsikan memiliki kolom penulis_id sebagai foreign key.</p></label>
+<input name="choice2[web039][2]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web039-2" name="choice[web039][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0392"/><p>$penulis-&gt;buku mengembalikan kumpulan (collection) buku milik penulis tersebut.</p></label>
+<input name="choice2[web039][3]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web039-3" name="choice[web039][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0393"/><p>$buku-&gt;penulis mengembalikan collection berisi banyak penulis.</p></label>
+<input name="choice2[web039][4]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web039-4" name="choice[web039][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0394"/><p>Kolom buku_id harus ditambahkan pada tabel penulis agar relasi berfungsi.</p></label>
+<input name="choice2[web039][5]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web039-5" name="choice[web039][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0395"/><p>Sebuah buku hanya terhubung ke satu penulis, sedangkan seorang penulis dapat memiliki banyak buku.</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web039" name="save_now" type="button">Save and continue</button><span id="save_for_now_web039"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web039]"><input id="remind_list[web039]" name="remind_list[web039]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+<div class="main-question" id="question_div_web040">
+<div class="question_title"><strong class="question-heading">40. Pilihlah semua pasangan operasi CRUD dan perintah Eloquent yang tepat!</strong></div>
+<div class="question_options">
+<input name="choice2[web040][1]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web040-1" name="choice[web040][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0401"/><p>Create - Buku::create($data)</p></label>
+<input name="choice2[web040][2]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web040-2" name="choice[web040][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0402"/><p>Read - Buku::all()</p></label>
+<input name="choice2[web040][3]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web040-3" name="choice[web040][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0403"/><p>Delete - Buku::all()</p></label>
+<input name="choice2[web040][4]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-web040-4" name="choice[web040][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0404"/><p>Update - $buku-&gt;update($data)</p></label>
+<input name="choice2[web040][5]" type="hidden" value="0"/>
+<label class="radio checkbox-option"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-web040-5" name="choice[web040][]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="checkbox" value="web0405"/><p>Read - $buku-&gt;delete()</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="web040" name="save_now" type="button">Save and continue</button><span id="save_for_now_web040"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[web040]"><input id="remind_list[web040]" name="remind_list[web040]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+</form>
+</div>
+<script>
+(function(){
+  var TIMER_SECONDS = 3600;
+  function pad(n){return String(n).padStart(2,"0");}
+  function format(s){s=Math.max(0,Math.floor(s));return pad(Math.floor(s/3600))+":"+pad(Math.floor((s%3600)/60))+":"+pad(s%60);}
+  function update(){var t=format(TIMER_SECONDS);document.getElementById("exercise_clock_warning").textContent=t;document.getElementById("ppp-floating-clock-time").textContent=t;}
+  update(); setInterval(function(){ if(TIMER_SECONDS>0){TIMER_SECONDS--; update();} },1000);
+  var staticClock=document.getElementById("ppp-static-clock"), floating=document.getElementById("ppp-floating-clock");
+  function onScroll(){var r=staticClock.getBoundingClientRect(); if(r.bottom<0||r.top>window.innerHeight) floating.classList.add("is-visible"); else floating.classList.remove("is-visible");}
+  window.addEventListener("scroll",onScroll); window.addEventListener("resize",onScroll); onScroll();
+})();
+</script>
+<script>
+(function(){
+  function lockRadios(){
+    var radios = document.querySelectorAll('.question_options input[type="radio"], .question_options input[type="checkbox"]');
+    radios.forEach(function(radio){
+      var initial = radio.checked;
+      radio.setAttribute('data-locked-choice', 'true');
+      radio.setAttribute('aria-readonly', 'true');
+      radio.setAttribute('tabindex', '-1');
+      radio.addEventListener('click', function(ev){ ev.preventDefault(); radio.checked = initial; return false; }, true);
+      radio.addEventListener('change', function(){ radio.checked = initial; }, true);
+      radio.addEventListener('keydown', function(ev){ ev.preventDefault(); return false; }, true);
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', lockRadios);
+  } else {
+    lockRadios();
+  }
+})();
+</script><script>
+(function(){
+  function lockRadios(){
+    var radios = document.querySelectorAll('.question_options input[type="radio"], .question_options input[type="checkbox"]');
+    radios.forEach(function(radio){
+      var initial = radio.checked;
+      radio.defaultChecked = initial;
+      radio.setAttribute('data-locked-choice', 'true');
+      radio.setAttribute('aria-readonly', 'true');
+      radio.setAttribute('tabindex', '-1');
+      radio.onclick = function(){ return false; };
+      radio.onkeydown = function(){ return false; };
+      radio.addEventListener('click', function(ev){ ev.preventDefault(); radio.checked = initial; return false; }, true);
+      radio.addEventListener('change', function(){ radio.checked = initial; }, true);
+      radio.addEventListener('keydown', function(ev){ ev.preventDefault(); return false; }, true);
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', lockRadios);
+  } else {
+    lockRadios();
+  }
+})();
+</script></body>
+</html>
+```[cite: 1, 2]
