@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SMK Informatika Utama - ASAS_KODING_XI</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Open Sans",Arial,sans-serif;font-size:14px;line-height:1.42857143;color:#333;background:#fff}
+#cm-header{background:#fff}
+#cm-header .container{width:1170px;max-width:calc(100% - 30px);margin:auto;padding:0 15px}
+#cm-header>.container{min-height:108px;padding-top:9px}
+#header-logo{max-height:92px;max-width:100%}
+.navbar{min-height:50px;background:#337ab7;margin:0;border:0}
+.navbar .container{display:flex;justify-content:space-between;align-items:center}
+.navbar ul{list-style:none;margin:0;padding:0;display:flex}
+.navbar a{display:block;color:#fff;text-decoration:none;padding:15px;line-height:20px}
+.navbar .active a,.navbar a:hover{background:#2c5b8e}
+.avatar-user img{width:36px;height:36px;border-radius:50%;background:#fff;vertical-align:middle}
+.page-wrap{width:calc(100% - 212px);max-width:1140px;margin:0 auto;padding:20px 0 58px}
+.breadcrumb{padding:8px 15px;margin:0 0 21px;list-style:none;background:#f5f5f5;border-radius:4px;min-height:36px;line-height:20px;color:#777}
+.breadcrumb li{display:inline-block}
+.breadcrumb li+li:before{content:"/\00a0";padding:0 5px;color:#ccc}
+.breadcrumb a{color:#337ab7;text-decoration:none}
+.breadcrumb img{width:16px;height:16px;vertical-align:text-bottom;margin-right:3px}
+#ppp-static-clock{display:block;width:100%;margin:0 0 12px 0;padding:7px 10px 8px;border:1px solid #ddd;border-radius:4px;background:#fff;color:#337ab7;text-align:center;font-size:21px;line-height:1.25;font-weight:700}
+#exercise_clock_warning,#ppp-floating-clock-time{display:inline-block;color:#337ab7;font-weight:700}
+.ppp-clock-icon-wrap{display:inline-flex;align-items:center;justify-content:center;margin:0 4px;vertical-align:-3px;width:21px;height:21px}
+.ppp-clock-svg{display:block;width:21px;height:21px}
+#ppp-floating-clock{position:fixed;top:8px;left:50%;transform:translateX(-50%);z-index:999999;display:none;color:#337ab7;font-size:21px;line-height:1.1;font-weight:700;pointer-events:none;text-shadow:0 1px 0 rgba(255,255,255,.85)}
+#ppp-floating-clock.is-visible{display:inline-flex}
+#ppp-floating-clock .ppp-floating-label{display:none}
+.main-question{background:#fff;border:1px solid #ddd;border-radius:4px;margin:0 0 36px 0;padding:24px 20px 35px;box-shadow:0 1px 1px rgba(0,0,0,.025)}
+.question_title,.question_title strong{margin:0 0 15px;color:#555;font-size:21px;line-height:1.28;font-weight:700}
+.question_description{margin:0 0 20px;color:#4f6170;font-size:14px;line-height:1.45;font-weight:400}
+.question-image{display:block;max-width:100%;height:auto;margin:10px 0}
+.question_options{margin:26px 0 0;color:#2f3a43;font-size:14px}
+.question_options>input[type="hidden"]{display:none}
+label.radio{display:block;position:relative;min-height:20px;margin:0 0 14px 40px;padding:0 0 0 25px;color:#26333f;font-size:14px;line-height:1.43;font-weight:400;cursor:default}
+label.radio input[type="radio"]{position:absolute;left:0;top:2px;margin:0;width:13px;height:13px;cursor:default}
+label.radio,label.radio *{pointer-events:none!important;cursor:default!important}
+label.radio p{margin:0;padding:0;color:#26333f;line-height:1.43;font-weight:400}
+.form-actions{margin:20px 0 0;padding:10px 0 0;border-top:1px solid #ddd}
+.exercise_save_now_button{display:block;margin-left:25px;margin-top:8px}
+.btn{display:inline-block;margin-bottom:0;font-weight:normal;text-align:center;vertical-align:middle;cursor:pointer;background-image:none;border:1px solid transparent;white-space:nowrap;padding:8px 12px;font-size:14px;line-height:1.42857143;border-radius:4px;text-decoration:none}
+.btn-info{color:#fff;background-color:#5bc0de;border-color:#46b8da}
+.checkbox{font-weight:700}
+@media(max-width:900px){.page-wrap{width:calc(100% - 32px);padding-top:14px}.question_title,.question_title strong{font-size:19px}label.radio{margin-left:26px}}
+</style>
+<link href="media/favicon.png" rel="icon" type="image/png"/><link href="media/favicon.png" rel="shortcut icon" type="image/png"/><style>
+/* Locked answer display: selected answers stay visible but cannot be changed from the page UI. */
+label.radio,
+label.radio * {
+  pointer-events: none !important;
+  cursor: default !important;
+}
+label.radio input[type="radio"] {
+  cursor: default !important;
+}
+</style><style>
+/* Answer key applied from Soal_dan_Kunci_Jawaban_ASAS_Koding_XI.docx; radios are locked visually and by events. */
+label.radio,
+label.radio * {
+  pointer-events: none !important;
+  cursor: default !important;
+}
+label.radio input[type="radio"] {
+  cursor: default !important;
+}
+</style></head>
+<body class="page_origin_">
+<header id="cm-header">
+<div class="container">
+<div class="logo"><a href="#"><img alt="SMK Informatika Utama" id="header-logo" src="media/header-logo.png" title="Edukasi"/></a></div>
+</div>
+<nav class="navbar navbar-default">
+<div class="container">
+<ul class="nav navbar-nav">
+<li class="homepage"><a href="#">Homepage</a></li>
+<li class="my-course active"><a href="#">Daftar Mata Kuliah Ku</a></li>
+</ul>
+<ul class="nav navbar-nav navbar-right">
+<li class="dropdown avatar-user"><a href="#"><img alt="User" class="img-circle" src="media/unknown.png"/></a></li>
+</ul>
+</div>
+</nav>
+</header>
+<div class="page-wrap">
+<ul class="breadcrumb"><li class="active"><a href="#"><img alt="ASASKODINGXI" src="media/home.png"/> ASASKODINGXI</a></li><li class="active"><a href="#">Latihan</a></li><li class="active">ASAS_KODING_XI</li></ul>
+<div aria-live="polite" class="count_down ppp-exercise-clock" id="ppp-static-clock">
+<span class="ppp-static-label">Remaining time to finish exercise</span>
+<span class="ppp-clock-icon-wrap"><svg aria-hidden="true" class="ppp-clock-svg" focusable="false" viewbox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="32" fill="#337ab7" r="30"></circle><circle cx="32" cy="32" fill="#ffffff" r="22"></circle><path d="M32 18v18H19" fill="none" stroke="#337ab7" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"></path></svg></span>
+<span id="exercise_clock_warning">01:00:00</span>
+</div>
+<div aria-hidden="true" aria-live="polite" id="ppp-floating-clock"><span class="ppp-floating-label">Remaining time to finish exercise</span><span id="ppp-floating-clock-time">01:00:00</span></div>
+<form action="#" autocomplete="off" id="exercise_form" method="post" name="frm_exercise">
+<input name="formSent" type="hidden" value="1"/>
+<input name="exerciseId" type="hidden" value="local"/>
+<input id="num_current_id" name="num" type="hidden" value="1"/>
+<input name="question_list" type="hidden" value="kod001,kod002,kod003,kod004,kod005,kod006,kod007,kod008,kod009,kod010,kod011,kod012,kod013,kod014,kod015,kod016,kod017,kod018,kod019,kod020,kod021,kod022,kod023,kod024,kod025,kod026,kod027,kod028,kod029,kod030,kod031,kod032,kod033,kod034,kod035,kod036,kod037,kod038,kod039,kod040"/>
+
+<div class="main-question" id="question_div_kod001">
+<div class="question_title"><strong class="question-heading">1. (QST_30704) Dalam pemrograman Python, fungsi utama dari sebuah variabel adalah sebagai tempat atau wadah untuk menyimpan data di dalam memori komputer, serta memiliki sifat fleksibel yang berarti...</strong></div>
+<div class="question_options">
+<input name="choice2[kod001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod001-1" name="choice[kod001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0011"/><p>Tipe data variabel harus dideklarasikan terlebih dahulu sebelum diisi nilai</p></label>
+<input name="choice2[kod001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod001-2" name="choice[kod001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0012"/><p>Tipe data tidak perlu dideklarasikan secara eksplisit saat membuat variabel</p></label>
+<input name="choice2[kod001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod001-3" name="choice[kod001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0013"/><p>Satu variabel hanya dapat menyimpan data berupa angka bulat sepanjang program</p></label>
+<input name="choice2[kod001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod001-4" name="choice[kod001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0014"/><p>Nilai di dalam variabel tidak dapat diubah setelah pertama kali dibuat</p></label>
+<input name="choice2[kod001]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod001-5" name="choice[kod001]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0015"/><p>Nama variabel wajib diawali dengan simbol dolar atau tanda pagar</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod001" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod001"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod001]"><input id="remind_list[kod001]" name="remind_list[kod001]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod002">
+<div class="question_title"><strong class="question-heading">2. (QST_30705) Berdasarkan aturan penulisan nama variabel dalam Python, penulisan nama variabel berikut ini yang tidak valid dan akan menyebabkan syntax error adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod002-1" name="choice[kod002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0021"/><p>_nama_siswa</p></label>
+<input name="choice2[kod002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod002-2" name="choice[kod002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0022"/><p>nilai1</p></label>
+<input name="choice2[kod002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod002-3" name="choice[kod002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0023"/><p>variabel_Ku</p></label>
+<input name="choice2[kod002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod002-4" name="choice[kod002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0024"/><p>while</p></label>
+<input name="choice2[kod002]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod002-5" name="choice[kod002]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0025"/><p>n2</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod002" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod002"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod002]"><input id="remind_list[kod002]" name="remind_list[kod002]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod003">
+<div class="question_title"><strong class="question-heading">3. (QST_30706) Dalam Python, aturan case-sensitif pada penamaan variabel bermakna bahwa...</strong></div>
+<div class="question_options">
+<input name="choice2[kod003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod003-1" name="choice[kod003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0031"/><p>Variabel variabel_Ku dan variabel_ku dianggap sebagai dua variabel yang berbeda</p></label>
+<input name="choice2[kod003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod003-2" name="choice[kod003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0032"/><p>Semua nama variabel wajib ditulis menggunakan huruf kecil seluruhnya</p></label>
+<input name="choice2[kod003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod003-3" name="choice[kod003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0033"/><p>Huruf kapital hanya boleh digunakan pada karakter terakhir nama variabel</p></label>
+<input name="choice2[kod003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod003-4" name="choice[kod003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0034"/><p>Variabel nama dan NAMA secara otomatis merujuk pada alamat memori yang sama</p></label>
+<input name="choice2[kod003]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod003-5" name="choice[kod003]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0035"/><p>Tanda garis bawah (_) hanya boleh digunakan jika variabel menggunakan huruf kapital</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod003" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod003"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod003]"><input id="remind_list[kod003]" name="remind_list[kod003]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod004">
+<div class="question_title"><strong class="question-heading">4. (QST_30707) Tipe data Boolean dalam Python hanya memiliki dua nilai logika absolut, dan aturan penulisannya yang benar adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod004-1" name="choice[kod004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0041"/><p>"True" dan "False" dengan diapit tanda petik ganda</p></label>
+<input name="choice2[kod004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod004-2" name="choice[kod004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0042"/><p>true dan false dengan huruf kecil seluruhnya</p></label>
+<input name="choice2[kod004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod004-3" name="choice[kod004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0043"/><p>True dan False dengan huruf pertama wajib kapital tanpa tanda petik</p></label>
+<input name="choice2[kod004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod004-4" name="choice[kod004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0044"/><p>TRUE dan FALSE dengan huruf kapital seluruhnya</p></label>
+<input name="choice2[kod004]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod004-5" name="choice[kod004]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0045"/><p>'True' dan 'False' dengan diapit tanda petik Tunggal</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod004" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod004"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod004]"><input id="remind_list[kod004]" name="remind_list[kod004]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod005">
+<div class="question_title"><strong class="question-heading">5. (QST_30708) Perhatikan potongan kode Python berikut:</strong></div>
+<div class="question_description"><img alt="Gambar soal 5" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/5.png"/></div>
+<div class="question_options">
+<input name="choice2[kod005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod005-1" name="choice[kod005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0051"/><p>SyntaxError: invalid syntax</p></label>
+<input name="choice2[kod005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod005-2" name="choice[kod005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0052"/><p>TypeError: 'str' object is not callable</p></label>
+<input name="choice2[kod005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod005-3" name="choice[kod005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0053"/><p>ValueError: empty variable</p></label>
+<input name="choice2[kod005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod005-4" name="choice[kod005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0054"/><p>IndentationError: unexpected indent</p></label>
+<input name="choice2[kod005]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod005-5" name="choice[kod005]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0055"/><p>NameError: name 'nama' is not defined</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod005" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod005"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod005]"><input id="remind_list[kod005]" name="remind_list[kod005]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod006">
+<div class="question_title"><strong class="question-heading">6. (QST_30709) Perhatikan potongan kode konversi tipe data berikut ini:</strong></div>
+<div class="question_description"><img alt="Gambar soal 6" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/6.png"/></div>
+<div class="question_options">
+<input name="choice2[kod006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod006-1" name="choice[kod006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0061"/><p>3</p></label>
+<input name="choice2[kod006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod006-2" name="choice[kod006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0062"/><p>3.3333333333333335</p></label>
+<input name="choice2[kod006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod006-3" name="choice[kod006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0063"/><p>"10/3"</p></label>
+<input name="choice2[kod006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod006-4" name="choice[kod006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0064"/><p>3.0</p></label>
+<input name="choice2[kod006]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod006-5" name="choice[kod006]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0065"/><p>1</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod006" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod006"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod006]"><input id="remind_list[kod006]" name="remind_list[kod006]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod007">
+<div class="question_title"><strong class="question-heading">7. (QST_30710) Seorang siswa menuliskan kode berikut untuk menghitung jumlah usia kakak dan adik:</strong></div>
+<div class="question_description"><img alt="Gambar soal 7" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/7.png"/></div>
+<div class="question_options">
+<input name="choice2[kod007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod007-1" name="choice[kod007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0071"/><p>Keduanya bertipe int, sehingga dapat langsung dijumlahkan menghasilkan 35</p></label>
+<input name="choice2[kod007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod007-2" name="choice[kod007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0072"/><p>usia_kakak bertipe float dan usia_adik bertipe char, sehingga harus diubah dengan str()</p></label>
+<input name="choice2[kod007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod007-3" name="choice[kod007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0073"/><p>Keduanya bertipe str, sehingga hasil penjumlahannya adalah "2015"</p></label>
+<input name="choice2[kod007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod007-4" name="choice[kod007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0074"/><p>usia_kakak bertipe int sedangkan usia_adik bertipe str, sehingga perlu konversi int(usia_adik) agar dapat dijumlahkan secara matematis</p></label>
+<input name="choice2[kod007]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod007-5" name="choice[kod007]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0075"/><p>usia_adik bertipe bool, sehingga harus dihapus terlebih dahulu menggunakan del(usia_adik)</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod007" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod007"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod007]"><input id="remind_list[kod007]" name="remind_list[kod007]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod008">
+<div class="question_title"><strong class="question-heading">8. (QST_30711) Alur kerja inti dari semua program komputer dalam menerima masukan pengguna hingga menghasilkan informasi disebut siklus...</strong></div>
+<div class="question_options">
+<input name="choice2[kod008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod008-1" name="choice[kod008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0081"/><p>Input – Proses – Output</p></label>
+<input name="choice2[kod008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod008-2" name="choice[kod008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0082"/><p>Variabel – Tipe Data – Kompilasi</p></label>
+<input name="choice2[kod008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod008-3" name="choice[kod008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0083"/><p>Deklarasi – Inisialisasi – Terminasi</p></label>
+<input name="choice2[kod008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod008-4" name="choice[kod008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0084"/><p>Koneksi – Query – Eksekusi</p></label>
+<input name="choice2[kod008]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod008-5" name="choice[kod008]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0085"/><p>Perulangan – Percabangan – Pencetakan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod008" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod008"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod008]"><input id="remind_list[kod008]" name="remind_list[kod008]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod009">
+<div class="question_title"><strong class="question-heading">9. (QST_30712) Pada Python versi 3, fungsi bawaan yang digunakan untuk mengambil masukan teks maupun angka dari keyboard pengguna (menggabungkan fungsi raw_input() dari Python 2) adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod009-1" name="choice[kod009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0091"/><p>print()</p></label>
+<input name="choice2[kod009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod009-2" name="choice[kod009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0092"/><p>scan()</p></label>
+<input name="choice2[kod009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod009-3" name="choice[kod009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0093"/><p>input()</p></label>
+<input name="choice2[kod009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod009-4" name="choice[kod009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0094"/><p>read()</p></label>
+<input name="choice2[kod009]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod009-5" name="choice[kod009]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0095"/><p>get()</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod009" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod009"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod009]"><input id="remind_list[kod009]" name="remind_list[kod009]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod010">
+<div class="question_title"><strong class="question-heading">10. (QST_30713) Pada metode penggabungan teks dan variabel cara lama menggunakan simbol persen (%), simbol penanda format yang digunakan secara berurutan untuk tipe data teks (string), bilangan bulat (integer), dan bilangan pecahan (float) adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod010-1" name="choice[kod010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0101"/><p>%t, %i, dan %p</p></label>
+<input name="choice2[kod010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod010-2" name="choice[kod010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0102"/><p>%c, %n, dan %d</p></label>
+<input name="choice2[kod010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod010-3" name="choice[kod010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0103"/><p>%s, %f, dan %d</p></label>
+<input name="choice2[kod010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod010-4" name="choice[kod010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0104"/><p>%str, %int, dan %flt</p></label>
+<input name="choice2[kod010]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod010-5" name="choice[kod010]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0105"/><p>%s, %d, dan %f</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod010" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod010"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod010]"><input id="remind_list[kod010]" name="remind_list[kod010]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod011">
+<div class="question_title"><strong class="question-heading">11. (QST_30714) Perhatikan potongan kode pemformatan output berikut:</strong></div>
+<div class="question_description"><img alt="Gambar soal 11" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/11.png"/></div>
+<div class="question_options">
+<input name="choice2[kod011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod011-1" name="choice[kod011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0111"/><p>Mengubah nilai variabel nama_mu dan nama_dia menjadi tipe data list</p></label>
+<input name="choice2[kod011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod011-2" name="choice[kod011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0112"/><p>Menjadi penanda posisi (placeholder) yang otomatis diganti sesuai urutan argumen di dalam .format()</p></label>
+<input name="choice2[kod011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod011-3" name="choice[kod011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0113"/><p>Menyembunyikan isi variabel agar tidak tercetak di layar konsol</p></label>
+<input name="choice2[kod011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod011-4" name="choice[kod011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0114"/><p>Menghapus spasi di antara kedua variabel saat dicetak</p></label>
+<input name="choice2[kod011]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod011-5" name="choice[kod011]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0115"/><p>Mengulang pencetakan teks sebanyak jumlah variabel yang dimasukkan</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod011" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod011"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod011]"><input id="remind_list[kod011]" name="remind_list[kod011]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod012">
+<div class="question_title"><strong class="question-heading">12. (QST_30715) Seorang siswa membuat program kalkulator sederhana di Python 3 sebagai berikut:</strong></div>
+<div class="question_description"><img alt="Gambar soal 12" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/12.png"/></div>
+<div class="question_options">
+<input name="choice2[kod012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod012-1" name="choice[kod012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0121"/><p>Operator + tidak berlaku di Python 3; seharusnya diganti dengan operator koma (,)</p></label>
+<input name="choice2[kod012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod012-2" name="choice[kod012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0122"/><p>Fungsi print() salah penulisan; seharusnya menggunakan print(f"{total}")</p></label>
+<input name="choice2[kod012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod012-3" name="choice[kod012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0123"/><p>Variabel total harus dideklarasikan sebagai float di awal baris sebelum input()</p></label>
+<input name="choice2[kod012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod012-4" name="choice[kod012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0124"/><p>Fungsi input() mengembalikan nilai bertipe string (str), sehingga perlu dikonversi menjadi int(input(...)) sebelum dijumlahkan</p></label>
+<input name="choice2[kod012]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod012-5" name="choice[kod012]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0125"/><p>Python 3 masih menggunakan raw_input(), sehingga input() hanya menggabungkan karakter</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod012" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod012"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod012]"><input id="remind_list[kod012]" name="remind_list[kod012]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod013">
+<div class="question_title"><strong class="question-heading">13. (QST_30716) Berikut ini yang tidak termasuk ke dalam enam jenis operator dalam pemrograman Python adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod013-1" name="choice[kod013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0131"/><p>Operator Aritmatika</p></label>
+<input name="choice2[kod013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod013-2" name="choice[kod013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0132"/><p>Operator Pembanding / Relasi</p></label>
+<input name="choice2[kod013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod013-3" name="choice[kod013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0133"/><p>Operator Deklarasi</p></label>
+<input name="choice2[kod013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod013-4" name="choice[kod013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0134"/><p>Operator Penugasan</p></label>
+<input name="choice2[kod013]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod013-5" name="choice[kod013]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0135"/><p>Operator Logika</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod013" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod013"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod013]"><input id="remind_list[kod013]" name="remind_list[kod013]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod014">
+<div class="question_title"><strong class="question-heading">14. (QST_30717) Simbol operator aritmatika dalam Python yang digunakan untuk menghitung sisa hasil bagi dan pemangkatan secara berturut-turut adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod014-1" name="choice[kod014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0141"/><p>% dan **</p></label>
+<input name="choice2[kod014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod014-2" name="choice[kod014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0142"/><p>/ dan ^</p></label>
+<input name="choice2[kod014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod014-3" name="choice[kod014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0143"/><p>// dan *</p></label>
+<input name="choice2[kod014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod014-4" name="choice[kod014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0144"/><p>% dan ^</p></label>
+<input name="choice2[kod014]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod014-5" name="choice[kod014]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0145"/><p>mod dan pow</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod014" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod014"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod014]"><input id="remind_list[kod014]" name="remind_list[kod014]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod015">
+<div class="question_title"><strong class="question-heading">15. (QST_30718) Pernyataan operator penugasan a += 5 memiliki arti dan hasil eksekusi yang sama dengan penulisan...</strong></div>
+<div class="question_options">
+<input name="choice2[kod015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod015-1" name="choice[kod015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0151"/><p>a = 5</p></label>
+<input name="choice2[kod015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod015-2" name="choice[kod015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0152"/><p>a == a + 5</p></label>
+<input name="choice2[kod015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod015-3" name="choice[kod015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0153"/><p>5 = a + 5</p></label>
+<input name="choice2[kod015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod015-4" name="choice[kod015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0154"/><p>a = a * 5</p></label>
+<input name="choice2[kod015]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod015-5" name="choice[kod015]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0155"/><p>a = a + 5</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod015" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod015"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod015]"><input id="remind_list[kod015]" name="remind_list[kod015]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod016">
+<div class="question_title"><strong class="question-heading">16. (QST_30719) Perhatikan potongan kode berikut:</strong></div>
+<div class="question_description"><img alt="Gambar soal 16" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/16.png"/></div>
+<div class="question_options">
+<input name="choice2[kod016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod016-1" name="choice[kod016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0161"/><p>9 True</p></label>
+<input name="choice2[kod016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod016-2" name="choice[kod016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0162"/><p>9 False</p></label>
+<input name="choice2[kod016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod016-3" name="choice[kod016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0163"/><p>5 False</p></label>
+<input name="choice2[kod016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod016-4" name="choice[kod016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0164"/><p>20 True</p></label>
+<input name="choice2[kod016]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod016-5" name="choice[kod016]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0165"/><p>4 False</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod016" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod016"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod016]"><input id="remind_list[kod016]" name="remind_list[kod016]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod017">
+<div class="question_title"><strong class="question-heading">17. (QST_30720) Diketahui variabel x = True dan y = False. Hasil evaluasi dari ekspresi logika (x and y) or (not y) adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod017-1" name="choice[kod017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0171"/><p>False</p></label>
+<input name="choice2[kod017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod017-2" name="choice[kod017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0172"/><p>None</p></label>
+<input name="choice2[kod017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod017-3" name="choice[kod017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0173"/><p>True</p></label>
+<input name="choice2[kod017]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod017-4" name="choice[kod017]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0174"/><p>Error</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod017" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod017"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod017]"><input id="remind_list[kod017]" name="remind_list[kod017]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod018">
+<div class="question_title"><strong class="question-heading">18. (QST_30721) Jika program tersebut dijalankan, keluaran yang tampil di layar dan alasan logisnya adalah...</strong></div>
+<div class="question_description"><img alt="Gambar soal 18" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/18.png"/></div>
+<div class="question_options">
+<input name="choice2[kod018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod018-1" name="choice[kod018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0181"/><p>"dewasa", karena kondisi umur &lt; 10 bernilai False saat umur bernilai 10</p></label>
+<input name="choice2[kod018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod018-2" name="choice[kod018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0182"/><p>"bocah", karena angka 10 memenuhi batas maksimal kategori anak-anak</p></label>
+<input name="choice2[kod018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod018-3" name="choice[kod018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0183"/><p>"bocah", karena operator &lt; dianggap sama dengan operator &lt;= pada operator ternary</p></label>
+<input name="choice2[kod018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod018-4" name="choice[kod018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0184"/><p>"dewasa", karena ekspresi setelah kata kunci else selalu dieksekusi lebih dahulu</p></label>
+<input name="choice2[kod018]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod018-5" name="choice[kod018]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0185"/><p>Terjadi SyntaxError, karena ekspresi kondisi satu baris wajib memakai tanda titik dua (:)</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod018" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod018"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod018]"><input id="remind_list[kod018]" name="remind_list[kod018]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod019">
+<div class="question_title"><strong class="question-heading">19. (QST_30722) Dalam penulisan blok percabangan if di Python, dua hal wajib yang harus diperhatikan agar blok kode di dalamnya dikenali dengan benar dan tidak menimbulkan error adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod019-1" name="choice[kod019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0191"/><p>Tanda titik koma (;) di akhir baris dan tanda kurung kurawal {}</p></label>
+<input name="choice2[kod019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod019-2" name="choice[kod019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0192"/><p>Kata kunci then setelah kondisi dan kata kunci endif di akhir blok</p></label>
+<input name="choice2[kod019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod019-3" name="choice[kod019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0193"/><p>Tanda titik dua (:) setelah kondisi dan pemberian indentasi (tab atau spasi) pada isi blok</p></label>
+<input name="choice2[kod019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod019-4" name="choice[kod019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0194"/><p>Tanda kurung siku [] pada kondisi dan huruf kapital pada kata kunci IF</p></label>
+<input name="choice2[kod019]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod019-5" name="choice[kod019]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0195"/><p>Tanda sama dengan tunggal (=) untuk membandingkan dua nilai di dalam kondisi</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod019" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod019"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod019]"><input id="remind_list[kod019]" name="remind_list[kod019]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod020">
+<div class="question_title"><strong class="question-heading">20. (QST_30723) Struktur percabangan dalam Python yang paling tepat digunakan ketika program memiliki lebih dari dua pilihan keputusan adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod020-1" name="choice[kod020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0201"/><p>if tunggal</p></label>
+<input name="choice2[kod020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod020-2" name="choice[kod020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0202"/><p>if / else</p></label>
+<input name="choice2[kod020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod020-3" name="choice[kod020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0203"/><p>for / in</p></label>
+<input name="choice2[kod020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod020-4" name="choice[kod020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0204"/><p>while / break</p></label>
+<input name="choice2[kod020]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod020-5" name="choice[kod020]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0205"/><p>if / elif / else</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod020" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod020"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod020]"><input id="remind_list[kod020]" name="remind_list[kod020]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod021">
+<div class="question_title"><strong class="question-heading">21. (QST_30724) Kata kunci elif pada struktur percabangan Python merupakan singkatan dari...</strong></div>
+<div class="question_options">
+<input name="choice2[kod021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod021-1" name="choice[kod021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0211"/><p>End if</p></label>
+<input name="choice2[kod021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod021-2" name="choice[kod021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0212"/><p>Else if</p></label>
+<input name="choice2[kod021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod021-3" name="choice[kod021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0213"/><p>Equal if</p></label>
+<input name="choice2[kod021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod021-4" name="choice[kod021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0214"/><p>Exit if</p></label>
+<input name="choice2[kod021]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod021-5" name="choice[kod021]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0215"/><p>Error if</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod021" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod021"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod021]"><input id="remind_list[kod021]" name="remind_list[kod021]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod022">
+<div class="question_title"><strong class="question-heading">22. (QST_30725) Perhatikan potongan kode program kasir berikut:</strong></div>
+<div class="question_description"><img alt="Gambar soal 22" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/22.png"/></div>
+<div class="question_options">
+<input name="choice2[kod022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod022-1" name="choice[kod022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0221"/><p>Total yang harus dibayar: Rp 100000</p></label>
+<input name="choice2[kod022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod022-2" name="choice[kod022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0222"/><p>Total yang harus dibayar: Rp 95000</p></label>
+<input name="choice2[kod022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod022-3" name="choice[kod022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0223"/><p>Total yang harus dibayar: Rp 5000</p></label>
+<input name="choice2[kod022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod022-4" name="choice[kod022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0224"/><p>Total yang harus dibayar: Rp 105000</p></label>
+<input name="choice2[kod022]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod022-5" name="choice[kod022]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0225"/><p>Program berhenti tanpa mencetak apa pun</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod022" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod022"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod022]"><input id="remind_list[kod022]" name="remind_list[kod022]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod023">
+<div class="question_title"><strong class="question-heading">23. (QST_30726) Perhatikan aturan penentuan predikat nilai berikut:</strong></div>
+<div class="question_description"><img alt="Gambar soal 23" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/23.png"/></div>
+<div class="question_options">
+<input name="choice2[kod023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod023-1" name="choice[kod023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0231"/><p>Grade: A</p></label>
+<input name="choice2[kod023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod023-2" name="choice[kod023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0232"/><p>Grade: B</p></label>
+<input name="choice2[kod023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod023-3" name="choice[kod023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0233"/><p>Grade: C+</p></label>
+<input name="choice2[kod023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod023-4" name="choice[kod023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0234"/><p>Grade: B+</p></label>
+<input name="choice2[kod023]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod023-5" name="choice[kod023]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0235"/><p>Grade: E</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod023" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod023"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod023]"><input id="remind_list[kod023]" name="remind_list[kod023]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod024">
+<div class="question_title"><strong class="question-heading">24. (QST_30727) Berdasarkan evaluasi operator logika dan struktur percabangan di atas, hasil yang dicetak oleh program dan alasannya adalah...</strong></div>
+<div class="question_description"><img alt="Gambar soal 24" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/24.png"/></div>
+<div class="question_options">
+<input name="choice2[kod024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod024-1" name="choice[kod024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0241"/><p>135000, karena total &gt; 100000 bernilai True sehingga masuk ke blok if pertama</p></label>
+<input name="choice2[kod024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod024-2" name="choice[kod024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0242"/><p>150000, karena pembeli bukan member (member == False) sehingga tidak mendapat diskon</p></label>
+<input name="choice2[kod024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod024-3" name="choice[kod024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0243"/><p>142500, karena kondisi if bernilai False, lalu kondisi elif bernilai True (operator or) sehingga mendapat diskon 5%</p></label>
+<input name="choice2[kod024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod024-4" name="choice[kod024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0244"/><p>127500, karena kedua diskon (10% dan 5%) digabungkan menjadi 15%</p></label>
+<input name="choice2[kod024]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod024-5" name="choice[kod024]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0245"/><p>7500, karena variabel bayar hanya menyimpan nominal potongan diskonnya saja</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod024" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod024"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod024]"><input id="remind_list[kod024]" name="remind_list[kod024]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod025">
+<div class="question_title"><strong class="question-heading">25. (QST_30728) Perbedaan mendasar antara perulangan for dan perulangan while dalam pemrograman Python adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod025-1" name="choice[kod025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0251"/><p>for hanya bisa mencetak teks, sedangkan while hanya bisa menghitung angka</p></label>
+<input name="choice2[kod025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod025-2" name="choice[kod025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0252"/><p>for tidak memerlukan indentasi, sedangkan while wajib menggunakan indentasi</p></label>
+<input name="choice2[kod025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod025-3" name="choice[kod025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0253"/><p>for disebut uncounted loop, sedangkan while disebut counted loop</p></label>
+<input name="choice2[kod025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod025-4" name="choice[kod025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0254"/><p>for selalu berjalan tanpa henti, sedangkan while otomatis berhenti pada hitungan ke-10</p></label>
+<input name="choice2[kod025]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod025-5" name="choice[kod025]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0255"/><p>for merupakan counted loop untuk jumlah perulangan yang sudah diketahui, sedangkan while merupakan uncounted loop berbasis syarat</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod025" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod025"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod025]"><input id="remind_list[kod025]" name="remind_list[kod025]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod026">
+<div class="question_title"><strong class="question-heading">26. (QST_30729) Pada kode for i in range(10):, deret nilai indeks i yang dihasilkan oleh fungsi range(10) adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod026-1" name="choice[kod026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0261"/><p>0 sampai 9 (sebanyak 10 kali perulangan)</p></label>
+<input name="choice2[kod026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod026-2" name="choice[kod026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0262"/><p>1 sampai 10 (sebanyak 10 kali perulangan)</p></label>
+<input name="choice2[kod026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod026-3" name="choice[kod026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0263"/><p>0 sampai 10 (sebanyak 11 kali perulangan)</p></label>
+<input name="choice2[kod026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod026-4" name="choice[kod026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0264"/><p>1 sampai 9 (sebanyak 9 kali perulangan)</p></label>
+<input name="choice2[kod026]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod026-5" name="choice[kod026]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0265"/><p>10 sampai 0 secara mundur</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod026" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod026"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod026]"><input id="remind_list[kod026]" name="remind_list[kod026]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod027">
+<div class="question_title"><strong class="question-heading">27. (QST_30730) Dalam perulangan while(True):, kata kunci yang digunakan untuk menghentikan perulangan secara paksa ketika suatu syarat terpenuhi adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod027-1" name="choice[kod027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0271"/><p>stop</p></label>
+<input name="choice2[kod027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod027-2" name="choice[kod027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0272"/><p>exit</p></label>
+<input name="choice2[kod027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod027-3" name="choice[kod027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0273"/><p>break</p></label>
+<input name="choice2[kod027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod027-4" name="choice[kod027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0274"/><p>del</p></label>
+<input name="choice2[kod027]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod027-5" name="choice[kod027]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0275"/><p>end</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod027" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod027"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod027]"><input id="remind_list[kod027]" name="remind_list[kod027]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod028">
+<div class="question_title"><strong class="question-heading">28. (QST_30731) Untuk mencetak deret bilangan kelipatan 5 mulai dari angka 5 sampai dengan 50 menggunakan perulangan for dan range(), penulisan sintaks range() yang paling tepat adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod028-1" name="choice[kod028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0281"/><p>range(5, 50)</p></label>
+<input name="choice2[kod028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod028-2" name="choice[kod028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0282"/><p>range(5, 50, 5)</p></label>
+<input name="choice2[kod028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod028-3" name="choice[kod028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0283"/><p>range(0, 50, 5)</p></label>
+<input name="choice2[kod028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod028-4" name="choice[kod028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0284"/><p>range(5, 51, 5)</p></label>
+<input name="choice2[kod028]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod028-5" name="choice[kod028]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0285"/><p>range(1, 10, 5)</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod028" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod028"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod028]"><input id="remind_list[kod028]" name="remind_list[kod028]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod029">
+<div class="question_title"><strong class="question-heading">29. (QST_30732) Jika saat program dijalankan pengguna berturut-turut memasukkan "ya", kemudian "ya", dan terakhir "tidak", maka nilai Total perulangan yang dicetak adalah...</strong></div>
+<div class="question_description"><img alt="Gambar soal 29" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/29.png"/></div>
+<div class="question_options">
+<input name="choice2[kod029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod029-1" name="choice[kod029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0291"/><p>2</p></label>
+<input name="choice2[kod029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod029-2" name="choice[kod029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0292"/><p>3</p></label>
+<input name="choice2[kod029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod029-3" name="choice[kod029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0293"/><p>4</p></label>
+<input name="choice2[kod029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod029-4" name="choice[kod029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0294"/><p>0</p></label>
+<input name="choice2[kod029]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod029-5" name="choice[kod029]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0295"/><p>Terjadi infinite loop karena kondisi while True selalu benar</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod029" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod029"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod029]"><input id="remind_list[kod029]" name="remind_list[kod029]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod030">
+<div class="question_title"><strong class="question-heading">30. (QST_30733) Seorang siswa diminta membuat pola segitiga siku-siku bintang (*) dengan tinggi 5 baris (baris ke-1 berisi 1 bintang, baris ke-2 berisi 2 bintang, hingga baris ke-5 berisi 5 bintang). Jika ia menggunakan perulangan bersarang (nested loop), jumlah total simbol bintang (*) yang tercetak di layar dari baris pertama hingga kelima adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod030-1" name="choice[kod030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0301"/><p>5 bintang</p></label>
+<input name="choice2[kod030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod030-2" name="choice[kod030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0302"/><p>10 bintang</p></label>
+<input name="choice2[kod030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod030-3" name="choice[kod030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0303"/><p>20 bintang</p></label>
+<input name="choice2[kod030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod030-4" name="choice[kod030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0304"/><p>25 bintang</p></label>
+<input name="choice2[kod030]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod030-5" name="choice[kod030]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0305"/><p>15 bintang</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod030" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod030"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod030]"><input id="remind_list[kod030]" name="remind_list[kod030]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod031">
+<div class="question_title"><strong class="question-heading">31. (QST_30734) Pernyataan yang tepat mengenai struktur data List dalam pemrograman Python adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod031-1" name="choice[kod031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0311"/><p>List ditulis menggunakan tanda kurung siku [], dapat menyimpan berbagai tipe data campuran, dan nomor indeksnya dimulai dari 0</p></label>
+<input name="choice2[kod031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod031-2" name="choice[kod031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0312"/><p>List ditulis menggunakan tanda kurung kurawal {} dan hanya dapat menyimpan satu jenis tipe data saja</p></label>
+<input name="choice2[kod031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod031-3" name="choice[kod031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0313"/><p>List bersifat immutable sehingga isinya tidak dapat diubah atau dihapus setelah dibuat</p></label>
+<input name="choice2[kod031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod031-4" name="choice[kod031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0314"/><p>Nomor indeks pertama pada elemen List selalu dimulai dari angka 1</p></label>
+<input name="choice2[kod031]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod031-5" name="choice[kod031]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0315"/><p>List tidak dapat digabungkan maupun dikalikan menggunakan operator aritmatika</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod031" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod031"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod031]"><input id="remind_list[kod031]" name="remind_list[kod031]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod032">
+<div class="question_title"><strong class="question-heading">32. (QST_30735) Fungsi bawaan Python yang digunakan untuk mengetahui panjang atau jumlah total item di dalam sebuah List adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod032-1" name="choice[kod032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0321"/><p>count()</p></label>
+<input name="choice2[kod032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod032-2" name="choice[kod032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0322"/><p>size()</p></label>
+<input name="choice2[kod032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod032-3" name="choice[kod032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0323"/><p>len()</p></label>
+<input name="choice2[kod032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod032-4" name="choice[kod032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0324"/><p>length()</p></label>
+<input name="choice2[kod032]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod032-5" name="choice[kod032]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0325"/><p>index()</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod032" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod032"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod032]"><input id="remind_list[kod032]" name="remind_list[kod032]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod033">
+<div class="question_title"><strong class="question-heading">33. (QST_30736) Perhatikan potongan kode pemotongan (slicing) List berikut:</strong></div>
+<div class="question_description"><img alt="Gambar soal 33" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/33.png"/></div>
+<div class="question_options">
+<input name="choice2[kod033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod033-1" name="choice[kod033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0331"/><p>['merah', 'hijau', 'kuning', 'biru', 'pink']</p></label>
+<input name="choice2[kod033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod033-2" name="choice[kod033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0332"/><p>['hijau', 'kuning', 'biru', 'pink']</p></label>
+<input name="choice2[kod033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod033-3" name="choice[kod033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0333"/><p>['hijau', 'kuning', 'biru', 'pink', 'ungu']</p></label>
+<input name="choice2[kod033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod033-4" name="choice[kod033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0334"/><p>['merah', 'hijau', 'kuning', 'biru']</p></label>
+<input name="choice2[kod033]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod033-5" name="choice[kod033]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0335"/><p>['kuning', 'biru', 'pink']</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod033" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod033"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod033]"><input id="remind_list[kod033]" name="remind_list[kod033]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod034">
+<div class="question_title"><strong class="question-heading">34. (QST_30737) Perhatikan rangkaian operasi manipulasi List berikut ini:</strong></div>
+<div class="question_description"><img alt="Gambar soal 34" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/34.png"/></div>
+<div class="question_options">
+<input name="choice2[kod034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod034-1" name="choice[kod034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0341"/><p>['jeruk', 'kelapa', 'mangga', 'duren', 'manggis']</p></label>
+<input name="choice2[kod034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod034-2" name="choice[kod034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0342"/><p>['kelapa', 'mangga', 'duren', 'manggis']</p></label>
+<input name="choice2[kod034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod034-3" name="choice[kod034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0343"/><p>['jeruk', 'apel', 'kelapa', 'manggis']</p></label>
+<input name="choice2[kod034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod034-4" name="choice[kod034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0344"/><p>['jeruk', 'kelapa', 'duren', 'manggis']</p></label>
+<input name="choice2[kod034]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod034-5" name="choice[kod034]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0345"/><p>['apel', 'kelapa', 'duren', 'manggis']</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod034" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod034"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod034]"><input id="remind_list[kod034]" name="remind_list[kod034]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod035">
+<div class="question_title"><strong class="question-heading">35. (QST_30738) Untuk menampilkan teks "Es Kopi" dan "Jus Jeruk" secara berturut-turut, perintah pengaksesan indeks yang benar adalah...</strong></div>
+<div class="question_description"><img alt="Gambar soal 35" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/35.png"/></div>
+<div class="question_options">
+<input name="choice2[kod035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod035-1" name="choice[kod035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0351"/><p>list_minuman[3][1] dan list_minuman[2][3]</p></label>
+<input name="choice2[kod035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod035-2" name="choice[kod035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0352"/><p>list_minuman[0][2] dan list_minuman[2][1]</p></label>
+<input name="choice2[kod035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod035-3" name="choice[kod035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0353"/><p>list_minuman[2][1] dan list_minuman[1][3]</p></label>
+<input name="choice2[kod035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod035-4" name="choice[kod035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0354"/><p>list_minuman[1][0] dan list_minuman[2][2]</p></label>
+<input name="choice2[kod035]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod035-5" name="choice[kod035]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0355"/><p>list_minuman[2][0] dan list_minuman[1][2]</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod035" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod035"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod035]"><input id="remind_list[kod035]" name="remind_list[kod035]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod036">
+<div class="question_title"><strong class="question-heading">36. (QST_30739) Setelah berhasil membuat objek koneksi db ke database MySQL menggunakan mysql.connector, objek yang harus dibuat dari db untuk mengeksekusi perintah atau query SQL adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod036-1" name="choice[kod036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0361"/><p>cursor = db.cursor()</p></label>
+<input name="choice2[kod036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod036-2" name="choice[kod036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0362"/><p>query = db.execute()</p></label>
+<input name="choice2[kod036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod036-3" name="choice[kod036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0363"/><p>sql = db.commit()</p></label>
+<input name="choice2[kod036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod036-4" name="choice[kod036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0364"/><p>conn = db.is_connected()</p></label>
+<input name="choice2[kod036]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod036-5" name="choice[kod036]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0365"/><p>fetch = db.fetchall()</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod036" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod036"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod036]"><input id="remind_list[kod036]" name="remind_list[kod036]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod037">
+<div class="question_title"><strong class="question-heading">37. (QST_30740) Pada operasi pembacaan data (SELECT) dari MySQL di Python, perbedaan antara method fetchall() dan fetchone() adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod037-1" name="choice[kod037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0371"/><p>fetchall() menghapus seluruh data setelah dibaca, sedangkan fetchone() hanya menyalinnya</p></label>
+<input name="choice2[kod037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod037-2" name="choice[kod037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0372"/><p>fetchall() hanya mengambil kolom pertama, sedangkan fetchone() mengambil seluruh kolom</p></label>
+<input name="choice2[kod037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod037-3" name="choice[kod037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0373"/><p>fetchall() mengembalikan tipe data string, sedangkan fetchone() mengembalikan integer</p></label>
+<input name="choice2[kod037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod037-4" name="choice[kod037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0374"/><p>fetchall() mengambil seluruh baris hasil query (berupa list berisi tuple), sedangkan fetchone() hanya mengambil satu data pertama saja</p></label>
+<input name="choice2[kod037]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod037-5" name="choice[kod037]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0375"/><p>fetchall() digunakan untuk perintah INSERT, sedangkan fetchone() digunakan untuk perintah DELETE</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod037" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod037"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod037]"><input id="remind_list[kod037]" name="remind_list[kod037]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod038">
+<div class="question_title"><strong class="question-heading">38. (QST_30741) Ketika ingin menambahkan banyak baris data sekaligus ke dalam tabel MySQL dalam satu kali eksekusi query INSERT, method pada objek cursor yang digunakan adalah...</strong></div>
+<div class="question_options">
+<input name="choice2[kod038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod038-1" name="choice[kod038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0381"/><p>cursor.execute()</p></label>
+<input name="choice2[kod038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod038-2" name="choice[kod038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0382"/><p>cursor.executemany()</p></label>
+<input name="choice2[kod038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod038-3" name="choice[kod038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0383"/><p>cursor.fetchmany()</p></label>
+<input name="choice2[kod038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod038-4" name="choice[kod038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0384"/><p>cursor.commitall()</p></label>
+<input name="choice2[kod038]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod038-5" name="choice[kod038]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0385"/><p>cursor.insertmany()</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod038" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod038"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod038]"><input id="remind_list[kod038]" name="remind_list[kod038]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod039">
+<div class="question_title"><strong class="question-heading">39. (QST_30742) Saat skrip dijalankan, pesan "Data berhasil ditambahkan" muncul tanpa error, namun ketika tabel customers diperiksa di phpMyAdmin, data "Dian" tidak ditemukan. Penyebab dan solusi yang tepat adalah...</strong></div>
+<div class="question_description"><img alt="Gambar soal 39" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/39.png"/></div>
+<div class="question_options">
+<input name="choice2[kod039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod039-1" name="choice[kod039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0391"/><p>Parameter val harus berbentuk list bukan tuple</p></label>
+<input name="choice2[kod039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod039-2" name="choice[kod039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0392"/><p>Placeholder pada perintah INSERT seharusnya menggunakan {} bukan %s</p></label>
+<input name="choice2[kod039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod039-3" name="choice[kod039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0393"/><p>Program belum memanggil perintah db.commit() setelah cursor.execute(), sehingga perubahan belum disimpan permanen ke database</p></label>
+<input name="choice2[kod039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod039-4" name="choice[kod039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0394"/><p>Method cursor.execute() harus diganti menjadi cursor.fetchall() agar data masuk ke tabel</p></label>
+<input name="choice2[kod039]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod039-5" name="choice[kod039]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0395"/><p>Kolom customer_id wajib diisi secara manual meskipun sudah diatur AUTO_INCREMENT</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod039" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod039"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod039]"><input id="remind_list[kod039]" name="remind_list[kod039]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+<div class="main-question" id="question_div_kod040">
+<div class="question_title"><strong class="question-heading">40. (QST_30743) Ketika kode di atas dijalankan, Python menghasilkan error pada parameter val. Perbaikan penulisan variabel val yang benar sesuai kaidah parameter query mysql-connector adalah...</strong></div>
+<div class="question_description"><img alt="Gambar soal 40" class="question-image" src="http://202.62.10.91/ujian/app/upload/users/4/4/my_files/asas2627/koding/40.png"/></div>
+<div class="question_options">
+<input name="choice2[kod040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod040-1" name="choice[kod040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0401"/><p>val = 1</p></label>
+<input name="choice2[kod040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod040-2" name="choice[kod040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0402"/><p>val = {1}</p></label>
+<input name="choice2[kod040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod040-3" name="choice[kod040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0403"/><p>val = "1"</p></label>
+<input name="choice2[kod040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" class="checkradios" data-locked-choice="true" id="choice-kod040-4" name="choice[kod040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0404"/><p>val = (1; )</p></label>
+<input name="choice2[kod040]" type="hidden" value="0"/>
+<label class="radio"><input aria-readonly="true" checked="checked" class="checkradios" data-locked-choice="true" id="choice-kod040-5" name="choice[kod040]" onclick="return false;" onkeydown="return false;" tabindex="-1" type="radio" value="kod0405"/><p>val = (1, )</p></label>
+</div>
+<div class="form-actions">
+<div class="exercise_save_now_button"><button class="btn btn-info" data-question="kod040" name="save_now" type="button">Save and continue</button><span id="save_for_now_kod040"></span> </div>
+<div class="exercise_save_now_button"><label class="checkbox" for="remind_list[kod040]"><input id="remind_list[kod040]" name="remind_list[kod040]" type="checkbox" value=""/>Ragu-ragu</label></div>
+</div>
+</div>
+
+</form>
+</div>
+<script>
+(function(){
+  var TIMER_SECONDS = 3600;
+  function pad(n){return String(n).padStart(2,"0");}
+  function format(s){s=Math.max(0,Math.floor(s));return pad(Math.floor(s/3600))+":"+pad(Math.floor((s%3600)/60))+":"+pad(s%60);}
+  function update(){var t=format(TIMER_SECONDS);document.getElementById("exercise_clock_warning").textContent=t;document.getElementById("ppp-floating-clock-time").textContent=t;}
+  update(); setInterval(function(){ if(TIMER_SECONDS>0){TIMER_SECONDS--; update();} },1000);
+  var staticClock=document.getElementById("ppp-static-clock"), floating=document.getElementById("ppp-floating-clock");
+  function onScroll(){var r=staticClock.getBoundingClientRect(); if(r.bottom<0||r.top>window.innerHeight) floating.classList.add("is-visible"); else floating.classList.remove("is-visible");}
+  window.addEventListener("scroll",onScroll); window.addEventListener("resize",onScroll); onScroll();
+})();
+</script>
+<script>
+(function(){
+  function lockRadios(){
+    var radios = document.querySelectorAll('input[type="radio"]');
+    radios.forEach(function(radio){
+      var initial = radio.checked;
+      radio.setAttribute('data-locked-choice', 'true');
+      radio.setAttribute('aria-readonly', 'true');
+      radio.setAttribute('tabindex', '-1');
+      radio.addEventListener('click', function(ev){ ev.preventDefault(); radio.checked = initial; return false; }, true);
+      radio.addEventListener('change', function(){ radio.checked = initial; }, true);
+      radio.addEventListener('keydown', function(ev){ ev.preventDefault(); return false; }, true);
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', lockRadios);
+  } else {
+    lockRadios();
+  }
+})();
+</script><script>
+(function(){
+  function lockRadios(){
+    var radios = document.querySelectorAll('input[type="radio"]');
+    radios.forEach(function(radio){
+      var initial = radio.checked;
+      radio.defaultChecked = initial;
+      radio.setAttribute('data-locked-choice', 'true');
+      radio.setAttribute('aria-readonly', 'true');
+      radio.setAttribute('tabindex', '-1');
+      radio.onclick = function(){ return false; };
+      radio.onkeydown = function(){ return false; };
+      radio.addEventListener('click', function(ev){ ev.preventDefault(); radio.checked = initial; return false; }, true);
+      radio.addEventListener('change', function(){ radio.checked = initial; }, true);
+      radio.addEventListener('keydown', function(ev){ ev.preventDefault(); return false; }, true);
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', lockRadios);
+  } else {
+    lockRadios();
+  }
+})();
+</script></body>
+</html>
